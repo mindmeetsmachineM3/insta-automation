@@ -214,7 +214,6 @@
     "https://www.thehindu.com/sci-tech/technology/smartphone-prices-surged-around-17-in-last-12-months-laptops-and-tablets-rose-135-and-133/article71753854.ece"
   ],
   "headlines": [
-    "1 step me 256 steps kaise? - Kaise microstepping software aur electronics se 3D printers ko ultra-smooth precision deta hai.",
     "Phone camera ki shaking kaise rukti hai? - Chhote magnets aur MEMS sensors milkar blurred photos ko kaise bachate hain.",
     "India ka pehla open-source chip? - IIT Madras ke RISE lab ne SHAKTI processor banakar chip design me bada step liya.",
     "250x fast laser simulation kaise? - Stanford, UCLA aur SLAC ka naya AI system laser pulse behavior milliseconds me predict karta hai.",
@@ -253,10 +252,10 @@
     "15 billion dollar ka data center? - JERA Japan me $15 billion ka hyperscale data center plan kar raha hai near Tokyo.",
     "10,000 jobs par AI ka asar - SAP kar raha hai global level par bada restructuring",
     "Kachre se banti hai ye battery - IIT Mandi ki agricultural waste se bani supercapacitor tech.",
-    "Smartphone prices mein 17% ka jump - Pichle 12 mahino mein smartphones, laptops aur tablets hue mehange"
+    "Smartphone prices mein 17% ka jump - Pichle 12 mahino mein smartphones, laptops aur tablets hue mehange",
+    "LCD screen ke andar ye kya hai? - Liquid crystals light block kaise karte hain?"
   ],
   "themes": [
-    "circuit",
     "aurora",
     "synthwave",
     "cyber_city",
@@ -275,7 +274,8 @@
     "matrix",
     "sunset",
     "manga",
-    "aurora"
+    "aurora",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -297,13 +297,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18183168313436528",
-      "voice": "en-US-AvaMultilingualNeural",
-      "label": "FUTURE TECH",
-      "lang": "English",
-      "time": "2026-11-09T07:54"
-    },
     {
       "id": "17955671238300742",
       "voice": "en-US-AvaMultilingualNeural",
@@ -856,6 +849,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-11-28T15:44"
+    },
+    {
+      "id": "18121590001789715",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-11-28T16:54"
     }
   ]
 }

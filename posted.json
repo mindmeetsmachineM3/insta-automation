@@ -218,7 +218,6 @@
     "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms"
   ],
   "headlines": [
-    "6 naye research plans se kya hoga? - Bengaluru Tech Summit 2026 mein Karnataka ne 6 naye research initiatives announce kiye.",
     "Star Trek wala communicator ab sach - Sci-fi movies ka flip communicator kaise real-life foldable phones ban gaya?",
     "12 million ka data security boost - Bengaluru ki startup Matters.AI ne $12\u202fmillion raise karke AI\u2011driven data security ko aur majboot banaane ka plan banaya",
     "Designers seedhe software update karenge? - LightSprint.ai joined NetApp Excellerator Cohort 15 with its multiplayer software factory.",
@@ -257,10 +256,10 @@
     "Nvidia CEO wapas aaye, deepfakes bane? - Jensen Huang ke Nvidia return karte hi internet par AI parody deepfakes ki baadh aa gayi.",
     "5 lakh ka naya AI laptop - HP OmniBook Ultra 16 launch hua Bharat mein",
     "Ring me hidden sensor - Kaise ek chhota Hall effect sensor magnetic field ko detect karta hai",
-    "January me aayega Samsung ka robot? - Samsung ne board ko humanoid robot prototype dikhaya. Public debut January me planned hai."
+    "January me aayega Samsung ka robot? - Samsung ne board ko humanoid robot prototype dikhaya. Public debut January me planned hai.",
+    "Bharat ki pehli desi chip kaise bani? - IIT Madras ke SHAKTI processor ki kahani aur RISC-V tech ka kamaal."
   ],
   "themes": [
-    "circuit",
     "manga",
     "hologram",
     "aurora",
@@ -279,7 +278,8 @@
     "circuit",
     "aurora",
     "manga",
-    "cyber_city"
+    "cyber_city",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -301,13 +301,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17941571196388915",
-      "voice": "en-US-AvaMultilingualNeural",
-      "label": "SCI-FI TECH",
-      "lang": "English",
-      "time": "2026-11-10T10:32"
-    },
     {
       "id": "17944874223370037",
       "voice": "en-US-AvaMultilingualNeural",
@@ -860,6 +853,13 @@
       "label": "FUTURE TECH",
       "lang": "Hinglish",
       "time": "2026-11-29T15:43"
+    },
+    {
+      "id": "18381726706213651",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-11-29T17:01"
     }
   ]
 }

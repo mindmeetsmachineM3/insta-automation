@@ -213,10 +213,10 @@
     "https://analyticsindiamag.com/ai-news/sap-considers-10000-job-cuts-across-departments-in-ai-restructuring-report",
     "https://www.thehindu.com/sci-tech/technology/smartphone-prices-surged-around-17-in-last-12-months-laptops-and-tablets-rose-135-and-133/article71753854.ece",
     "https://inc42.com/buzz/warning-labels-to-put-d2c-food-brands-healthier-pitch-to-the-test/",
-    "https://economictimes.indiatimes.com/tech/artificial-intelligence/king-is-back-nvidia-bosss-return-sparks-fresh-ai-deepfake-deluge/articleshow/136207454.cms"
+    "https://economictimes.indiatimes.com/tech/artificial-intelligence/king-is-back-nvidia-bosss-return-sparks-fresh-ai-deepfake-deluge/articleshow/136207454.cms",
+    "https://www.livemint.com/technology/tech-news/hp-omnibook-ultra-16-with-nvidia-rtx-spark-n1x-platform-launched-in-india-at-5-49-999-price-specs-and-features-11795845254850.html"
   ],
   "headlines": [
-    "Custom EV banegi 30 min me? - Imagine small Indian workshops ke liye ek smart modular assembly system jo EV production easy kar de.",
     "Bina spring ke rover kaise chala? - ISRO ke Pragyan rover ne bina kisi spring ke moon ki uneven surface par perfect balance kaise banaya.",
     "Software-defined vehicles ke liye naya toolchain - LTTS ne 12 engineering domains ko cover karne wala AI toolchain launch kiya hai",
     "6 naye research plans se kya hoga? - Bengaluru Tech Summit 2026 mein Karnataka ne 6 naye research initiatives announce kiye.",
@@ -255,10 +255,10 @@
     "LCD screen ke andar ye kya hai? - Liquid crystals light block kaise karte hain?",
     "Phone ki battery phool kyun jati hai? - Jaanlo lithium-ion batteries ke andar gas banne ka asli scientific reason.",
     "Healthy packet, hidden warning? - Kya guilt-free snack packets par jaldi aayenge strict salt aur sugar warning labels?",
-    "Nvidia CEO wapas aaye, deepfakes bane? - Jensen Huang ke Nvidia return karte hi internet par AI parody deepfakes ki baadh aa gayi."
+    "Nvidia CEO wapas aaye, deepfakes bane? - Jensen Huang ke Nvidia return karte hi internet par AI parody deepfakes ki baadh aa gayi.",
+    "5 lakh ka naya AI laptop - HP OmniBook Ultra 16 launch hua Bharat mein"
   ],
   "themes": [
-    "manga",
     "hologram",
     "synthwave",
     "circuit",
@@ -277,7 +277,8 @@
     "hologram",
     "cyber_city",
     "synthwave",
-    "circuit"
+    "circuit",
+    "aurora"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

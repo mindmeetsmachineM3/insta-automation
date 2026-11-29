@@ -217,7 +217,6 @@
     "https://www.livemint.com/technology/tech-news/hp-omnibook-ultra-16-with-nvidia-rtx-spark-n1x-platform-launched-in-india-at-5-49-999-price-specs-and-features-11795845254850.html"
   ],
   "headlines": [
-    "Bina spring ke rover kaise chala? - ISRO ke Pragyan rover ne bina kisi spring ke moon ki uneven surface par perfect balance kaise banaya.",
     "Software-defined vehicles ke liye naya toolchain - LTTS ne 12 engineering domains ko cover karne wala AI toolchain launch kiya hai",
     "6 naye research plans se kya hoga? - Bengaluru Tech Summit 2026 mein Karnataka ne 6 naye research initiatives announce kiye.",
     "Star Trek wala communicator ab sach - Sci-fi movies ka flip communicator kaise real-life foldable phones ban gaya?",
@@ -256,10 +255,10 @@
     "Phone ki battery phool kyun jati hai? - Jaanlo lithium-ion batteries ke andar gas banne ka asli scientific reason.",
     "Healthy packet, hidden warning? - Kya guilt-free snack packets par jaldi aayenge strict salt aur sugar warning labels?",
     "Nvidia CEO wapas aaye, deepfakes bane? - Jensen Huang ke Nvidia return karte hi internet par AI parody deepfakes ki baadh aa gayi.",
-    "5 lakh ka naya AI laptop - HP OmniBook Ultra 16 launch hua Bharat mein"
+    "5 lakh ka naya AI laptop - HP OmniBook Ultra 16 launch hua Bharat mein",
+    "Ring me hidden sensor - Kaise ek chhota Hall effect sensor magnetic field ko detect karta hai"
   ],
   "themes": [
-    "hologram",
     "synthwave",
     "circuit",
     "manga",
@@ -278,7 +277,8 @@
     "cyber_city",
     "synthwave",
     "circuit",
-    "aurora"
+    "aurora",
+    "manga"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -300,13 +300,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18121244189005582",
-      "voice": "en-US-AvaMultilingualNeural",
-      "label": "ROBOTICS",
-      "lang": "English",
-      "time": "2026-11-09T16:54"
-    },
     {
       "id": "18106046618145531",
       "voice": "en-US-AvaMultilingualNeural",
@@ -859,6 +852,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-11-28T21:52"
+    },
+    {
+      "id": "18134853982744337",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-11-29T13:54"
     }
   ]
 }

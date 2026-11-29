@@ -214,10 +214,10 @@
     "https://www.thehindu.com/sci-tech/technology/smartphone-prices-surged-around-17-in-last-12-months-laptops-and-tablets-rose-135-and-133/article71753854.ece",
     "https://inc42.com/buzz/warning-labels-to-put-d2c-food-brands-healthier-pitch-to-the-test/",
     "https://economictimes.indiatimes.com/tech/artificial-intelligence/king-is-back-nvidia-bosss-return-sparks-fresh-ai-deepfake-deluge/articleshow/136207454.cms",
-    "https://www.livemint.com/technology/tech-news/hp-omnibook-ultra-16-with-nvidia-rtx-spark-n1x-platform-launched-in-india-at-5-49-999-price-specs-and-features-11795845254850.html"
+    "https://www.livemint.com/technology/tech-news/hp-omnibook-ultra-16-with-nvidia-rtx-spark-n1x-platform-launched-in-india-at-5-49-999-price-specs-and-features-11795845254850.html",
+    "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms"
   ],
   "headlines": [
-    "Software-defined vehicles ke liye naya toolchain - LTTS ne 12 engineering domains ko cover karne wala AI toolchain launch kiya hai",
     "6 naye research plans se kya hoga? - Bengaluru Tech Summit 2026 mein Karnataka ne 6 naye research initiatives announce kiye.",
     "Star Trek wala communicator ab sach - Sci-fi movies ka flip communicator kaise real-life foldable phones ban gaya?",
     "12 million ka data security boost - Bengaluru ki startup Matters.AI ne $12\u202fmillion raise karke AI\u2011driven data security ko aur majboot banaane ka plan banaya",
@@ -256,10 +256,10 @@
     "Healthy packet, hidden warning? - Kya guilt-free snack packets par jaldi aayenge strict salt aur sugar warning labels?",
     "Nvidia CEO wapas aaye, deepfakes bane? - Jensen Huang ke Nvidia return karte hi internet par AI parody deepfakes ki baadh aa gayi.",
     "5 lakh ka naya AI laptop - HP OmniBook Ultra 16 launch hua Bharat mein",
-    "Ring me hidden sensor - Kaise ek chhota Hall effect sensor magnetic field ko detect karta hai"
+    "Ring me hidden sensor - Kaise ek chhota Hall effect sensor magnetic field ko detect karta hai",
+    "January me aayega Samsung ka robot? - Samsung ne board ko humanoid robot prototype dikhaya. Public debut January me planned hai."
   ],
   "themes": [
-    "synthwave",
     "circuit",
     "manga",
     "hologram",
@@ -278,7 +278,8 @@
     "synthwave",
     "circuit",
     "aurora",
-    "manga"
+    "manga",
+    "cyber_city"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -300,13 +301,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18106046618145531",
-      "voice": "en-US-AvaMultilingualNeural",
-      "label": "MECHATRONICS",
-      "lang": "English",
-      "time": "2026-11-10T07:35"
-    },
     {
       "id": "17941571196388915",
       "voice": "en-US-AvaMultilingualNeural",
@@ -859,6 +853,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-11-29T13:54"
+    },
+    {
+      "id": "18124061962983395",
+      "voice": "gemini-tts:Orus",
+      "label": "FUTURE TECH",
+      "lang": "Hinglish",
+      "time": "2026-11-29T15:43"
     }
   ]
 }

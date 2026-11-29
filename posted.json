@@ -215,10 +215,10 @@
     "https://inc42.com/buzz/warning-labels-to-put-d2c-food-brands-healthier-pitch-to-the-test/",
     "https://economictimes.indiatimes.com/tech/artificial-intelligence/king-is-back-nvidia-bosss-return-sparks-fresh-ai-deepfake-deluge/articleshow/136207454.cms",
     "https://www.livemint.com/technology/tech-news/hp-omnibook-ultra-16-with-nvidia-rtx-spark-n1x-platform-launched-in-india-at-5-49-999-price-specs-and-features-11795845254850.html",
-    "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms"
+    "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms",
+    "https://inc42.com/features/personal-ai-agents-coming-who-owns-the-customer-now/"
   ],
   "headlines": [
-    "12 million ka data security boost - Bengaluru ki startup Matters.AI ne $12\u202fmillion raise karke AI\u2011driven data security ko aur majboot banaane ka plan banaya",
     "Designers seedhe software update karenge? - LightSprint.ai joined NetApp Excellerator Cohort 15 with its multiplayer software factory.",
     "Kachre ki battery se home backup? - What if discarded lithium cells ko reuse karke affordable home power backup packs banaye jayein?",
     "5 metre ka error 1 cm kaise hua? - Swarm drones me normal GPS nahi, RTK positioning technology ka use hota hai.",
@@ -257,10 +257,10 @@
     "Ring me hidden sensor - Kaise ek chhota Hall effect sensor magnetic field ko detect karta hai",
     "January me aayega Samsung ka robot? - Samsung ne board ko humanoid robot prototype dikhaya. Public debut January me planned hai.",
     "Bharat ki pehli desi chip kaise bani? - IIT Madras ke SHAKTI processor ki kahani aur RISC-V tech ka kamaal.",
-    "Zero backlash kaise milta hai? - Humanoid robots mein aisi kya special gear technology hoti hai?"
+    "Zero backlash kaise milta hai? - Humanoid robots mein aisi kya special gear technology hoti hai?",
+    "Personal AI agents, customer ka malik kaun? - Imagine karo ek aisa AI jo aapki grocery aur banking khud sambhale."
   ],
   "themes": [
-    "hologram",
     "aurora",
     "cyber_city",
     "sunset",
@@ -279,7 +279,8 @@
     "manga",
     "cyber_city",
     "hologram",
-    "synthwave"
+    "synthwave",
+    "sunset"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

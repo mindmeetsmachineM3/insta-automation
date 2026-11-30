@@ -217,10 +217,10 @@
     "https://www.livemint.com/technology/tech-news/hp-omnibook-ultra-16-with-nvidia-rtx-spark-n1x-platform-launched-in-india-at-5-49-999-price-specs-and-features-11795845254850.html",
     "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms",
     "https://inc42.com/features/personal-ai-agents-coming-who-owns-the-customer-now/",
-    "https://newatlas.com/ai-humanoids/ai-lip-reading-filling-in-the-blanks/"
+    "https://newatlas.com/ai-humanoids/ai-lip-reading-filling-in-the-blanks/",
+    "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv"
   ],
   "headlines": [
-    "Kachre ki battery se home backup? - What if discarded lithium cells ko reuse karke affordable home power backup packs banaye jayein?",
     "5 metre ka error 1 cm kaise hua? - Swarm drones me normal GPS nahi, RTK positioning technology ka use hota hai.",
     "7,000\u202fmAh battery, 144Hz display \u2013 kaise? - Snapdragon 7s Gen\u202f3 chip, Android\u202f16, 50\u202fMP Sony LYTIA camera, \u20b96,000 launch discount.",
     "Space mein hogi robotic welding? - Lockheed Martin ISS par karega robotic welding ka demonstration.",
@@ -259,10 +259,10 @@
     "Bharat ki pehli desi chip kaise bani? - IIT Madras ke SHAKTI processor ki kahani aur RISC-V tech ka kamaal.",
     "Zero backlash kaise milta hai? - Humanoid robots mein aisi kya special gear technology hoti hai?",
     "Personal AI agents, customer ka malik kaun? - Imagine karo ek aisa AI jo aapki grocery aur banking khud sambhale.",
-    "Sunte bina video samajhna? - KAIST ki nayi AI technology ab lip reading ko asaan banayegi."
+    "Sunte bina video samajhna? - KAIST ki nayi AI technology ab lip reading ko asaan banayegi.",
+    "Astrobase ko mile 75M dollars - Series A funding ke baad ab rocket engine testing aur manufacturing facilities par focus."
   ],
   "themes": [
-    "cyber_city",
     "sunset",
     "synthwave",
     "aurora",
@@ -281,7 +281,8 @@
     "hologram",
     "synthwave",
     "sunset",
-    "cyber_city"
+    "cyber_city",
+    "matrix"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -303,13 +304,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17882453478651852",
-      "voice": "en-US-AvaMultilingualNeural",
-      "label": "ELECTRONICS",
-      "lang": "English",
-      "time": "2026-11-10T16:35"
-    },
     {
       "id": "18087799487323581",
       "voice": "gemini-tts:Orus",
@@ -862,6 +856,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-11-29T21:31"
+    },
+    {
+      "id": "18130507450924876",
+      "voice": "gemini-tts:Orus",
+      "label": "FUTURE TECH",
+      "lang": "Hinglish",
+      "time": "2026-11-30T12:34"
     }
   ]
 }

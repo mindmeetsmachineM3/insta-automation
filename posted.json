@@ -220,10 +220,10 @@
     "https://newatlas.com/ai-humanoids/ai-lip-reading-filling-in-the-blanks/",
     "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv",
     "https://analyticsindiamag.com/ai-features/how-agentic-ai-is-changing-the-way-data-centres-work",
-    "https://www.thehindu.com/sci-tech/technology/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/article71760049.ece"
+    "https://www.thehindu.com/sci-tech/technology/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/article71760049.ece",
+    "https://interestingengineering.com/ai-robotics/anthropic-quantum-encryption-discovery"
   ],
   "headlines": [
-    "GPS ke bina location tracking kaise? - IIT Bombay ki Dhruva chip India ke NaVIC satellite signals ko process karti hai.",
     "North Korea ka pehla official AI? - State-run model Fountain of Wisdom purely science aur tech queries ke liye launch hua hai.",
     "30 satellites ke liye desi propulsion? - GalaxEye ne Bellatrix ko 30 satellites ke propulsion systems ka multi-year contract diya hai.",
     "4 saal tak free design software? - Dassault Syst\u00e8mes hardware startups ko 4 saal ka free software access de raha hai.",
@@ -262,10 +262,10 @@
     "Agentic AI data centres me kya badal raha hai? - New systems drive higher demand for CPUs alongside GPUs.",
     "Plastic se pani kaise saaf hoga? - IIT Guwahati ki nayi tech jo industrial wastewater ko drinkable banati hai.",
     "Robot chalate hain air se? - Pneumatic artificial muscles insaan jaisi flexibility kaise dete hain",
-    "China me mile Nvidia servers? - Gigabyte ne traced kiya AI servers ko ek Malaysian customer tak."
+    "China me mile Nvidia servers? - Gigabyte ne traced kiya AI servers ko ek Malaysian customer tak.",
+    "Quantum security me bada flaw? - Anthropic quantum computing se bachne wali encryption ki serious weakness reveal karega."
   ],
   "themes": [
-    "matrix",
     "sunset",
     "manga",
     "aurora",
@@ -284,7 +284,8 @@
     "hologram",
     "aurora",
     "cyber_city",
-    "sunset"
+    "sunset",
+    "synthwave"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -306,13 +307,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17967841661983395",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-11-11T20:21"
-    },
     {
       "id": "17984910510121354",
       "voice": "gemini-tts:Orus",
@@ -865,6 +859,13 @@
       "label": "FUTURE TECH",
       "lang": "Hinglish",
       "time": "2026-11-30T21:23"
+    },
+    {
+      "id": "17948086224090424",
+      "voice": "gemini-tts:Orus",
+      "label": "FUTURE TECH",
+      "lang": "Hinglish",
+      "time": "2026-11-30T22:56"
     }
   ]
 }

@@ -225,10 +225,10 @@
     "https://analyticsindiamag.com/ai-news/prodapt-certified-as-best-firm-for-forward-deployed-engineers",
     "https://interestingengineering.com/military/us-autonomous-drones-soar-like-birds",
     "https://inc42.com/buzz/ixana-nets-16-mn-to-build-a-new-wireless-layer-for-wearables/",
-    "https://www.thehindu.com/news/national/arunachal-pradesh/anini-observatory-northeast-first-astro-tourism-arunachal-pradesh/article71759539.ece"
+    "https://www.thehindu.com/news/national/arunachal-pradesh/anini-observatory-northeast-first-astro-tourism-arunachal-pradesh/article71759539.ece",
+    "https://yourstory.com/2026/12/-google-to-build-ai-hardware-integration-facility-logistics-hub-in-andhra-pradesh"
   ],
   "headlines": [
-    "Killer weapons par human control? - India ne UN me lethal autonomous weapons aur military AI ke responsible use ki maang ki.",
     "2028 me AI spending kam hogi? - Goldman Sachs ne 2028 AI infrastructure risks aur memory chip makers par padne wale impact par alert diya.",
     "Chhoti chip, hidden light ka sach - Stanford researchers ne banayi aisi tiny photonic chip jo mixed light ko alag karti hai.",
     "Dual 200MP aur ARRI video - Flagship phone me cinematic ARRI video aur dual 200MP cameras",
@@ -267,10 +267,10 @@
     "Quantum security me bada flaw? - Anthropic quantum computing se bachne wali encryption ki serious weakness reveal karega.",
     "Software deployment ghanton mein kaise hoga? - Forward-deployed AI agents enterprise setups ko customized aur fast kaise bana sakte hain.",
     "Military drones ki battery hogi behtar - DARPA ka Albatross project badhayega drones ka flight time.",
-    "Anini ko mila pehla astro observatory - Arunachal Pradesh ke Anini mein khula naya astro tourism observatory."
+    "Anini ko mila pehla astro observatory - Arunachal Pradesh ke Anini mein khula naya astro tourism observatory.",
+    "Google ka AP mein naya AI hub - Andhra Pradesh mein banega Google ka naya AI hardware integration facility."
   ],
   "themes": [
-    "hologram",
     "cyber_city",
     "synthwave",
     "circuit",
@@ -289,7 +289,8 @@
     "synthwave",
     "circuit",
     "matrix",
-    "cyber_city"
+    "cyber_city",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

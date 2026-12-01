@@ -221,10 +221,10 @@
     "https://yourstory.com/2026/11/astrobase-space-technologies-raises-75m-series-a-led-by-peak-xv",
     "https://analyticsindiamag.com/ai-features/how-agentic-ai-is-changing-the-way-data-centres-work",
     "https://www.thehindu.com/sci-tech/technology/taiwans-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer/article71760049.ece",
-    "https://interestingengineering.com/ai-robotics/anthropic-quantum-encryption-discovery"
+    "https://interestingengineering.com/ai-robotics/anthropic-quantum-encryption-discovery",
+    "https://analyticsindiamag.com/ai-news/prodapt-certified-as-best-firm-for-forward-deployed-engineers"
   ],
   "headlines": [
-    "North Korea ka pehla official AI? - State-run model Fountain of Wisdom purely science aur tech queries ke liye launch hua hai.",
     "30 satellites ke liye desi propulsion? - GalaxEye ne Bellatrix ko 30 satellites ke propulsion systems ka multi-year contract diya hai.",
     "4 saal tak free design software? - Dassault Syst\u00e8mes hardware startups ko 4 saal ka free software access de raha hai.",
     "Killer weapons par human control? - India ne UN me lethal autonomous weapons aur military AI ke responsible use ki maang ki.",
@@ -263,10 +263,10 @@
     "Plastic se pani kaise saaf hoga? - IIT Guwahati ki nayi tech jo industrial wastewater ko drinkable banati hai.",
     "Robot chalate hain air se? - Pneumatic artificial muscles insaan jaisi flexibility kaise dete hain",
     "China me mile Nvidia servers? - Gigabyte ne traced kiya AI servers ko ek Malaysian customer tak.",
-    "Quantum security me bada flaw? - Anthropic quantum computing se bachne wali encryption ki serious weakness reveal karega."
+    "Quantum security me bada flaw? - Anthropic quantum computing se bachne wali encryption ki serious weakness reveal karega.",
+    "Software deployment ghanton mein kaise hoga? - Forward-deployed AI agents enterprise setups ko customized aur fast kaise bana sakte hain."
   ],
   "themes": [
-    "sunset",
     "manga",
     "aurora",
     "hologram",
@@ -285,7 +285,8 @@
     "aurora",
     "cyber_city",
     "sunset",
-    "synthwave"
+    "synthwave",
+    "circuit"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

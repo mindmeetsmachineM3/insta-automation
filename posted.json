@@ -229,7 +229,6 @@
     "https://yourstory.com/2026/12/-google-to-build-ai-hardware-integration-facility-logistics-hub-in-andhra-pradesh"
   ],
   "headlines": [
-    "2028 me AI spending kam hogi? - Goldman Sachs ne 2028 AI infrastructure risks aur memory chip makers par padne wale impact par alert diya.",
     "Chhoti chip, hidden light ka sach - Stanford researchers ne banayi aisi tiny photonic chip jo mixed light ko alag karti hai.",
     "Dual 200MP aur ARRI video - Flagship phone me cinematic ARRI video aur dual 200MP cameras",
     "Shanghai data centre mein $270M AI servers - Central-bank records se samne aaya 764 AI servers ka data",
@@ -268,10 +267,10 @@
     "Software deployment ghanton mein kaise hoga? - Forward-deployed AI agents enterprise setups ko customized aur fast kaise bana sakte hain.",
     "Military drones ki battery hogi behtar - DARPA ka Albatross project badhayega drones ka flight time.",
     "Anini ko mila pehla astro observatory - Arunachal Pradesh ke Anini mein khula naya astro tourism observatory.",
-    "Google ka AP mein naya AI hub - Andhra Pradesh mein banega Google ka naya AI hardware integration facility."
+    "Google ka AP mein naya AI hub - Andhra Pradesh mein banega Google ka naya AI hardware integration facility.",
+    "CPU ke andar ye kya chal raha hai - SoC yaani System on a Chip ka asli raaz"
   ],
   "themes": [
-    "cyber_city",
     "synthwave",
     "circuit",
     "aurora",
@@ -290,7 +289,8 @@
     "circuit",
     "matrix",
     "cyber_city",
-    "hologram"
+    "hologram",
+    "synthwave"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -312,13 +312,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17934060762164840",
-      "voice": "gemini-tts:Orus",
-      "label": "NEW INNOVATION",
-      "lang": "Hinglish",
-      "time": "2026-11-12T15:28"
-    },
     {
       "id": "18083258834345231",
       "voice": "gemini-tts:Orus",
@@ -871,6 +864,13 @@
       "label": "NEW INNOVATION",
       "lang": "Hinglish",
       "time": "2026-12-01T20:05"
+    },
+    {
+      "id": "18055452932818406",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-02T05:46"
     }
   ]
 }

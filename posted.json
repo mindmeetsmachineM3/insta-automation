@@ -227,10 +227,11 @@
     "https://inc42.com/buzz/ixana-nets-16-mn-to-build-a-new-wireless-layer-for-wearables/",
     "https://www.thehindu.com/news/national/arunachal-pradesh/anini-observatory-northeast-first-astro-tourism-arunachal-pradesh/article71759539.ece",
     "https://yourstory.com/2026/12/-google-to-build-ai-hardware-integration-facility-logistics-hub-in-andhra-pradesh",
-    "https://analyticsindiamag.com/ai-news/amazon-unveils-trainium3sr-chip-to-speed-up-ai-inference"
+    "https://analyticsindiamag.com/ai-news/amazon-unveils-trainium3sr-chip-to-speed-up-ai-inference",
+    "https://analyticsindiamag.com/ai-news/punes-unbox-robotics-partners-with-germanys-budde-group-to-expand-in-europe",
+    "https://analyticsindiamag.com/ai-news/waymo-taps-amd-for-onboard-computing-as-robotaxi-network-expands"
   ],
   "headlines": [
-    "Dual 200MP aur ARRI video - Flagship phone me cinematic ARRI video aur dual 200MP cameras",
     "Shanghai data centre mein $270M AI servers - Central-bank records se samne aaya 764 AI servers ka data",
     "Moto Edge 70 Neo vs rivals - Price, processors, display, battery aur camera comparison dekho",
     "200MP camera aur 7,800mAh battery? - Vivo ne naye phones ke saath Vivo Watch GT 2 smartwatch bhi debut ki hai.",
@@ -269,10 +270,10 @@
     "Anini ko mila pehla astro observatory - Arunachal Pradesh ke Anini mein khula naya astro tourism observatory.",
     "Google ka AP mein naya AI hub - Andhra Pradesh mein banega Google ka naya AI hardware integration facility.",
     "CPU ke andar ye kya chal raha hai - SoC yaani System on a Chip ka asli raaz",
-    "Trainium3SR chip kya hai? - Amazon ne fast AI inference ke liye naya hardware introduce kiya hai"
+    "Trainium3SR chip kya hai? - Amazon ne fast AI inference ke liye naya hardware introduce kiya hai",
+    "AMD chips se chalengi autonomous cabs? - Waymo ne real-time vehicle control ke liye AMD ke embedded processors chune hain."
   ],
   "themes": [
-    "circuit",
     "aurora",
     "manga",
     "cyber_city",
@@ -291,7 +292,8 @@
     "cyber_city",
     "hologram",
     "synthwave",
-    "circuit"
+    "circuit",
+    "aurora"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

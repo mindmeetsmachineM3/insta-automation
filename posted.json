@@ -235,10 +235,11 @@
     "https://economictimes.indiatimes.com/tech/artificial-intelligence/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues/articleshow/136400029.cms",
     "https://analyticsindiamag.com/ai-news/deepinder-goyal-opens-ether-enterprise-ai-platform-built-by-rogue-zomato-engineers",
     "https://yourstory.com/2026/12/fix-data-first-elastics-ajay-nair-taking-ai-from-pilot-to-production",
-    "https://yourstory.com/2026/12/from-connected-mobility-battery-intelligence-ursaas-attempt-predict-health-ev-batteries"
+    "https://yourstory.com/2026/12/from-connected-mobility-battery-intelligence-ursaas-attempt-predict-health-ev-batteries",
+    "https://www.livemint.com/technology/gadgets/lava-bold-n4-5g-bold-n4-pro-launching-in-india-on-december-9-shark-3-5g-virat-v2-timelines-revealed-11796295266997.html",
+    "https://economictimes.indiatimes.com/tech/technology/suspected-spy-china-chip-trail-and-willful-blindness-what-the-closed-door-nvidia-hearings-have-revealed/articleshow/136422293.cms"
   ],
   "headlines": [
-    "Drone hardware ya AI intelligence? - Imagine shifting from selling specs to delivering smart value.",
     "SpaceX ko 1 million satellites ki manzoori? - Trump administration ne SpaceX ke ambitious space data center plan ko green light di hai",
     "Dimaag jaisi chip, zero energy waste? - IISc Bengaluru ka brain-inspired neuromorphic chip design AI ka future badal sakta hai.",
     "Coforge ke Nuuron me AI patching - Enterprise platform Nuuron mein aayi automated AI cybersecurity patching.",
@@ -277,10 +278,10 @@
     "200 deeptech startups ko support - Axis Bank ka startup credit book abhi Rs 3,000 crore par hai.",
     "Tesla ka AI4.5 chip kyun ruka? - Memory bandwidth limits ke chalte Tesla ne AI4.5 chip ko production se pehle roka.",
     "Pilot se production tak - Ajay Nair shares secrets of moving enterprise AI projects from pilot phase to production.",
-    "Battery ki health pehle kaise pata chale? - Imagine an analytics tool predicting EV battery life before it fails."
+    "Battery ki health pehle kaise pata chale? - Imagine an analytics tool predicting EV battery life before it fails.",
+    "CEO se chip transfer par sawaal? - US senators ne closed hearings mein kiye kade sawaal"
   ],
   "themes": [
-    "cyber_city",
     "matrix",
     "hologram",
     "aurora",
@@ -299,7 +300,8 @@
     "hologram",
     "aurora",
     "sunset",
-    "synthwave"
+    "synthwave",
+    "matrix"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -321,13 +323,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17922713919243717",
-      "voice": "gemini-tts:Orus",
-      "label": "NEW INNOVATION",
-      "lang": "Hinglish",
-      "time": "2026-11-13T16:22"
-    },
     {
       "id": "17974801449236639",
       "voice": "gemini-tts:Orus",
@@ -880,6 +875,13 @@
       "label": "FUTURE TECH",
       "lang": "Hinglish",
       "time": "2026-12-03T10:15"
+    },
+    {
+      "id": "18393065914235365",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-03T16:06"
     }
   ]
 }

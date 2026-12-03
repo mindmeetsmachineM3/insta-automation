@@ -230,10 +230,10 @@
     "https://analyticsindiamag.com/ai-news/amazon-unveils-trainium3sr-chip-to-speed-up-ai-inference",
     "https://analyticsindiamag.com/ai-news/punes-unbox-robotics-partners-with-germanys-budde-group-to-expand-in-europe",
     "https://analyticsindiamag.com/ai-news/waymo-taps-amd-for-onboard-computing-as-robotaxi-network-expands",
-    "https://yourstory.com/2026/12/accenture-jio-to-form-new-company-with-480-mn-investment-for-ai-led-autonomous-offerings"
+    "https://yourstory.com/2026/12/accenture-jio-to-form-new-company-with-480-mn-investment-for-ai-led-autonomous-offerings",
+    "https://yourstory.com/2026/12/axis-bank-targets-200-deeptech-startups-expands-lending-portfolio"
   ],
   "headlines": [
-    "200MP camera aur 7,800mAh battery? - Vivo ne naye phones ke saath Vivo Watch GT 2 smartwatch bhi debut ki hai.",
     "Fussy mess se plug-and-play - Dekho kaise 3D printing abhi tak evolve ho gayi hai",
     "Nvidia ke AI servers kyun ruke? - Southeast Asia ke 4 deshon mein shipments par rok",
     "US chip curbs par China ka AI? - New restrictions and distillation crackdowns are slowing down artificial intelligence projects in China.",
@@ -272,10 +272,10 @@
     "Trainium3SR chip kya hai? - Amazon ne fast AI inference ke liye naya hardware introduce kiya hai",
     "AMD chips se chalengi autonomous cabs? - Waymo ne real-time vehicle control ke liye AMD ke embedded processors chune hain.",
     "Star Trek wala communicator ab sach hai - Sci-fi movies ka wireless communicator ab real life mein kaise kaam karta hai?",
-    "Jio aur Accenture ka naya venture - Accenture aur Jio ne AI-led autonomous offerings ke liye $480 million ka naya venture banaya hai."
+    "Jio aur Accenture ka naya venture - Accenture aur Jio ne AI-led autonomous offerings ke liye $480 million ka naya venture banaya hai.",
+    "200 deeptech startups ko support - Axis Bank ka startup credit book abhi Rs 3,000 crore par hai."
   ],
   "themes": [
-    "cyber_city",
     "hologram",
     "synthwave",
     "sunset",
@@ -294,7 +294,8 @@
     "circuit",
     "aurora",
     "manga",
-    "cyber_city"
+    "cyber_city",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -316,13 +317,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18011134979782130",
-      "voice": "gemini-tts:Orus",
-      "label": "SCI-FI TECH",
-      "lang": "Hinglish",
-      "time": "2026-11-12T21:34"
-    },
     {
       "id": "18112696169246230",
       "voice": "gemini-tts:Orus",
@@ -875,6 +869,13 @@
       "label": "SCI-FI TECH",
       "lang": "Hinglish",
       "time": "2026-12-03T01:14"
+    },
+    {
+      "id": "18392847154237159",
+      "voice": "gemini-tts:Orus",
+      "label": "FUTURE TECH",
+      "lang": "Hinglish",
+      "time": "2026-12-03T05:36"
     }
   ]
 }

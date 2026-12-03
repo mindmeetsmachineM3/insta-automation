@@ -232,10 +232,11 @@
     "https://analyticsindiamag.com/ai-news/waymo-taps-amd-for-onboard-computing-as-robotaxi-network-expands",
     "https://yourstory.com/2026/12/accenture-jio-to-form-new-company-with-480-mn-investment-for-ai-led-autonomous-offerings",
     "https://yourstory.com/2026/12/axis-bank-targets-200-deeptech-startups-expands-lending-portfolio",
-    "https://economictimes.indiatimes.com/tech/artificial-intelligence/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues/articleshow/136400029.cms"
+    "https://economictimes.indiatimes.com/tech/artificial-intelligence/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues/articleshow/136400029.cms",
+    "https://analyticsindiamag.com/ai-news/deepinder-goyal-opens-ether-enterprise-ai-platform-built-by-rogue-zomato-engineers",
+    "https://yourstory.com/2026/12/fix-data-first-elastics-ajay-nair-taking-ai-from-pilot-to-production"
   ],
   "headlines": [
-    "Nvidia ke AI servers kyun ruke? - Southeast Asia ke 4 deshon mein shipments par rok",
     "US chip curbs par China ka AI? - New restrictions and distillation crackdowns are slowing down artificial intelligence projects in China.",
     "Drone hardware ya AI intelligence? - Imagine shifting from selling specs to delivering smart value.",
     "SpaceX ko 1 million satellites ki manzoori? - Trump administration ne SpaceX ke ambitious space data center plan ko green light di hai",
@@ -274,10 +275,10 @@
     "Star Trek wala communicator ab sach hai - Sci-fi movies ka wireless communicator ab real life mein kaise kaam karta hai?",
     "Jio aur Accenture ka naya venture - Accenture aur Jio ne AI-led autonomous offerings ke liye $480 million ka naya venture banaya hai.",
     "200 deeptech startups ko support - Axis Bank ka startup credit book abhi Rs 3,000 crore par hai.",
-    "Tesla ka AI4.5 chip kyun ruka? - Memory bandwidth limits ke chalte Tesla ne AI4.5 chip ko production se pehle roka."
+    "Tesla ka AI4.5 chip kyun ruka? - Memory bandwidth limits ke chalte Tesla ne AI4.5 chip ko production se pehle roka.",
+    "Pilot se production tak - Ajay Nair shares secrets of moving enterprise AI projects from pilot phase to production."
   ],
   "themes": [
-    "synthwave",
     "sunset",
     "cyber_city",
     "matrix",
@@ -296,7 +297,8 @@
     "manga",
     "cyber_city",
     "hologram",
-    "aurora"
+    "aurora",
+    "sunset"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -318,13 +320,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18130793209882652",
-      "voice": "gemini-tts:Orus",
-      "label": "ROBOTICS",
-      "lang": "Hinglish",
-      "time": "2026-11-13T14:46"
-    },
     {
       "id": "17922713919243717",
       "voice": "gemini-tts:Orus",
@@ -877,6 +872,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-03T09:00"
+    },
+    {
+      "id": "18503410348106983",
+      "voice": "gemini-tts:Orus",
+      "label": "FUTURE TECH",
+      "lang": "Hinglish",
+      "time": "2026-12-03T10:15"
     }
   ]
 }

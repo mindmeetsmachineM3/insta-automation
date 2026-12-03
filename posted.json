@@ -232,7 +232,6 @@
     "https://analyticsindiamag.com/ai-news/waymo-taps-amd-for-onboard-computing-as-robotaxi-network-expands"
   ],
   "headlines": [
-    "Shanghai data centre mein $270M AI servers - Central-bank records se samne aaya 764 AI servers ka data",
     "Moto Edge 70 Neo vs rivals - Price, processors, display, battery aur camera comparison dekho",
     "200MP camera aur 7,800mAh battery? - Vivo ne naye phones ke saath Vivo Watch GT 2 smartwatch bhi debut ki hai.",
     "Fussy mess se plug-and-play - Dekho kaise 3D printing abhi tak evolve ho gayi hai",
@@ -271,10 +270,10 @@
     "Google ka AP mein naya AI hub - Andhra Pradesh mein banega Google ka naya AI hardware integration facility.",
     "CPU ke andar ye kya chal raha hai - SoC yaani System on a Chip ka asli raaz",
     "Trainium3SR chip kya hai? - Amazon ne fast AI inference ke liye naya hardware introduce kiya hai",
-    "AMD chips se chalengi autonomous cabs? - Waymo ne real-time vehicle control ke liye AMD ke embedded processors chune hain."
+    "AMD chips se chalengi autonomous cabs? - Waymo ne real-time vehicle control ke liye AMD ke embedded processors chune hain.",
+    "Star Trek wala communicator ab sach hai - Sci-fi movies ka wireless communicator ab real life mein kaise kaam karta hai?"
   ],
   "themes": [
-    "aurora",
     "manga",
     "cyber_city",
     "hologram",
@@ -293,7 +292,8 @@
     "hologram",
     "synthwave",
     "circuit",
-    "aurora"
+    "aurora",
+    "manga"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -315,13 +315,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18113884838618020",
-      "voice": "gemini-tts:Orus",
-      "label": "MECHATRONICS",
-      "lang": "Hinglish",
-      "time": "2026-11-12T18:38"
-    },
     {
       "id": "18011134979782130",
       "voice": "gemini-tts:Orus",
@@ -874,6 +867,13 @@
       "label": "FUTURE TECH",
       "lang": "Hinglish",
       "time": "2026-12-02T09:21"
+    },
+    {
+      "id": "17897750637617593",
+      "voice": "gemini-tts:Orus",
+      "label": "SCI-FI TECH",
+      "lang": "Hinglish",
+      "time": "2026-12-03T01:14"
     }
   ]
 }

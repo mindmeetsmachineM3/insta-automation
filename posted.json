@@ -231,10 +231,10 @@
     "https://analyticsindiamag.com/ai-news/punes-unbox-robotics-partners-with-germanys-budde-group-to-expand-in-europe",
     "https://analyticsindiamag.com/ai-news/waymo-taps-amd-for-onboard-computing-as-robotaxi-network-expands",
     "https://yourstory.com/2026/12/accenture-jio-to-form-new-company-with-480-mn-investment-for-ai-led-autonomous-offerings",
-    "https://yourstory.com/2026/12/axis-bank-targets-200-deeptech-startups-expands-lending-portfolio"
+    "https://yourstory.com/2026/12/axis-bank-targets-200-deeptech-startups-expands-lending-portfolio",
+    "https://economictimes.indiatimes.com/tech/artificial-intelligence/tesla-scraps-ai4-5-chip-over-memory-bandwidth-issues/articleshow/136400029.cms"
   ],
   "headlines": [
-    "Fussy mess se plug-and-play - Dekho kaise 3D printing abhi tak evolve ho gayi hai",
     "Nvidia ke AI servers kyun ruke? - Southeast Asia ke 4 deshon mein shipments par rok",
     "US chip curbs par China ka AI? - New restrictions and distillation crackdowns are slowing down artificial intelligence projects in China.",
     "Drone hardware ya AI intelligence? - Imagine shifting from selling specs to delivering smart value.",
@@ -273,10 +273,10 @@
     "AMD chips se chalengi autonomous cabs? - Waymo ne real-time vehicle control ke liye AMD ke embedded processors chune hain.",
     "Star Trek wala communicator ab sach hai - Sci-fi movies ka wireless communicator ab real life mein kaise kaam karta hai?",
     "Jio aur Accenture ka naya venture - Accenture aur Jio ne AI-led autonomous offerings ke liye $480 million ka naya venture banaya hai.",
-    "200 deeptech startups ko support - Axis Bank ka startup credit book abhi Rs 3,000 crore par hai."
+    "200 deeptech startups ko support - Axis Bank ka startup credit book abhi Rs 3,000 crore par hai.",
+    "Tesla ka AI4.5 chip kyun ruka? - Memory bandwidth limits ke chalte Tesla ne AI4.5 chip ko production se pehle roka."
   ],
   "themes": [
-    "hologram",
     "synthwave",
     "sunset",
     "cyber_city",
@@ -295,7 +295,8 @@
     "aurora",
     "manga",
     "cyber_city",
-    "hologram"
+    "hologram",
+    "aurora"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -317,13 +318,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18112696169246230",
-      "voice": "gemini-tts:Orus",
-      "label": "ROBOTICS",
-      "lang": "Hinglish",
-      "time": "2026-11-13T12:46"
-    },
     {
       "id": "18130793209882652",
       "voice": "gemini-tts:Orus",
@@ -876,6 +870,13 @@
       "label": "FUTURE TECH",
       "lang": "Hinglish",
       "time": "2026-12-03T05:36"
+    },
+    {
+      "id": "17958454986038560",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2026-12-03T09:00"
     }
   ]
 }

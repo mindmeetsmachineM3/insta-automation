@@ -245,10 +245,10 @@
     "https://analyticsindiamag.com/ai-news/samsung-says-it-has-land-secured-for-11-us-chip-factories",
     "https://newatlas.com/motorcycles/mwm-custom-xtrememax-v2/",
     "https://hackaday.com/2026/12/04/meshtastic-pager-rebuild-gets-phone-paring-product-launch/",
-    "https://newatlas.com/aircraft/embraer-auto-takeoff-system-eats-commerical-certification/"
+    "https://newatlas.com/aircraft/embraer-auto-takeoff-system-eats-commerical-certification/",
+    "https://interestingengineering.com/transportation/updated-buick-gl8-encasa-phev-minivan-launches-china-738-hp"
   ],
   "headlines": [
-    "15 billion dollar ka data center? - JERA Japan me $15 billion ka hyperscale data center plan kar raha hai near Tokyo.",
     "10,000 jobs par AI ka asar - SAP kar raha hai global level par bada restructuring",
     "Kachre se banti hai ye battery - IIT Mandi ki agricultural waste se bani supercapacitor tech.",
     "Smartphone prices mein 17% ka jump - Pichle 12 mahino mein smartphones, laptops aur tablets hue mehange",
@@ -287,10 +287,10 @@
     "Zinda kabootar bane bio-drones? - Russian startup Neiry ne pigeons me neural implants lagakar land surveying ke liye bio-drones banaye.",
     "11 naye chip factories ka plan? - Samsung ne US mein advanced semiconductor manufacturing ke liye zameen secure kar li hai.",
     "Purana pager bana Meshtastic node? - Motorola T900 pager design ab smartphone pairing ke saath commercial product ban gaya hai.",
-    "Kya plane khud takeoff karega? - Brazil's aviation agency certifies Embraer Auto Takeoff System for commercial airliners."
+    "Kya plane khud takeoff karega? - Brazil's aviation agency certifies Embraer Auto Takeoff System for commercial airliners.",
+    "882 miles range aur 738 hp? - 67-kWh battery pack ke saath naye vehicle powertrain ke specs."
   ],
   "themes": [
-    "synthwave",
     "circuit",
     "matrix",
     "cyber_city",
@@ -309,7 +309,8 @@
     "aurora",
     "cyber_city",
     "synthwave",
-    "sunset"
+    "sunset",
+    "matrix"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -331,13 +332,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18102936068422583",
-      "voice": "gemini-tts:Orus",
-      "label": "FUTURE TECH",
-      "lang": "Hinglish",
-      "time": "2026-11-14T15:05"
-    },
     {
       "id": "18111775201918278",
       "voice": "gemini-tts:Orus",
@@ -890,6 +884,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-05T17:19"
+    },
+    {
+      "id": "18403213612202153",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-05T18:29"
     }
   ]
 }

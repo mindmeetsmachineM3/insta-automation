@@ -239,10 +239,12 @@
     "https://www.livemint.com/technology/gadgets/lava-bold-n4-5g-bold-n4-pro-launching-in-india-on-december-9-shark-3-5g-virat-v2-timelines-revealed-11796295266997.html",
     "https://economictimes.indiatimes.com/tech/technology/suspected-spy-china-chip-trail-and-willful-blindness-what-the-closed-door-nvidia-hearings-have-revealed/articleshow/136422293.cms",
     "https://analyticsindiamag.com/deep-tech/indias-physical-ai-data-boom-has-a-dirty-secret",
-    "https://newatlas.com/technology/neiry-cyborg-pigeons-camera-drones/"
+    "https://newatlas.com/technology/neiry-cyborg-pigeons-camera-drones/",
+    "https://analyticsindiamag.com/ai-news/mistral-launches-crashtral-an-ai-model-that-predicts-vehicle-crash-outcomes-in-seconds",
+    "https://analyticsindiamag.com/deep-tech/satellite-internet-wants-a-seat-on-indias-telecom-tower-not-every-rooftop",
+    "https://analyticsindiamag.com/ai-news/samsung-says-it-has-land-secured-for-11-us-chip-factories"
   ],
   "headlines": [
-    "Coforge ke Nuuron me AI patching - Enterprise platform Nuuron mein aayi automated AI cybersecurity patching.",
     "Number badle bina data plan kaise? - Jio aur Verizon jaise operators ke sath international data plans bina number badle khareedien.",
     "EV rental ke saath instant job? - Imagine ek single platform jo gig riders ko EV scooter, orders aur financial tools ek saath connect kar de.",
     "15 billion dollar ka data center? - JERA Japan me $15 billion ka hyperscale data center plan kar raha hai near Tokyo.",
@@ -281,10 +283,10 @@
     "Battery ki health pehle kaise pata chale? - Imagine an analytics tool predicting EV battery life before it fails.",
     "CEO se chip transfer par sawaal? - US senators ne closed hearings mein kiye kade sawaal",
     "Bharat me robots kaise seekh rahe hain? - Indian physical AI startups real-world data collect karke robots ko train kar rahe hain.",
-    "Zinda kabootar bane bio-drones? - Russian startup Neiry ne pigeons me neural implants lagakar land surveying ke liye bio-drones banaye."
+    "Zinda kabootar bane bio-drones? - Russian startup Neiry ne pigeons me neural implants lagakar land surveying ke liye bio-drones banaye.",
+    "11 naye chip factories ka plan? - Samsung ne US mein advanced semiconductor manufacturing ke liye zameen secure kar li hai."
   ],
   "themes": [
-    "aurora",
     "cyber_city",
     "sunset",
     "synthwave",
@@ -303,7 +305,8 @@
     "synthwave",
     "matrix",
     "hologram",
-    "aurora"
+    "aurora",
+    "cyber_city"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

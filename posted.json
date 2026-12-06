@@ -253,7 +253,6 @@
     "https://yourstory.com/2026/12/one-rule-many-roads-cafe-iii-and-the-race-between-evs-hybrids-and-efficient-engines"
   ],
   "headlines": [
-    "LCD screen ke andar ye kya hai? - Liquid crystals light block kaise karte hain?",
     "Phone ki battery phool kyun jati hai? - Jaanlo lithium-ion batteries ke andar gas banne ka asli scientific reason.",
     "Healthy packet, hidden warning? - Kya guilt-free snack packets par jaldi aayenge strict salt aur sugar warning labels?",
     "Nvidia CEO wapas aaye, deepfakes bane? - Jensen Huang ke Nvidia return karte hi internet par AI parody deepfakes ki baadh aa gayi.",
@@ -292,10 +291,10 @@
     "882 miles range aur 738 hp? - 67-kWh battery pack ke saath naye vehicle powertrain ke specs.",
     "Laser se pathhar pighla diya - Terrawave ne laser beam se solid basalt melt kar diya hai.",
     "16 GPUs se military base track? - Chinese researchers ki AI model aur satellite tech se Iran ne US bases monitor kiye.",
-    "Car companies ki grading kaise hoti hai? - CAFE rules EV, hybrid aur regular petrol-diesel sabhi cars par apply hote hain."
+    "Car companies ki grading kaise hoti hai? - CAFE rules EV, hybrid aur regular petrol-diesel sabhi cars par apply hote hain.",
+    "Atomic clock se location kaise? - ISRO ke NVS-01 satellite me laga Rubidium clock navigation ko nanosecond precision deta hai."
   ],
   "themes": [
-    "hologram",
     "synthwave",
     "circuit",
     "aurora",
@@ -314,7 +313,8 @@
     "matrix",
     "cyber_city",
     "manga",
-    "sunset"
+    "sunset",
+    "circuit"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -336,13 +336,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18033422504683324",
-      "voice": "gemini-tts:Orus",
-      "label": "SCI-FI TECH",
-      "lang": "Hinglish",
-      "time": "2026-11-14T20:13"
-    },
     {
       "id": "18160152703515449",
       "voice": "gemini-tts:Orus",
@@ -895,6 +888,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-12-06T11:03"
+    },
+    {
+      "id": "17932453500183433",
+      "voice": "gemini-tts:Orus",
+      "label": "NEW INNOVATION",
+      "lang": "Hinglish",
+      "time": "2026-12-06T15:58"
     }
   ]
 }

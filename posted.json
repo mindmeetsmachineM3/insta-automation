@@ -248,10 +248,11 @@
     "https://newatlas.com/aircraft/embraer-auto-takeoff-system-eats-commerical-certification/",
     "https://interestingengineering.com/transportation/updated-buick-gl8-encasa-phev-minivan-launches-china-738-hp",
     "https://newatlas.com/energy/terrawave-laser-drilling-geothermal-rock-quaise/",
-    "https://interestingengineering.com/military/nvidia-chips-train-chinese-satellite"
+    "https://interestingengineering.com/military/nvidia-chips-train-chinese-satellite",
+    "https://www.thehindu.com/sci-tech/technology/how-are-wearable-makers-experimenting-with-screen-less-gadgets-explained/article71780144.ece",
+    "https://yourstory.com/2026/12/one-rule-many-roads-cafe-iii-and-the-race-between-evs-hybrids-and-efficient-engines"
   ],
   "headlines": [
-    "Smartphone prices mein 17% ka jump - Pichle 12 mahino mein smartphones, laptops aur tablets hue mehange",
     "LCD screen ke andar ye kya hai? - Liquid crystals light block kaise karte hain?",
     "Phone ki battery phool kyun jati hai? - Jaanlo lithium-ion batteries ke andar gas banne ka asli scientific reason.",
     "Healthy packet, hidden warning? - Kya guilt-free snack packets par jaldi aayenge strict salt aur sugar warning labels?",
@@ -290,10 +291,10 @@
     "Kya plane khud takeoff karega? - Brazil's aviation agency certifies Embraer Auto Takeoff System for commercial airliners.",
     "882 miles range aur 738 hp? - 67-kWh battery pack ke saath naye vehicle powertrain ke specs.",
     "Laser se pathhar pighla diya - Terrawave ne laser beam se solid basalt melt kar diya hai.",
-    "16 GPUs se military base track? - Chinese researchers ki AI model aur satellite tech se Iran ne US bases monitor kiye."
+    "16 GPUs se military base track? - Chinese researchers ki AI model aur satellite tech se Iran ne US bases monitor kiye.",
+    "Car companies ki grading kaise hoti hai? - CAFE rules EV, hybrid aur regular petrol-diesel sabhi cars par apply hote hain."
   ],
   "themes": [
-    "cyber_city",
     "hologram",
     "synthwave",
     "circuit",
@@ -312,7 +313,8 @@
     "sunset",
     "matrix",
     "cyber_city",
-    "manga"
+    "manga",
+    "sunset"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

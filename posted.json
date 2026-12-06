@@ -247,10 +247,10 @@
     "https://hackaday.com/2026/12/04/meshtastic-pager-rebuild-gets-phone-paring-product-launch/",
     "https://newatlas.com/aircraft/embraer-auto-takeoff-system-eats-commerical-certification/",
     "https://interestingengineering.com/transportation/updated-buick-gl8-encasa-phev-minivan-launches-china-738-hp",
-    "https://newatlas.com/energy/terrawave-laser-drilling-geothermal-rock-quaise/"
+    "https://newatlas.com/energy/terrawave-laser-drilling-geothermal-rock-quaise/",
+    "https://interestingengineering.com/military/nvidia-chips-train-chinese-satellite"
   ],
   "headlines": [
-    "Kachre se banti hai ye battery - IIT Mandi ki agricultural waste se bani supercapacitor tech.",
     "Smartphone prices mein 17% ka jump - Pichle 12 mahino mein smartphones, laptops aur tablets hue mehange",
     "LCD screen ke andar ye kya hai? - Liquid crystals light block kaise karte hain?",
     "Phone ki battery phool kyun jati hai? - Jaanlo lithium-ion batteries ke andar gas banne ka asli scientific reason.",
@@ -289,10 +289,10 @@
     "Purana pager bana Meshtastic node? - Motorola T900 pager design ab smartphone pairing ke saath commercial product ban gaya hai.",
     "Kya plane khud takeoff karega? - Brazil's aviation agency certifies Embraer Auto Takeoff System for commercial airliners.",
     "882 miles range aur 738 hp? - 67-kWh battery pack ke saath naye vehicle powertrain ke specs.",
-    "Laser se pathhar pighla diya - Terrawave ne laser beam se solid basalt melt kar diya hai."
+    "Laser se pathhar pighla diya - Terrawave ne laser beam se solid basalt melt kar diya hai.",
+    "16 GPUs se military base track? - Chinese researchers ki AI model aur satellite tech se Iran ne US bases monitor kiye."
   ],
   "themes": [
-    "matrix",
     "cyber_city",
     "hologram",
     "synthwave",
@@ -311,7 +311,8 @@
     "synthwave",
     "sunset",
     "matrix",
-    "cyber_city"
+    "cyber_city",
+    "manga"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -333,13 +334,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18160419211523498",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-11-14T18:54"
-    },
     {
       "id": "18033422504683324",
       "voice": "gemini-tts:Orus",
@@ -892,6 +886,13 @@
       "label": "SCI-FI TECH",
       "lang": "Hinglish",
       "time": "2026-12-05T21:27"
+    },
+    {
+      "id": "17918377524281903",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-06T11:03"
     }
   ]
 }

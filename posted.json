@@ -251,10 +251,10 @@
     "https://interestingengineering.com/military/nvidia-chips-train-chinese-satellite",
     "https://www.thehindu.com/sci-tech/technology/how-are-wearable-makers-experimenting-with-screen-less-gadgets-explained/article71780144.ece",
     "https://yourstory.com/2026/12/one-rule-many-roads-cafe-iii-and-the-race-between-evs-hybrids-and-efficient-engines",
-    "https://interestingengineering.com/ai-robotics/sans-ai-font-rmit-text-scrapers"
+    "https://interestingengineering.com/ai-robotics/sans-ai-font-rmit-text-scrapers",
+    "https://www.livemint.com/technology/iphone-18-india-price-tipped-to-approach-1-lakh-but-will-its-battery-and-a20-chip-justify-the-cost-what-we-know-so-far-11796487732851.html"
   ],
   "headlines": [
-    "Healthy packet, hidden warning? - Kya guilt-free snack packets par jaldi aayenge strict salt aur sugar warning labels?",
     "Nvidia CEO wapas aaye, deepfakes bane? - Jensen Huang ke Nvidia return karte hi internet par AI parody deepfakes ki baadh aa gayi.",
     "5 lakh ka naya AI laptop - HP OmniBook Ultra 16 launch hua Bharat mein",
     "Ring me hidden sensor - Kaise ek chhota Hall effect sensor magnetic field ko detect karta hai",
@@ -293,10 +293,10 @@
     "16 GPUs se military base track? - Chinese researchers ki AI model aur satellite tech se Iran ne US bases monitor kiye.",
     "Car companies ki grading kaise hoti hai? - CAFE rules EV, hybrid aur regular petrol-diesel sabhi cars par apply hote hain.",
     "Atomic clock se location kaise? - ISRO ke NVS-01 satellite me laga Rubidium clock navigation ko nanosecond precision deta hai.",
-    "Scrapers se bachane wala naya font? - RMIT University ne banaya ek special font aur Chrome extension jo AI scraping rokeyga."
+    "Scrapers se bachane wala naya font? - RMIT University ne banaya ek special font aur Chrome extension jo AI scraping rokeyga.",
+    "Mobile battery me aisi chemical magic? - LiFePO4 batteries kyun hoti hain sabse safe aur long-lasting?"
   ],
   "themes": [
-    "circuit",
     "aurora",
     "manga",
     "cyber_city",
@@ -315,7 +315,8 @@
     "manga",
     "sunset",
     "circuit",
-    "aurora"
+    "aurora",
+    "matrix"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -337,13 +338,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18133830538797030",
-      "voice": "gemini-tts:Orus",
-      "label": "FUTURE TECH",
-      "lang": "Hinglish",
-      "time": "2026-11-15T14:07"
-    },
     {
       "id": "17943684945394202",
       "voice": "gemini-tts:Orus",
@@ -896,6 +890,13 @@
       "label": "NEW INNOVATION",
       "lang": "Hinglish",
       "time": "2026-12-06T17:11"
+    },
+    {
+      "id": "18135668269775206",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-06T18:58"
     }
   ]
 }

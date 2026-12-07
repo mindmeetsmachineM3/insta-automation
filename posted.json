@@ -255,10 +255,10 @@
     "https://www.livemint.com/technology/iphone-18-india-price-tipped-to-approach-1-lakh-but-will-its-battery-and-a20-chip-justify-the-cost-what-we-know-so-far-11796487732851.html",
     "https://interestingengineering.com/science/chinas-underwater-robot-logs-1000-dives",
     "https://analyticsindiamag.com/ai-news/hcltech-explores-500-million-ai-and-deeptech-investment-fund-report",
-    "https://www.livemint.com/technology/safeguards-for-autonomous-systems-must-advance-alongside-ai-capabilities-rbi-dy-guv-11796660404200.html"
+    "https://www.livemint.com/technology/safeguards-for-autonomous-systems-must-advance-alongside-ai-capabilities-rbi-dy-guv-11796660404200.html",
+    "https://newatlas.com/automotive/lucid-gravity-guinness-record-distance-single-charge/"
   ],
   "headlines": [
-    "Personal AI agents, customer ka malik kaun? - Imagine karo ek aisa AI jo aapki grocery aur banking khud sambhale.",
     "Sunte bina video samajhna? - KAIST ki nayi AI technology ab lip reading ko asaan banayegi.",
     "Astrobase ko mile 75M dollars - Series A funding ke baad ab rocket engine testing aur manufacturing facilities par focus.",
     "Agentic AI data centres me kya badal raha hai? - New systems drive higher demand for CPUs alongside GPUs.",
@@ -297,10 +297,10 @@
     "32,768 vibrations ka raaz? - Kaise ek chhota quartz crystal aur binary math milkar perfect 1 second banate hain.",
     "Bina springs ke rover kaise chala? - ISRO ke Pragyan rover ne Moon par balance ke liye springs ki jagah rocker-bogie mechanism use kiya.",
     "Robot jumping par gear kyun nahi toot-te? - Quadruped robots ke legs impact absorb karne ke liye Quasi-Direct Drive actuators use karte hain.",
-    "AI speed badhi, par safety kaise? - RBI Deputy Governor highlights need for stronger safeguards and autonomous system focus in finance"
+    "AI speed badhi, par safety kaise? - RBI Deputy Governor highlights need for stronger safeguards and autonomous system focus in finance",
+    "623 miles bina plug in kiye - Lucid Gravity SUV ne set kiya naya Guinness World Record!"
   ],
   "themes": [
-    "synthwave",
     "matrix",
     "hologram",
     "aurora",
@@ -319,7 +319,8 @@
     "circuit",
     "sunset",
     "matrix",
-    "hologram"
+    "hologram",
+    "synthwave"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -341,13 +342,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17878144923650551",
-      "voice": "gemini-tts:Orus",
-      "label": "FUTURE TECH",
-      "lang": "Hinglish",
-      "time": "2026-11-18T18:27"
-    },
     {
       "id": "17885057931535243",
       "voice": "gemini-tts:Orus",
@@ -900,6 +894,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-07T21:58"
+    },
+    {
+      "id": "18122401895080200",
+      "voice": "gemini-tts:Orus",
+      "label": "MECHATRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-07T23:21"
     }
   ]
 }

@@ -257,7 +257,6 @@
     "https://analyticsindiamag.com/ai-news/hcltech-explores-500-million-ai-and-deeptech-investment-fund-report"
   ],
   "headlines": [
-    "January me aayega Samsung ka robot? - Samsung ne board ko humanoid robot prototype dikhaya. Public debut January me planned hai.",
     "Bharat ki pehli desi chip kaise bani? - IIT Madras ke SHAKTI processor ki kahani aur RISC-V tech ka kamaal.",
     "Zero backlash kaise milta hai? - Humanoid robots mein aisi kya special gear technology hoti hai?",
     "Personal AI agents, customer ka malik kaun? - Imagine karo ek aisa AI jo aapki grocery aur banking khud sambhale.",
@@ -296,10 +295,10 @@
     "Mobile battery me aisi chemical magic? - LiFePO4 batteries kyun hoti hain sabse safe aur long-lasting?",
     "1000 dives pure - China ka Haima ROV 20,000 feet ki gahrai tak pahunch gaya.",
     "$500 million ka naya fund? - HCLTech AI, deep-tech startups aur semiconductors me invest karne ki taiyari me hai.",
-    "32,768 vibrations ka raaz? - Kaise ek chhota quartz crystal aur binary math milkar perfect 1 second banate hain."
+    "32,768 vibrations ka raaz? - Kaise ek chhota quartz crystal aur binary math milkar perfect 1 second banate hain.",
+    "Bina springs ke rover kaise chala? - ISRO ke Pragyan rover ne Moon par balance ke liye springs ki jagah rocker-bogie mechanism use kiya."
   ],
   "themes": [
-    "hologram",
     "aurora",
     "sunset",
     "synthwave",
@@ -318,7 +317,8 @@
     "matrix",
     "hologram",
     "manga",
-    "circuit"
+    "circuit",
+    "sunset"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -340,13 +340,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18430862302154173",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-11-16T13:16"
-    },
     {
       "id": "17940858399125588",
       "voice": "gemini-tts:Orus",
@@ -899,6 +892,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-12-07T16:28"
+    },
+    {
+      "id": "18149165194597596",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2026-12-07T17:38"
     }
   ]
 }

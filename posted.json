@@ -256,10 +256,10 @@
     "https://interestingengineering.com/science/chinas-underwater-robot-logs-1000-dives",
     "https://analyticsindiamag.com/ai-news/hcltech-explores-500-million-ai-and-deeptech-investment-fund-report",
     "https://www.livemint.com/technology/safeguards-for-autonomous-systems-must-advance-alongside-ai-capabilities-rbi-dy-guv-11796660404200.html",
-    "https://newatlas.com/automotive/lucid-gravity-guinness-record-distance-single-charge/"
+    "https://newatlas.com/automotive/lucid-gravity-guinness-record-distance-single-charge/",
+    "https://inc42.com/features/skyroots-breakout-year-from-vikram-1-to-unicorn-club/"
   ],
   "headlines": [
-    "Sunte bina video samajhna? - KAIST ki nayi AI technology ab lip reading ko asaan banayegi.",
     "Astrobase ko mile 75M dollars - Series A funding ke baad ab rocket engine testing aur manufacturing facilities par focus.",
     "Agentic AI data centres me kya badal raha hai? - New systems drive higher demand for CPUs alongside GPUs.",
     "Plastic se pani kaise saaf hoga? - IIT Guwahati ki nayi tech jo industrial wastewater ko drinkable banati hai.",
@@ -298,10 +298,10 @@
     "Bina springs ke rover kaise chala? - ISRO ke Pragyan rover ne Moon par balance ke liye springs ki jagah rocker-bogie mechanism use kiya.",
     "Robot jumping par gear kyun nahi toot-te? - Quadruped robots ke legs impact absorb karne ke liye Quasi-Direct Drive actuators use karte hain.",
     "AI speed badhi, par safety kaise? - RBI Deputy Governor highlights need for stronger safeguards and autonomous system focus in finance",
-    "623 miles bina plug in kiye - Lucid Gravity SUV ne set kiya naya Guinness World Record!"
+    "623 miles bina plug in kiye - Lucid Gravity SUV ne set kiya naya Guinness World Record!",
+    "Pehli hi flight mein orbit? - Imagine ek naya launch vehicle apne pehle hi prayas mein seedhe space mein orbit tak pahunch jaye!"
   ],
   "themes": [
-    "matrix",
     "hologram",
     "aurora",
     "cyber_city",
@@ -320,7 +320,8 @@
     "sunset",
     "matrix",
     "hologram",
-    "synthwave"
+    "synthwave",
+    "circuit"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

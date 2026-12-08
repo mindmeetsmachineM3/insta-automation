@@ -261,10 +261,10 @@
     "https://analyticsindiamag.com/ai-news/cyient-semiconductors-taps-cg-semi-to-bring-chip-testing-to-india",
     "https://analyticsindiamag.com/ai-news/tcs-becomes-first-systems-integrator-to-build-solutions-with-mistrals-crash-ai",
     "https://www.livemint.com/technology/tech-news/iphone-18-launch-tipped-for-march-2027-with-bigger-battery-a20-chip-what-to-expect-11796706866494.html",
-    "https://interestingengineering.com/ai-robotics/hyundais-robot-takes-first-assignment"
+    "https://interestingengineering.com/ai-robotics/hyundais-robot-takes-first-assignment",
+    "https://newatlas.com/motorcycles/lyric-vinyl/"
   ],
   "headlines": [
-    "Robot chalate hain air se? - Pneumatic artificial muscles insaan jaisi flexibility kaise dete hain",
     "China me mile Nvidia servers? - Gigabyte ne traced kiya AI servers ko ek Malaysian customer tak.",
     "Quantum security me bada flaw? - Anthropic quantum computing se bachne wali encryption ki serious weakness reveal karega.",
     "Software deployment ghanton mein kaise hoga? - Forward-deployed AI agents enterprise setups ko customized aur fast kaise bana sakte hain.",
@@ -303,10 +303,10 @@
     "Pehli hi flight mein orbit? - Imagine ek naya launch vehicle apne pehle hi prayas mein seedhe space mein orbit tak pahunch jaye!",
     "2nm chip aur 9GB RAM? - Leaks ke hisaab se isme 4,430 mAh battery aur naya processor mil sakta hai.",
     "Nuclear waste par naya MobED robot kaise? - Hyundai aur Kia ne mass-produced MobED robot ki pehli industrial deployment start ki hai.",
-    "Paani se bomb defuse kaise hota hai? - DRDO ka Daksh robot IEDs ko blast kiye bina water jet disruptor se disarm karta hai."
+    "Paani se bomb defuse kaise hota hai? - DRDO ka Daksh robot IEDs ko blast kiye bina water jet disruptor se disarm karta hai.",
+    "Retro look, par gearbox gayab? - Lyric Cycles ne launch ki 1970s cafe racer style wali electric motorcycle Vinyl."
   ],
   "themes": [
-    "synthwave",
     "sunset",
     "matrix",
     "cyber_city",
@@ -325,7 +325,8 @@
     "circuit",
     "aurora",
     "sunset",
-    "hologram"
+    "hologram",
+    "manga"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -347,13 +348,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18149503972582801",
-      "voice": "gemini-tts:Orus",
-      "label": "FUTURE TECH",
-      "lang": "Hinglish",
-      "time": "2026-11-19T17:30"
-    },
     {
       "id": "18049986866820760",
       "voice": "gemini-tts:Orus",
@@ -906,6 +900,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-08T19:34"
+    },
+    {
+      "id": "18650808286024398",
+      "voice": "gemini-tts:Orus",
+      "label": "MECHATRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-08T21:39"
     }
   ]
 }

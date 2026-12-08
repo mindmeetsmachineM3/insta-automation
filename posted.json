@@ -262,10 +262,10 @@
     "https://analyticsindiamag.com/ai-news/tcs-becomes-first-systems-integrator-to-build-solutions-with-mistrals-crash-ai",
     "https://www.livemint.com/technology/tech-news/iphone-18-launch-tipped-for-march-2027-with-bigger-battery-a20-chip-what-to-expect-11796706866494.html",
     "https://interestingengineering.com/ai-robotics/hyundais-robot-takes-first-assignment",
-    "https://newatlas.com/motorcycles/lyric-vinyl/"
+    "https://newatlas.com/motorcycles/lyric-vinyl/",
+    "https://analyticsindiamag.com/ai-features/enterprises-got-serious-about-putting-ai-to-work-in-2026-14-deployments-that-prove-it"
   ],
   "headlines": [
-    "China me mile Nvidia servers? - Gigabyte ne traced kiya AI servers ko ek Malaysian customer tak.",
     "Quantum security me bada flaw? - Anthropic quantum computing se bachne wali encryption ki serious weakness reveal karega.",
     "Software deployment ghanton mein kaise hoga? - Forward-deployed AI agents enterprise setups ko customized aur fast kaise bana sakte hain.",
     "Military drones ki battery hogi behtar - DARPA ka Albatross project badhayega drones ka flight time.",
@@ -304,10 +304,10 @@
     "2nm chip aur 9GB RAM? - Leaks ke hisaab se isme 4,430 mAh battery aur naya processor mil sakta hai.",
     "Nuclear waste par naya MobED robot kaise? - Hyundai aur Kia ne mass-produced MobED robot ki pehli industrial deployment start ki hai.",
     "Paani se bomb defuse kaise hota hai? - DRDO ka Daksh robot IEDs ko blast kiye bina water jet disruptor se disarm karta hai.",
-    "Retro look, par gearbox gayab? - Lyric Cycles ne launch ki 1970s cafe racer style wali electric motorcycle Vinyl."
+    "Retro look, par gearbox gayab? - Lyric Cycles ne launch ki 1970s cafe racer style wali electric motorcycle Vinyl.",
+    "Dukan ka stock AI sambhale toh? - Agentic commerce idea jo inventory tracking aur wholesale orders ko automate kar sakta hai."
   ],
   "themes": [
-    "sunset",
     "matrix",
     "cyber_city",
     "manga",
@@ -326,7 +326,8 @@
     "aurora",
     "sunset",
     "hologram",
-    "manga"
+    "manga",
+    "synthwave"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

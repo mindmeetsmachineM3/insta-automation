@@ -257,10 +257,12 @@
     "https://analyticsindiamag.com/ai-news/hcltech-explores-500-million-ai-and-deeptech-investment-fund-report",
     "https://www.livemint.com/technology/safeguards-for-autonomous-systems-must-advance-alongside-ai-capabilities-rbi-dy-guv-11796660404200.html",
     "https://newatlas.com/automotive/lucid-gravity-guinness-record-distance-single-charge/",
-    "https://inc42.com/features/skyroots-breakout-year-from-vikram-1-to-unicorn-club/"
+    "https://inc42.com/features/skyroots-breakout-year-from-vikram-1-to-unicorn-club/",
+    "https://analyticsindiamag.com/ai-news/cyient-semiconductors-taps-cg-semi-to-bring-chip-testing-to-india",
+    "https://analyticsindiamag.com/ai-news/tcs-becomes-first-systems-integrator-to-build-solutions-with-mistrals-crash-ai",
+    "https://www.livemint.com/technology/tech-news/iphone-18-launch-tipped-for-march-2027-with-bigger-battery-a20-chip-what-to-expect-11796706866494.html"
   ],
   "headlines": [
-    "Astrobase ko mile 75M dollars - Series A funding ke baad ab rocket engine testing aur manufacturing facilities par focus.",
     "Agentic AI data centres me kya badal raha hai? - New systems drive higher demand for CPUs alongside GPUs.",
     "Plastic se pani kaise saaf hoga? - IIT Guwahati ki nayi tech jo industrial wastewater ko drinkable banati hai.",
     "Robot chalate hain air se? - Pneumatic artificial muscles insaan jaisi flexibility kaise dete hain",
@@ -299,10 +301,10 @@
     "Robot jumping par gear kyun nahi toot-te? - Quadruped robots ke legs impact absorb karne ke liye Quasi-Direct Drive actuators use karte hain.",
     "AI speed badhi, par safety kaise? - RBI Deputy Governor highlights need for stronger safeguards and autonomous system focus in finance",
     "623 miles bina plug in kiye - Lucid Gravity SUV ne set kiya naya Guinness World Record!",
-    "Pehli hi flight mein orbit? - Imagine ek naya launch vehicle apne pehle hi prayas mein seedhe space mein orbit tak pahunch jaye!"
+    "Pehli hi flight mein orbit? - Imagine ek naya launch vehicle apne pehle hi prayas mein seedhe space mein orbit tak pahunch jaye!",
+    "2nm chip aur 9GB RAM? - Leaks ke hisaab se isme 4,430 mAh battery aur naya processor mil sakta hai."
   ],
   "themes": [
-    "hologram",
     "aurora",
     "cyber_city",
     "synthwave",
@@ -321,7 +323,8 @@
     "matrix",
     "hologram",
     "synthwave",
-    "circuit"
+    "circuit",
+    "aurora"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

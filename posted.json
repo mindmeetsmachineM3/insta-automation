@@ -266,10 +266,10 @@
     "https://analyticsindiamag.com/ai-features/enterprises-got-serious-about-putting-ai-to-work-in-2026-14-deployments-that-prove-it",
     "https://www.thehindu.com/sci-tech/technology/nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable/article71789883.ece",
     "https://www.livemint.com/technology/tech-news/whatsapp-telegram-signal-users-must-follow-new-sim-binding-rules-from-1-january-2027-whats-changing-11796718669534.html",
-    "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+    "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
+    "https://www.livemint.com/technology/tech-news/exclusive-pebble-to-begin-smart-glasses-manufacturing-in-india-next-month-reveals-co-founder-komal-agarwal-11796815806814.html"
   ],
   "headlines": [
-    "Military drones ki battery hogi behtar - DARPA ka Albatross project badhayega drones ka flight time.",
     "Anini ko mila pehla astro observatory - Arunachal Pradesh ke Anini mein khula naya astro tourism observatory.",
     "Google ka AP mein naya AI hub - Andhra Pradesh mein banega Google ka naya AI hardware integration facility.",
     "CPU ke andar ye kya chal raha hai - SoC yaani System on a Chip ka asli raaz",
@@ -308,10 +308,10 @@
     "Retro look, par gearbox gayab? - Lyric Cycles ne launch ki 1970s cafe racer style wali electric motorcycle Vinyl.",
     "Dukan ka stock AI sambhale toh? - Agentic commerce idea jo inventory tracking aur wholesale orders ko automate kar sakta hai.",
     "SIM nikaali toh WhatsApp band? - India mein WhatsApp, Telegram aur Signal ke liye SIM-binding rules 1 Jan 2027 se laagu honge.",
-    "$12 million ka seed fund kiske liye? - Reflection Robotics ko $12M funding mili hai precise electronics manufacturing ke liye AI models banane."
+    "$12 million ka seed fund kiske liye? - Reflection Robotics ko $12M funding mili hai precise electronics manufacturing ke liye AI models banane.",
+    "India me banenge smart glasses? - Pebble agle mahine se India me smart glasses ki manufacturing shuru kar raha hai."
   ],
   "themes": [
-    "manga",
     "sunset",
     "circuit",
     "aurora",
@@ -330,7 +330,8 @@
     "manga",
     "synthwave",
     "cyber_city",
-    "matrix"
+    "matrix",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

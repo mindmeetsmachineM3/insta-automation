@@ -269,10 +269,10 @@
     "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/",
     "https://www.livemint.com/technology/tech-news/exclusive-pebble-to-begin-smart-glasses-manufacturing-in-india-next-month-reveals-co-founder-komal-agarwal-11796815806814.html",
     "https://newatlas.com/automotive/einride-autonomous-electric-tracked-crawler-sweden-demo/",
-    "https://www.thehindu.com/sci-tech/technology/gadgets/motorola-launches-signature-27-with-snapdragon-8-elite-extreme-gen-6-in-india/article71794458.ece"
+    "https://www.thehindu.com/sci-tech/technology/gadgets/motorola-launches-signature-27-with-snapdragon-8-elite-extreme-gen-6-in-india/article71794458.ece",
+    "https://analyticsindiamag.com/ai-news/japans-sumitomo-weighs-india-chip-plant-as-japanese-firms-line-up-behind-dholera-fab"
   ],
   "headlines": [
-    "Trainium3SR chip kya hai? - Amazon ne fast AI inference ke liye naya hardware introduce kiya hai",
     "AMD chips se chalengi autonomous cabs? - Waymo ne real-time vehicle control ke liye AMD ke embedded processors chune hain.",
     "Star Trek wala communicator ab sach hai - Sci-fi movies ka wireless communicator ab real life mein kaise kaam karta hai?",
     "Jio aur Accenture ka naya venture - Accenture aur Jio ne AI-led autonomous offerings ke liye $480 million ka naya venture banaya hai.",
@@ -311,10 +311,10 @@
     "India me banenge smart glasses? - Pebble agle mahine se India me smart glasses ki manufacturing shuru kar raha hai.",
     "CoreXY 3D printers itne tez kyun? - Stationary motors aur smart kinematics se CoreXY prints me weight kam aur precision badh jati hai.",
     "Helicopter take-off, plane jaisi speed? - Kaise hybrid VTOL drones vertical takeoff aur long-range flight ek saath karte hain.",
-    "12,000 nits display wala phone? - Motorola Signature 27 flagship naye features ke saath India mein launch ho gaya."
+    "12,000 nits display wala phone? - Motorola Signature 27 flagship naye features ke saath India mein launch ho gaya.",
+    "Earbud case se meeting summary kaise? - Imagine ek aisa smart earbud case jo aapki daily discussions aur meetings ko automatically notes me badal de."
   ],
   "themes": [
-    "matrix",
     "hologram",
     "manga",
     "circuit",
@@ -333,7 +333,8 @@
     "hologram",
     "manga",
     "synthwave",
-    "aurora"
+    "aurora",
+    "cyber_city"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

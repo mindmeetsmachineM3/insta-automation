@@ -274,10 +274,10 @@
     "https://www.livemint.com/technology/tech-news/apples-robotic-homeview-could-launch-in-2027-with-9-inch-display-ai-features-wwdc-preview-likely-11796876857525.html",
     "https://www.livemint.com/technology/tech-news/google-to-install-its-first-commercial-on-premises-quantum-computer-at-mit-sundar-pichai-hails-pact-as-critical-step-11796904758458.html",
     "https://analyticsindiamag.com/ai-news/foxconn-looks-beyond-iphones-explores-ai-server-manufacturing-in-india-report",
-    "https://newatlas.com/aircraft/darpa-albatross-software-drone-flight-endurance/"
+    "https://newatlas.com/aircraft/darpa-albatross-software-drone-flight-endurance/",
+    "https://economictimes.indiatimes.com/tech/artificial-intelligence/nscale-funding-squeeze-halts-work-on-giant-us-data-center/articleshow/136610451.cms"
   ],
   "headlines": [
-    "Tesla ka AI4.5 chip kyun ruka? - Memory bandwidth limits ke chalte Tesla ne AI4.5 chip ko production se pehle roka.",
     "Pilot se production tak - Ajay Nair shares secrets of moving enterprise AI projects from pilot phase to production.",
     "Battery ki health pehle kaise pata chale? - Imagine an analytics tool predicting EV battery life before it fails.",
     "CEO se chip transfer par sawaal? - US senators ne closed hearings mein kiye kade sawaal",
@@ -316,10 +316,10 @@
     "Robotic arm wala smart display? - Apple 2027 tak HomeView robotic smart device launch karne ki planning kar raha hai",
     "MIT me banega naya quantum system - Google karega MIT ke naye Quantum Systems Laboratory ko build aur maintain.",
     "iPhone assembly ke baad ab kya? - Data center hardware demand ab manufacturing ko traditional iPhone assembly se aage badha rahi hai.",
-    "Bina battery badhaye double range kaise? - DARPA ka naya software drones ko eagles ki tarah soar karna sikhayega."
+    "Bina battery badhaye double range kaise? - DARPA ka naya software drones ko eagles ki tarah soar karna sikhayega.",
+    "Bada AI data center achanak kyu ruka? - Nscale ne funding kami aur Nvidia talks stall hone par US project pause kiya."
   ],
   "themes": [
-    "matrix",
     "hologram",
     "synthwave",
     "circuit",
@@ -338,7 +338,8 @@
     "sunset",
     "matrix",
     "aurora",
-    "synthwave"
+    "synthwave",
+    "manga"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -360,13 +361,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18032123921879334",
-      "voice": "gemini-tts:Orus",
-      "label": "FUTURE TECH",
-      "lang": "Hinglish",
-      "time": "2026-11-21T14:53"
-    },
     {
       "id": "18128547046885234",
       "voice": "gemini-tts:Orus",
@@ -919,6 +913,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-10T20:24"
+    },
+    {
+      "id": "18136178413829004",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-10T23:11"
     }
   ]
 }

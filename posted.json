@@ -272,10 +272,10 @@
     "https://www.thehindu.com/sci-tech/technology/gadgets/motorola-launches-signature-27-with-snapdragon-8-elite-extreme-gen-6-in-india/article71794458.ece",
     "https://analyticsindiamag.com/ai-news/japans-sumitomo-weighs-india-chip-plant-as-japanese-firms-line-up-behind-dholera-fab",
     "https://www.livemint.com/technology/tech-news/apples-robotic-homeview-could-launch-in-2027-with-9-inch-display-ai-features-wwdc-preview-likely-11796876857525.html",
-    "https://www.livemint.com/technology/tech-news/google-to-install-its-first-commercial-on-premises-quantum-computer-at-mit-sundar-pichai-hails-pact-as-critical-step-11796904758458.html"
+    "https://www.livemint.com/technology/tech-news/google-to-install-its-first-commercial-on-premises-quantum-computer-at-mit-sundar-pichai-hails-pact-as-critical-step-11796904758458.html",
+    "https://analyticsindiamag.com/ai-news/foxconn-looks-beyond-iphones-explores-ai-server-manufacturing-in-india-report"
   ],
   "headlines": [
-    "Jio aur Accenture ka naya venture - Accenture aur Jio ne AI-led autonomous offerings ke liye $480 million ka naya venture banaya hai.",
     "200 deeptech startups ko support - Axis Bank ka startup credit book abhi Rs 3,000 crore par hai.",
     "Tesla ka AI4.5 chip kyun ruka? - Memory bandwidth limits ke chalte Tesla ne AI4.5 chip ko production se pehle roka.",
     "Pilot se production tak - Ajay Nair shares secrets of moving enterprise AI projects from pilot phase to production.",
@@ -314,10 +314,10 @@
     "12,000 nits display wala phone? - Motorola Signature 27 flagship naye features ke saath India mein launch ho gaya.",
     "Earbud case se meeting summary kaise? - Imagine ek aisa smart earbud case jo aapki daily discussions aur meetings ko automatically notes me badal de.",
     "Robotic arm wala smart display? - Apple 2027 tak HomeView robotic smart device launch karne ki planning kar raha hai",
-    "MIT me banega naya quantum system - Google karega MIT ke naye Quantum Systems Laboratory ko build aur maintain."
+    "MIT me banega naya quantum system - Google karega MIT ke naye Quantum Systems Laboratory ko build aur maintain.",
+    "iPhone assembly ke baad ab kya? - Data center hardware demand ab manufacturing ko traditional iPhone assembly se aage badha rahi hai."
   ],
   "themes": [
-    "circuit",
     "sunset",
     "matrix",
     "hologram",
@@ -336,7 +336,8 @@
     "aurora",
     "cyber_city",
     "sunset",
-    "matrix"
+    "matrix",
+    "aurora"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

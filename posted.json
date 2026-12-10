@@ -273,10 +273,10 @@
     "https://analyticsindiamag.com/ai-news/japans-sumitomo-weighs-india-chip-plant-as-japanese-firms-line-up-behind-dholera-fab",
     "https://www.livemint.com/technology/tech-news/apples-robotic-homeview-could-launch-in-2027-with-9-inch-display-ai-features-wwdc-preview-likely-11796876857525.html",
     "https://www.livemint.com/technology/tech-news/google-to-install-its-first-commercial-on-premises-quantum-computer-at-mit-sundar-pichai-hails-pact-as-critical-step-11796904758458.html",
-    "https://analyticsindiamag.com/ai-news/foxconn-looks-beyond-iphones-explores-ai-server-manufacturing-in-india-report"
+    "https://analyticsindiamag.com/ai-news/foxconn-looks-beyond-iphones-explores-ai-server-manufacturing-in-india-report",
+    "https://newatlas.com/aircraft/darpa-albatross-software-drone-flight-endurance/"
   ],
   "headlines": [
-    "200 deeptech startups ko support - Axis Bank ka startup credit book abhi Rs 3,000 crore par hai.",
     "Tesla ka AI4.5 chip kyun ruka? - Memory bandwidth limits ke chalte Tesla ne AI4.5 chip ko production se pehle roka.",
     "Pilot se production tak - Ajay Nair shares secrets of moving enterprise AI projects from pilot phase to production.",
     "Battery ki health pehle kaise pata chale? - Imagine an analytics tool predicting EV battery life before it fails.",
@@ -315,10 +315,10 @@
     "Earbud case se meeting summary kaise? - Imagine ek aisa smart earbud case jo aapki daily discussions aur meetings ko automatically notes me badal de.",
     "Robotic arm wala smart display? - Apple 2027 tak HomeView robotic smart device launch karne ki planning kar raha hai",
     "MIT me banega naya quantum system - Google karega MIT ke naye Quantum Systems Laboratory ko build aur maintain.",
-    "iPhone assembly ke baad ab kya? - Data center hardware demand ab manufacturing ko traditional iPhone assembly se aage badha rahi hai."
+    "iPhone assembly ke baad ab kya? - Data center hardware demand ab manufacturing ko traditional iPhone assembly se aage badha rahi hai.",
+    "Bina battery badhaye double range kaise? - DARPA ka naya software drones ko eagles ki tarah soar karna sikhayega."
   ],
   "themes": [
-    "sunset",
     "matrix",
     "hologram",
     "synthwave",
@@ -337,7 +337,8 @@
     "cyber_city",
     "sunset",
     "matrix",
-    "aurora"
+    "aurora",
+    "synthwave"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -359,13 +360,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18109611851360397",
-      "voice": "gemini-tts:Orus",
-      "label": "ROBOTICS",
-      "lang": "Hinglish",
-      "time": "2026-11-21T13:10"
-    },
     {
       "id": "18032123921879334",
       "voice": "gemini-tts:Orus",
@@ -918,6 +912,13 @@
       "label": "MECHATRONICS",
       "lang": "Hinglish",
       "time": "2026-12-10T17:24"
+    },
+    {
+      "id": "18038346728886645",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2026-12-10T20:24"
     }
   ]
 }

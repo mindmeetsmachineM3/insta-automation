@@ -270,10 +270,10 @@
     "https://www.livemint.com/technology/tech-news/exclusive-pebble-to-begin-smart-glasses-manufacturing-in-india-next-month-reveals-co-founder-komal-agarwal-11796815806814.html",
     "https://newatlas.com/automotive/einride-autonomous-electric-tracked-crawler-sweden-demo/",
     "https://www.thehindu.com/sci-tech/technology/gadgets/motorola-launches-signature-27-with-snapdragon-8-elite-extreme-gen-6-in-india/article71794458.ece",
-    "https://analyticsindiamag.com/ai-news/japans-sumitomo-weighs-india-chip-plant-as-japanese-firms-line-up-behind-dholera-fab"
+    "https://analyticsindiamag.com/ai-news/japans-sumitomo-weighs-india-chip-plant-as-japanese-firms-line-up-behind-dholera-fab",
+    "https://www.livemint.com/technology/tech-news/apples-robotic-homeview-could-launch-in-2027-with-9-inch-display-ai-features-wwdc-preview-likely-11796876857525.html"
   ],
   "headlines": [
-    "AMD chips se chalengi autonomous cabs? - Waymo ne real-time vehicle control ke liye AMD ke embedded processors chune hain.",
     "Star Trek wala communicator ab sach hai - Sci-fi movies ka wireless communicator ab real life mein kaise kaam karta hai?",
     "Jio aur Accenture ka naya venture - Accenture aur Jio ne AI-led autonomous offerings ke liye $480 million ka naya venture banaya hai.",
     "200 deeptech startups ko support - Axis Bank ka startup credit book abhi Rs 3,000 crore par hai.",
@@ -312,10 +312,10 @@
     "CoreXY 3D printers itne tez kyun? - Stationary motors aur smart kinematics se CoreXY prints me weight kam aur precision badh jati hai.",
     "Helicopter take-off, plane jaisi speed? - Kaise hybrid VTOL drones vertical takeoff aur long-range flight ek saath karte hain.",
     "12,000 nits display wala phone? - Motorola Signature 27 flagship naye features ke saath India mein launch ho gaya.",
-    "Earbud case se meeting summary kaise? - Imagine ek aisa smart earbud case jo aapki daily discussions aur meetings ko automatically notes me badal de."
+    "Earbud case se meeting summary kaise? - Imagine ek aisa smart earbud case jo aapki daily discussions aur meetings ko automatically notes me badal de.",
+    "Robotic arm wala smart display? - Apple 2027 tak HomeView robotic smart device launch karne ki planning kar raha hai"
   ],
   "themes": [
-    "hologram",
     "manga",
     "circuit",
     "sunset",
@@ -334,7 +334,8 @@
     "manga",
     "synthwave",
     "aurora",
-    "cyber_city"
+    "cyber_city",
+    "sunset"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -356,13 +357,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18091732709292239",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-11-20T19:21"
-    },
     {
       "id": "17909988870412900",
       "voice": "gemini-tts:Orus",
@@ -915,6 +909,13 @@
       "label": "MECHATRONICS",
       "lang": "Hinglish",
       "time": "2026-12-09T23:34"
+    },
+    {
+      "id": "18113847908281641",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2026-12-10T05:11"
     }
   ]
 }

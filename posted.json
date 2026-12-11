@@ -275,10 +275,10 @@
     "https://www.livemint.com/technology/tech-news/google-to-install-its-first-commercial-on-premises-quantum-computer-at-mit-sundar-pichai-hails-pact-as-critical-step-11796904758458.html",
     "https://analyticsindiamag.com/ai-news/foxconn-looks-beyond-iphones-explores-ai-server-manufacturing-in-india-report",
     "https://newatlas.com/aircraft/darpa-albatross-software-drone-flight-endurance/",
-    "https://economictimes.indiatimes.com/tech/artificial-intelligence/nscale-funding-squeeze-halts-work-on-giant-us-data-center/articleshow/136610451.cms"
+    "https://economictimes.indiatimes.com/tech/artificial-intelligence/nscale-funding-squeeze-halts-work-on-giant-us-data-center/articleshow/136610451.cms",
+    "https://yourstory.com/2026/12/parkobot-rent-private-parking-spaces-robotic-barrier-app-kolkata"
   ],
   "headlines": [
-    "Battery ki health pehle kaise pata chale? - Imagine an analytics tool predicting EV battery life before it fails.",
     "CEO se chip transfer par sawaal? - US senators ne closed hearings mein kiye kade sawaal",
     "Bharat me robots kaise seekh rahe hain? - Indian physical AI startups real-world data collect karke robots ko train kar rahe hain.",
     "Zinda kabootar bane bio-drones? - Russian startup Neiry ne pigeons me neural implants lagakar land surveying ke liye bio-drones banaye.",
@@ -317,10 +317,10 @@
     "iPhone assembly ke baad ab kya? - Data center hardware demand ab manufacturing ko traditional iPhone assembly se aage badha rahi hai.",
     "Bina battery badhaye double range kaise? - DARPA ka naya software drones ko eagles ki tarah soar karna sikhayega.",
     "Bada AI data center achanak kyu ruka? - Nscale ne funding kami aur Nvidia talks stall hone par US project pause kiya.",
-    "230V se microchip ko kaise bachaye? - Optocoupler light beam ka use karke microcontrollers ko high voltage damage se bachata hai."
+    "230V se microchip ko kaise bachaye? - Optocoupler light beam ka use karke microcontrollers ko high voltage damage se bachata hai.",
+    "Khaali parking se kamai kaise? - Unused private parking spots ko smart barriers se monetize karne ka ek innovative concept."
   ],
   "themes": [
-    "synthwave",
     "circuit",
     "aurora",
     "sunset",
@@ -339,7 +339,8 @@
     "aurora",
     "synthwave",
     "manga",
-    "cyber_city"
+    "cyber_city",
+    "aurora"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

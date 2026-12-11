@@ -279,10 +279,10 @@
     "https://yourstory.com/2026/12/parkobot-rent-private-parking-spaces-robotic-barrier-app-kolkata",
     "https://economictimes.indiatimes.com/tech/artificial-intelligence/australian-researchers-create-font-to-frustrate-ai-bots/articleshow/136645552.cms",
     "https://analyticsindiamag.com/ai-news/openai-anchors-its-hardware-push-in-shanghai-with-new-supply-chain-entity",
-    "https://economictimes.indiatimes.com/tech/artificial-intelligence/autonomous-drone-race-accelerates-as-year-draws-to-a-close/articleshow/136641408.cms"
+    "https://economictimes.indiatimes.com/tech/artificial-intelligence/autonomous-drone-race-accelerates-as-year-draws-to-a-close/articleshow/136641408.cms",
+    "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece"
   ],
   "headlines": [
-    "Zinda kabootar bane bio-drones? - Russian startup Neiry ne pigeons me neural implants lagakar land surveying ke liye bio-drones banaye.",
     "11 naye chip factories ka plan? - Samsung ne US mein advanced semiconductor manufacturing ke liye zameen secure kar li hai.",
     "Purana pager bana Meshtastic node? - Motorola T900 pager design ab smartphone pairing ke saath commercial product ban gaya hai.",
     "Kya plane khud takeoff karega? - Brazil's aviation agency certifies Embraer Auto Takeoff System for commercial airliners.",
@@ -321,10 +321,10 @@
     "230V se microchip ko kaise bachaye? - Optocoupler light beam ka use karke microcontrollers ko high voltage damage se bachata hai.",
     "Khaali parking se kamai kaise? - Unused private parking spots ko smart barriers se monetize karne ka ek innovative concept.",
     "ChatGPT nahi, ab naya hardware? - OpenAI ne Shanghai mein Aolian naam se nayi supply chain entity shuru ki hai.",
-    "2028 tak fighter drones bina pilot ke? - Ghost Bat drone program ka exercise successful raha. 2028 tak deployment possible hai."
+    "2028 tak fighter drones bina pilot ke? - Ghost Bat drone program ka exercise successful raha. 2028 tak deployment possible hai.",
+    "AI chips par physical tracking kyu? - Jensen Huang announced physical tracking and strict export licensing for Nvidia AI chips."
   ],
   "themes": [
-    "sunset",
     "hologram",
     "manga",
     "synthwave",
@@ -343,7 +343,8 @@
     "cyber_city",
     "aurora",
     "hologram",
-    "sunset"
+    "sunset",
+    "circuit"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -365,13 +366,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18652617916056323",
-      "voice": "gemini-tts:Orus",
-      "label": "MECHATRONICS",
-      "lang": "Hinglish",
-      "time": "2026-11-22T12:58"
-    },
     {
       "id": "18191350795417530",
       "voice": "gemini-tts:Orus",
@@ -924,6 +918,13 @@
       "label": "NEW INNOVATION",
       "lang": "Hinglish",
       "time": "2026-12-11T18:52"
+    },
+    {
+      "id": "17970229548236666",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-11T23:51"
     }
   ]
 }

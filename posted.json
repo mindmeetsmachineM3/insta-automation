@@ -278,7 +278,6 @@
     "https://economictimes.indiatimes.com/tech/artificial-intelligence/nscale-funding-squeeze-halts-work-on-giant-us-data-center/articleshow/136610451.cms"
   ],
   "headlines": [
-    "Pilot se production tak - Ajay Nair shares secrets of moving enterprise AI projects from pilot phase to production.",
     "Battery ki health pehle kaise pata chale? - Imagine an analytics tool predicting EV battery life before it fails.",
     "CEO se chip transfer par sawaal? - US senators ne closed hearings mein kiye kade sawaal",
     "Bharat me robots kaise seekh rahe hain? - Indian physical AI startups real-world data collect karke robots ko train kar rahe hain.",
@@ -317,10 +316,10 @@
     "MIT me banega naya quantum system - Google karega MIT ke naye Quantum Systems Laboratory ko build aur maintain.",
     "iPhone assembly ke baad ab kya? - Data center hardware demand ab manufacturing ko traditional iPhone assembly se aage badha rahi hai.",
     "Bina battery badhaye double range kaise? - DARPA ka naya software drones ko eagles ki tarah soar karna sikhayega.",
-    "Bada AI data center achanak kyu ruka? - Nscale ne funding kami aur Nvidia talks stall hone par US project pause kiya."
+    "Bada AI data center achanak kyu ruka? - Nscale ne funding kami aur Nvidia talks stall hone par US project pause kiya.",
+    "230V se microchip ko kaise bachaye? - Optocoupler light beam ka use karke microcontrollers ko high voltage damage se bachata hai."
   ],
   "themes": [
-    "hologram",
     "synthwave",
     "circuit",
     "aurora",
@@ -339,7 +338,8 @@
     "matrix",
     "aurora",
     "synthwave",
-    "manga"
+    "manga",
+    "cyber_city"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -361,13 +361,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18128547046885234",
-      "voice": "gemini-tts:Orus",
-      "label": "SCI-FI TECH",
-      "lang": "Hinglish",
-      "time": "2026-11-21T16:13"
-    },
     {
       "id": "17936246784410326",
       "voice": "gemini-tts:Orus",
@@ -920,6 +913,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-12-10T23:11"
+    },
+    {
+      "id": "18012129653833958",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-11T04:39"
     }
   ]
 }

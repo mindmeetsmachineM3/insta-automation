@@ -282,10 +282,10 @@
     "https://economictimes.indiatimes.com/tech/artificial-intelligence/autonomous-drone-race-accelerates-as-year-draws-to-a-close/articleshow/136641408.cms",
     "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece",
     "https://analyticsindiamag.com/ai-news/tsmcs-november-revenue-falls-43-despite-635-yoy-growth",
-    "https://www.livemint.com/technology/gadgets/smartphone-sales-price-hikes-in-india-samsung-xiaomi-vivo-oppo-new-models-11796812101607.html"
+    "https://www.livemint.com/technology/gadgets/smartphone-sales-price-hikes-in-india-samsung-xiaomi-vivo-oppo-new-models-11796812101607.html",
+    "https://www.livemint.com/technology/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-11797073300407.html"
   ],
   "headlines": [
-    "882 miles range aur 738 hp? - 67-kWh battery pack ke saath naye vehicle powertrain ke specs.",
     "Laser se pathhar pighla diya - Terrawave ne laser beam se solid basalt melt kar diya hai.",
     "16 GPUs se military base track? - Chinese researchers ki AI model aur satellite tech se Iran ne US bases monitor kiye.",
     "Car companies ki grading kaise hoti hai? - CAFE rules EV, hybrid aur regular petrol-diesel sabhi cars par apply hote hain.",
@@ -324,10 +324,10 @@
     "AI chips par physical tracking kyu? - Jensen Huang announced physical tracking and strict export licensing for Nvidia AI chips.",
     "Rocket engine bina weld ke kaise? - Indian startup ne banaya world ka pehla single-piece 3D printed rocket engine.",
     "GPU khareedna nahi, rent par lena? - Imagine ek smart hardware rental model jahan high-end AI chips developers ko hourly lease par milein.",
-    "Purane phone, naye daam kaise? - Memory chip ke badhte daam ki wajah se brands purane models ko mehenge daam par launch kar rahe hain."
+    "Purane phone, naye daam kaise? - Memory chip ke badhte daam ki wajah se brands purane models ko mehenge daam par launch kar rahe hain.",
+    "Math problems ab machines solve karengi? - AI systems are now tackling complex math challenges once reserved exclusively for humans."
   ],
   "themes": [
-    "cyber_city",
     "matrix",
     "hologram",
     "manga",
@@ -346,7 +346,8 @@
     "circuit",
     "synthwave",
     "aurora",
-    "sunset"
+    "sunset",
+    "circuit"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -368,13 +369,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17917680147510899",
-      "voice": "gemini-tts:Orus",
-      "label": "SCI-FI TECH",
-      "lang": "Hinglish",
-      "time": "2026-11-22T18:44"
-    },
     {
       "id": "18015872903767941",
       "voice": "gemini-tts:Orus",
@@ -927,6 +921,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-12-12T07:55"
+    },
+    {
+      "id": "18097954379280318",
+      "voice": "gemini-tts:Orus",
+      "label": "FUTURE TECH",
+      "lang": "Hinglish",
+      "time": "2026-12-12T17:29"
     }
   ]
 }

@@ -281,10 +281,10 @@
     "https://analyticsindiamag.com/ai-news/openai-anchors-its-hardware-push-in-shanghai-with-new-supply-chain-entity",
     "https://economictimes.indiatimes.com/tech/artificial-intelligence/autonomous-drone-race-accelerates-as-year-draws-to-a-close/articleshow/136641408.cms",
     "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece",
-    "https://analyticsindiamag.com/ai-news/tsmcs-november-revenue-falls-43-despite-635-yoy-growth"
+    "https://analyticsindiamag.com/ai-news/tsmcs-november-revenue-falls-43-despite-635-yoy-growth",
+    "https://www.livemint.com/technology/gadgets/smartphone-sales-price-hikes-in-india-samsung-xiaomi-vivo-oppo-new-models-11796812101607.html"
   ],
   "headlines": [
-    "Kya plane khud takeoff karega? - Brazil's aviation agency certifies Embraer Auto Takeoff System for commercial airliners.",
     "882 miles range aur 738 hp? - 67-kWh battery pack ke saath naye vehicle powertrain ke specs.",
     "Laser se pathhar pighla diya - Terrawave ne laser beam se solid basalt melt kar diya hai.",
     "16 GPUs se military base track? - Chinese researchers ki AI model aur satellite tech se Iran ne US bases monitor kiye.",
@@ -323,10 +323,10 @@
     "2028 tak fighter drones bina pilot ke? - Ghost Bat drone program ka exercise successful raha. 2028 tak deployment possible hai.",
     "AI chips par physical tracking kyu? - Jensen Huang announced physical tracking and strict export licensing for Nvidia AI chips.",
     "Rocket engine bina weld ke kaise? - Indian startup ne banaya world ka pehla single-piece 3D printed rocket engine.",
-    "GPU khareedna nahi, rent par lena? - Imagine ek smart hardware rental model jahan high-end AI chips developers ko hourly lease par milein."
+    "GPU khareedna nahi, rent par lena? - Imagine ek smart hardware rental model jahan high-end AI chips developers ko hourly lease par milein.",
+    "Purane phone, naye daam kaise? - Memory chip ke badhte daam ki wajah se brands purane models ko mehenge daam par launch kar rahe hain."
   ],
   "themes": [
-    "synthwave",
     "cyber_city",
     "matrix",
     "hologram",
@@ -345,7 +345,8 @@
     "sunset",
     "circuit",
     "synthwave",
-    "aurora"
+    "aurora",
+    "sunset"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -367,13 +368,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18141143812730248",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-11-22T17:23"
-    },
     {
       "id": "17917680147510899",
       "voice": "gemini-tts:Orus",
@@ -926,6 +920,13 @@
       "label": "NEW INNOVATION",
       "lang": "Hinglish",
       "time": "2026-12-12T01:34"
+    },
+    {
+      "id": "18440168275151434",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-12T07:55"
     }
   ]
 }

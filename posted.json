@@ -283,7 +283,6 @@
     "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece"
   ],
   "headlines": [
-    "11 naye chip factories ka plan? - Samsung ne US mein advanced semiconductor manufacturing ke liye zameen secure kar li hai.",
     "Purana pager bana Meshtastic node? - Motorola T900 pager design ab smartphone pairing ke saath commercial product ban gaya hai.",
     "Kya plane khud takeoff karega? - Brazil's aviation agency certifies Embraer Auto Takeoff System for commercial airliners.",
     "882 miles range aur 738 hp? - 67-kWh battery pack ke saath naye vehicle powertrain ke specs.",
@@ -322,10 +321,10 @@
     "Khaali parking se kamai kaise? - Unused private parking spots ko smart barriers se monetize karne ka ek innovative concept.",
     "ChatGPT nahi, ab naya hardware? - OpenAI ne Shanghai mein Aolian naam se nayi supply chain entity shuru ki hai.",
     "2028 tak fighter drones bina pilot ke? - Ghost Bat drone program ka exercise successful raha. 2028 tak deployment possible hai.",
-    "AI chips par physical tracking kyu? - Jensen Huang announced physical tracking and strict export licensing for Nvidia AI chips."
+    "AI chips par physical tracking kyu? - Jensen Huang announced physical tracking and strict export licensing for Nvidia AI chips.",
+    "Rocket engine bina weld ke kaise? - Indian startup ne banaya world ka pehla single-piece 3D printed rocket engine."
   ],
   "themes": [
-    "hologram",
     "manga",
     "synthwave",
     "cyber_city",
@@ -344,7 +343,8 @@
     "aurora",
     "hologram",
     "sunset",
-    "circuit"
+    "circuit",
+    "synthwave"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -366,13 +366,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18191350795417530",
-      "voice": "gemini-tts:Orus",
-      "label": "MECHATRONICS",
-      "lang": "Hinglish",
-      "time": "2026-11-22T15:42"
-    },
     {
       "id": "18141143812730248",
       "voice": "gemini-tts:Orus",
@@ -925,6 +918,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-12-11T23:51"
+    },
+    {
+      "id": "18405568762201940",
+      "voice": "gemini-tts:Orus",
+      "label": "NEW INNOVATION",
+      "lang": "Hinglish",
+      "time": "2026-12-12T01:34"
     }
   ]
 }

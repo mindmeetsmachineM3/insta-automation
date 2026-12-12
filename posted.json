@@ -288,7 +288,6 @@
     "https://economictimes.indiatimes.com/tech/technology/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21/articleshow/136672188.cms"
   ],
   "headlines": [
-    "Car companies ki grading kaise hoti hai? - CAFE rules EV, hybrid aur regular petrol-diesel sabhi cars par apply hote hain.",
     "Atomic clock se location kaise? - ISRO ke NVS-01 satellite me laga Rubidium clock navigation ko nanosecond precision deta hai.",
     "Scrapers se bachane wala naya font? - RMIT University ne banaya ek special font aur Chrome extension jo AI scraping rokeyga.",
     "Mobile battery me aisi chemical magic? - LiFePO4 batteries kyun hoti hain sabse safe aur long-lasting?",
@@ -327,10 +326,10 @@
     "Purane phone, naye daam kaise? - Memory chip ke badhte daam ki wajah se brands purane models ko mehenge daam par launch kar rahe hain.",
     "Math problems ab machines solve karengi? - AI systems are now tackling complex math challenges once reserved exclusively for humans.",
     "Nasdaq 100 me entry kaise? - Anthropic ab December 21 se Nasdaq 100 index ka hissa banne ja rahi hai.",
-    "99% hawa, par aag beasar? - ISRO ka banaya ultra-light aerogel cryogenic rockets aur thermal suits dono ko protect karta hai."
+    "99% hawa, par aag beasar? - ISRO ka banaya ultra-light aerogel cryogenic rockets aur thermal suits dono ko protect karta hai.",
+    "Drone hawa me freeze kaise? - PID algorithm: kaise sensors, code aur motors milkar drone ko ek spot par balance karte hain."
   ],
   "themes": [
-    "manga",
     "synthwave",
     "aurora",
     "cyber_city",
@@ -349,7 +348,8 @@
     "sunset",
     "circuit",
     "matrix",
-    "cyber_city"
+    "cyber_city",
+    "manga"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -371,13 +371,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17994411255119029",
-      "voice": "gemini-tts:Orus",
-      "label": "ROBOTICS",
-      "lang": "Hinglish",
-      "time": "2026-11-23T15:31"
-    },
     {
       "id": "18085937354401515",
       "voice": "gemini-tts:Orus",
@@ -930,6 +923,13 @@
       "label": "NEW INNOVATION",
       "lang": "Hinglish",
       "time": "2026-12-12T20:14"
+    },
+    {
+      "id": "18121459496088218",
+      "voice": "gemini-tts:Orus",
+      "label": "MECHATRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-12T22:33"
     }
   ]
 }

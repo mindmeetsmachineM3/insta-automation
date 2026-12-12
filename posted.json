@@ -283,10 +283,11 @@
     "https://www.thehindu.com/news/international/nvidia-boss-pledges-overhaul-of-ai-chip-sales-to-stop-china-diversion/article71802540.ece",
     "https://analyticsindiamag.com/ai-news/tsmcs-november-revenue-falls-43-despite-635-yoy-growth",
     "https://www.livemint.com/technology/gadgets/smartphone-sales-price-hikes-in-india-samsung-xiaomi-vivo-oppo-new-models-11796812101607.html",
-    "https://www.livemint.com/technology/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-11797073300407.html"
+    "https://www.livemint.com/technology/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-11797073300407.html",
+    "https://economictimes.indiatimes.com/tech/technology/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune/articleshow/136671020.cms",
+    "https://economictimes.indiatimes.com/tech/technology/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21/articleshow/136672188.cms"
   ],
   "headlines": [
-    "Laser se pathhar pighla diya - Terrawave ne laser beam se solid basalt melt kar diya hai.",
     "16 GPUs se military base track? - Chinese researchers ki AI model aur satellite tech se Iran ne US bases monitor kiye.",
     "Car companies ki grading kaise hoti hai? - CAFE rules EV, hybrid aur regular petrol-diesel sabhi cars par apply hote hain.",
     "Atomic clock se location kaise? - ISRO ke NVS-01 satellite me laga Rubidium clock navigation ko nanosecond precision deta hai.",
@@ -325,10 +326,10 @@
     "Rocket engine bina weld ke kaise? - Indian startup ne banaya world ka pehla single-piece 3D printed rocket engine.",
     "GPU khareedna nahi, rent par lena? - Imagine ek smart hardware rental model jahan high-end AI chips developers ko hourly lease par milein.",
     "Purane phone, naye daam kaise? - Memory chip ke badhte daam ki wajah se brands purane models ko mehenge daam par launch kar rahe hain.",
-    "Math problems ab machines solve karengi? - AI systems are now tackling complex math challenges once reserved exclusively for humans."
+    "Math problems ab machines solve karengi? - AI systems are now tackling complex math challenges once reserved exclusively for humans.",
+    "Nasdaq 100 me entry kaise? - Anthropic ab December 21 se Nasdaq 100 index ka hissa banne ja rahi hai."
   ],
   "themes": [
-    "matrix",
     "hologram",
     "manga",
     "synthwave",
@@ -347,7 +348,8 @@
     "synthwave",
     "aurora",
     "sunset",
-    "circuit"
+    "circuit",
+    "matrix"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

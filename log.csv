@@ -398,3 +398,4 @@ time,slot,status,detail
 2026-12-11T23:51:11.358670,extra,OK,17970229548236666
 2026-12-12T01:34:53.206982,extra,OK,18405568762201940
 2026-12-12T02:52:57.691319,extra,SKIP,all candidates duplicate
+2026-12-12T04:27:25.758316,extra,SKIP,all candidates duplicate

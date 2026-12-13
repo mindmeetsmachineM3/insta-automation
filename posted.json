@@ -286,10 +286,10 @@
     "https://www.livemint.com/technology/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-11797073300407.html",
     "https://economictimes.indiatimes.com/tech/technology/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune/articleshow/136671020.cms",
     "https://economictimes.indiatimes.com/tech/technology/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21/articleshow/136672188.cms",
-    "https://spectrum.ieee.org/human-vs-machine-rights"
+    "https://spectrum.ieee.org/human-vs-machine-rights",
+    "https://www.sciencedaily.com/releases/2026/12/261209060230.htm"
   ],
   "headlines": [
-    "Scrapers se bachane wala naya font? - RMIT University ne banaya ek special font aur Chrome extension jo AI scraping rokeyga.",
     "Mobile battery me aisi chemical magic? - LiFePO4 batteries kyun hoti hain sabse safe aur long-lasting?",
     "1000 dives pure - China ka Haima ROV 20,000 feet ki gahrai tak pahunch gaya.",
     "$500 million ka naya fund? - HCLTech AI, deep-tech startups aur semiconductors me invest karne ki taiyari me hai.",
@@ -328,10 +328,10 @@
     "Nasdaq 100 me entry kaise? - Anthropic ab December 21 se Nasdaq 100 index ka hissa banne ja rahi hai.",
     "99% hawa, par aag beasar? - ISRO ka banaya ultra-light aerogel cryogenic rockets aur thermal suits dono ko protect karta hai.",
     "Drone hawa me freeze kaise? - PID algorithm: kaise sensors, code aur motors milkar drone ko ek spot par balance karte hain.",
-    "Chatbot speech hai ya product? - US court ne Character.AI ke First Amendment defense ko reject kar diya."
+    "Chatbot speech hai ya product? - US court ne Character.AI ke First Amendment defense ko reject kar diya.",
+    "1800 degree ka kaam room temp par kaise? - Tiny diamond tip se heat-resistant metal ko room temperature par restructure kiya gaya."
   ],
   "themes": [
-    "aurora",
     "cyber_city",
     "sunset",
     "matrix",
@@ -350,7 +350,8 @@
     "matrix",
     "cyber_city",
     "manga",
-    "sunset"
+    "sunset",
+    "synthwave"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -372,13 +373,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18151246528553192",
-      "voice": "gemini-tts:Orus",
-      "label": "NEW INNOVATION",
-      "lang": "Hinglish",
-      "time": "2026-11-23T20:13"
-    },
     {
       "id": "18116667790887363",
       "voice": "gemini-tts:Orus",
@@ -931,6 +925,13 @@
       "label": "MECHATRONICS",
       "lang": "Hinglish",
       "time": "2026-12-13T19:39"
+    },
+    {
+      "id": "18137083996800417",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-13T22:52"
     }
   ]
 }

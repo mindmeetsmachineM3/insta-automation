@@ -285,10 +285,10 @@
     "https://www.livemint.com/technology/gadgets/smartphone-sales-price-hikes-in-india-samsung-xiaomi-vivo-oppo-new-models-11796812101607.html",
     "https://www.livemint.com/technology/ai-upends-mathematics-as-machines-tackle-problems-once-reserved-for-humans-11797073300407.html",
     "https://economictimes.indiatimes.com/tech/technology/openai-will-not-reveal-hardware-device-in-2026-as-planned-fortune/articleshow/136671020.cms",
-    "https://economictimes.indiatimes.com/tech/technology/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21/articleshow/136672188.cms"
+    "https://economictimes.indiatimes.com/tech/technology/anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21/articleshow/136672188.cms",
+    "https://spectrum.ieee.org/human-vs-machine-rights"
   ],
   "headlines": [
-    "Atomic clock se location kaise? - ISRO ke NVS-01 satellite me laga Rubidium clock navigation ko nanosecond precision deta hai.",
     "Scrapers se bachane wala naya font? - RMIT University ne banaya ek special font aur Chrome extension jo AI scraping rokeyga.",
     "Mobile battery me aisi chemical magic? - LiFePO4 batteries kyun hoti hain sabse safe aur long-lasting?",
     "1000 dives pure - China ka Haima ROV 20,000 feet ki gahrai tak pahunch gaya.",
@@ -327,10 +327,10 @@
     "Math problems ab machines solve karengi? - AI systems are now tackling complex math challenges once reserved exclusively for humans.",
     "Nasdaq 100 me entry kaise? - Anthropic ab December 21 se Nasdaq 100 index ka hissa banne ja rahi hai.",
     "99% hawa, par aag beasar? - ISRO ka banaya ultra-light aerogel cryogenic rockets aur thermal suits dono ko protect karta hai.",
-    "Drone hawa me freeze kaise? - PID algorithm: kaise sensors, code aur motors milkar drone ko ek spot par balance karte hain."
+    "Drone hawa me freeze kaise? - PID algorithm: kaise sensors, code aur motors milkar drone ko ek spot par balance karte hain.",
+    "Chatbot speech hai ya product? - US court ne Character.AI ke First Amendment defense ko reject kar diya."
   ],
   "themes": [
-    "synthwave",
     "aurora",
     "cyber_city",
     "sunset",
@@ -349,7 +349,8 @@
     "circuit",
     "matrix",
     "cyber_city",
-    "manga"
+    "manga",
+    "sunset"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -371,13 +372,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18085937354401515",
-      "voice": "gemini-tts:Orus",
-      "label": "SCI-FI TECH",
-      "lang": "Hinglish",
-      "time": "2026-11-23T18:25"
-    },
     {
       "id": "18151246528553192",
       "voice": "gemini-tts:Orus",
@@ -930,6 +924,13 @@
       "label": "MECHATRONICS",
       "lang": "Hinglish",
       "time": "2026-12-12T22:33"
+    },
+    {
+      "id": "18391252546238752",
+      "voice": "gemini-tts:Orus",
+      "label": "MECHATRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-13T19:39"
     }
   ]
 }

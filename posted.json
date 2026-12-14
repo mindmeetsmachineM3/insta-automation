@@ -289,10 +289,10 @@
     "https://spectrum.ieee.org/human-vs-machine-rights",
     "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
     "https://www.livemint.com/technology/easing-memory-chip-prices-may-bring-relief-to-smartphone-buyers-amid-rising-device-costs-report-11797240861751.html",
-    "https://www.sciencedaily.com/releases/2026/12/261213004654.htm"
+    "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+    "https://analyticsindiamag.com/ai-news/noidas-alphadroid-enters-warehouse-automation-with-five-indian-made-robots"
   ],
   "headlines": [
-    "1000 dives pure - China ka Haima ROV 20,000 feet ki gahrai tak pahunch gaya.",
     "$500 million ka naya fund? - HCLTech AI, deep-tech startups aur semiconductors me invest karne ki taiyari me hai.",
     "32,768 vibrations ka raaz? - Kaise ek chhota quartz crystal aur binary math milkar perfect 1 second banate hain.",
     "Bina springs ke rover kaise chala? - ISRO ke Pragyan rover ne Moon par balance ke liye springs ki jagah rocker-bogie mechanism use kiya.",
@@ -331,10 +331,10 @@
     "Drone hawa me freeze kaise? - PID algorithm: kaise sensors, code aur motors milkar drone ko ek spot par balance karte hain.",
     "Chatbot speech hai ya product? - US court ne Character.AI ke First Amendment defense ko reject kar diya.",
     "1800 degree ka kaam room temp par kaise? - Tiny diamond tip se heat-resistant metal ko room temperature par restructure kiya gaya.",
-    "Copper se aage niobium phosphide? - Stanford researchers ne dhoonda niobium phosphide, jo chhota hone par behtar electricity conduct karta hai."
+    "Copper se aage niobium phosphide? - Stanford researchers ne dhoonda niobium phosphide, jo chhota hone par behtar electricity conduct karta hai.",
+    "5 robots, ab warehouse mein? - Alphadroid ne India mein bane 5 autonomous robots launch kiye jo ab warehouse mein kaam karenge."
   ],
   "themes": [
-    "sunset",
     "matrix",
     "aurora",
     "synthwave",
@@ -353,7 +353,8 @@
     "manga",
     "sunset",
     "synthwave",
-    "matrix"
+    "matrix",
+    "aurora"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

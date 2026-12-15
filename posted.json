@@ -294,10 +294,10 @@
     "https://www.livemint.com/technology/apples-2027-bonanza-iphone-20-ai-smart-glasses-and-camera-equipped-airpods-what-else-is-coming-11797244782886.html",
     "https://interestingengineering.com/transportation/chinas-robotic-ship-crew-members",
     "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/",
-    "https://yourstory.com/2026/12/y-combinator-backed-kara-raises-seed-funding"
+    "https://yourstory.com/2026/12/y-combinator-backed-kara-raises-seed-funding",
+    "https://economictimes.indiatimes.com/tech/technology/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft/articleshow/136749984.cms"
   ],
   "headlines": [
-    "Robot jumping par gear kyun nahi toot-te? - Quadruped robots ke legs impact absorb karne ke liye Quasi-Direct Drive actuators use karte hain.",
     "AI speed badhi, par safety kaise? - RBI Deputy Governor highlights need for stronger safeguards and autonomous system focus in finance",
     "623 miles bina plug in kiye - Lucid Gravity SUV ne set kiya naya Guinness World Record!",
     "Pehli hi flight mein orbit? - Imagine ek naya launch vehicle apne pehle hi prayas mein seedhe space mein orbit tak pahunch jaye!",
@@ -336,10 +336,10 @@
     "5 robots, ab warehouse mein? - Alphadroid ne India mein bane 5 autonomous robots launch kiye jo ab warehouse mein kaam karenge.",
     "China ka 79-foot autonomous ship - Ek naya robotic vessel jo bina crew ke samandar mein chal sakta hai.",
     "Nvidia ka 219 crore ka daav? - L&T ki AI infra subsidiary LTN Compute mein Nvidia le raha hai 14.04% tak stake.",
-    "Heere se bane computer chips? - Imagine high-speed processors built entirely from diamond materials."
+    "Heere se bane computer chips? - Imagine high-speed processors built entirely from diamond materials.",
+    "364 din ka udhaar? - Nvidia ne Amazon aur Meta ko diya payment ka naya time window."
   ],
   "themes": [
-    "manga",
     "cyber_city",
     "aurora",
     "hologram",
@@ -358,7 +358,8 @@
     "aurora",
     "cyber_city",
     "manga",
-    "hologram"
+    "hologram",
+    "sunset"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -380,13 +381,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18133284697826620",
-      "voice": "gemini-tts:Orus",
-      "label": "ROBOTICS",
-      "lang": "Hinglish",
-      "time": "2026-11-24T18:53"
-    },
     {
       "id": "17910600276599502",
       "voice": "gemini-tts:Orus",
@@ -939,6 +933,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-12-14T23:34"
+    },
+    {
+      "id": "18055379984822264",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-15T12:20"
     }
   ]
 }

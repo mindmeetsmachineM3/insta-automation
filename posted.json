@@ -295,10 +295,10 @@
     "https://interestingengineering.com/transportation/chinas-robotic-ship-crew-members",
     "https://inc42.com/buzz/nvidia-to-pick-up-14-stake-in-lts-ai-infra-arm-for-%e2%82%b9219-cr/",
     "https://yourstory.com/2026/12/y-combinator-backed-kara-raises-seed-funding",
-    "https://economictimes.indiatimes.com/tech/technology/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft/articleshow/136749984.cms"
+    "https://economictimes.indiatimes.com/tech/technology/nvidia-offers-amazon-up-to-a-year-to-pay-for-ai-chips-ft/articleshow/136749984.cms",
+    "https://analyticsindiamag.com/deep-tech/indias-biggest-deep-tech-bets-that-hit-roadblocks-in-2026"
   ],
   "headlines": [
-    "AI speed badhi, par safety kaise? - RBI Deputy Governor highlights need for stronger safeguards and autonomous system focus in finance",
     "623 miles bina plug in kiye - Lucid Gravity SUV ne set kiya naya Guinness World Record!",
     "Pehli hi flight mein orbit? - Imagine ek naya launch vehicle apne pehle hi prayas mein seedhe space mein orbit tak pahunch jaye!",
     "2nm chip aur 9GB RAM? - Leaks ke hisaab se isme 4,430 mAh battery aur naya processor mil sakta hai.",
@@ -337,10 +337,10 @@
     "China ka 79-foot autonomous ship - Ek naya robotic vessel jo bina crew ke samandar mein chal sakta hai.",
     "Nvidia ka 219 crore ka daav? - L&T ki AI infra subsidiary LTN Compute mein Nvidia le raha hai 14.04% tak stake.",
     "Heere se bane computer chips? - Imagine high-speed processors built entirely from diamond materials.",
-    "364 din ka udhaar? - Nvidia ne Amazon aur Meta ko diya payment ka naya time window."
+    "364 din ka udhaar? - Nvidia ne Amazon aur Meta ko diya payment ka naya time window.",
+    "Bharat ke deep-tech plans kaise ruke? - PSLV setbacks, quantum hardware delays aur funding pauses ne badhai mushkilein."
   ],
   "themes": [
-    "cyber_city",
     "aurora",
     "hologram",
     "sunset",
@@ -359,7 +359,8 @@
     "cyber_city",
     "manga",
     "hologram",
-    "sunset"
+    "sunset",
+    "synthwave"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -381,13 +382,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17910600276599502",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-11-24T20:22"
-    },
     {
       "id": "18126472111730860",
       "voice": "gemini-tts:Orus",
@@ -940,6 +934,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-12-15T12:20"
+    },
+    {
+      "id": "18125077603986927",
+      "voice": "gemini-tts:Orus",
+      "label": "SCI-FI TECH",
+      "lang": "Hinglish",
+      "time": "2026-12-15T22:16"
     }
   ]
 }

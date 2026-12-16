@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://techcrunch.com/2026/10/10/microsofts-satya-nadella-says-ai-models-need-an-emergency-brake/",
     "https://newatlas.com/robotics/ucla-scientists-android-phone-walking-robot-companion/",
     "https://techcrunch.com/2026/10/13/science-corporation-implants-its-vision-restoring-chip-in-its-first-stargardt-disease-patient/",
     "https://www.sciencedaily.com/releases/2026/08/260827010504.htm",
@@ -299,10 +298,10 @@
     "https://analyticsindiamag.com/deep-tech/indias-biggest-deep-tech-bets-that-hit-roadblocks-in-2026",
     "https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec",
     "https://www.livemint.com/technology/tech-news/noise-launches-noma-intelliflow-air-purifiers-with-ai-features-pm2-5-sensors-and-four-stage-filtration-11797333536963.html",
-    "https://economictimes.indiatimes.com/tech/technology/abb-to-spend-200-million-expanding-factories-for-data-centres-electrification-components/articleshow/136749364.cms"
+    "https://economictimes.indiatimes.com/tech/technology/abb-to-spend-200-million-expanding-factories-for-data-centres-electrification-components/articleshow/136749364.cms",
+    "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech"
   ],
   "headlines": [
-    "Pehli hi flight mein orbit? - Imagine ek naya launch vehicle apne pehle hi prayas mein seedhe space mein orbit tak pahunch jaye!",
     "2nm chip aur 9GB RAM? - Leaks ke hisaab se isme 4,430 mAh battery aur naya processor mil sakta hai.",
     "Nuclear waste par naya MobED robot kaise? - Hyundai aur Kia ne mass-produced MobED robot ki pehli industrial deployment start ki hai.",
     "Paani se bomb defuse kaise hota hai? - DRDO ka Daksh robot IEDs ko blast kiye bina water jet disruptor se disarm karta hai.",
@@ -341,10 +340,10 @@
     "Heere se bane computer chips? - Imagine high-speed processors built entirely from diamond materials.",
     "364 din ka udhaar? - Nvidia ne Amazon aur Meta ko diya payment ka naya time window.",
     "Bharat ke deep-tech plans kaise ruke? - PSLV setbacks, quantum hardware delays aur funding pauses ne badhai mushkilein.",
-    "Data centres ke liye $200M? - ABB Europe me data centre equipment production ke liye $200M invest kar raha hai."
+    "Data centres ke liye $200M? - ABB Europe me data centre equipment production ke liye $200M invest kar raha hai.",
+    "$8.3 million military AI ke liye? - ASTRM Intelligence Labs develop kar raha hai military ke liye AI software aur hardware."
   ],
   "themes": [
-    "hologram",
     "sunset",
     "circuit",
     "synthwave",
@@ -363,7 +362,8 @@
     "hologram",
     "sunset",
     "synthwave",
-    "circuit"
+    "circuit",
+    "manga"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18126472111730860",
-      "voice": "gemini-tts:Orus",
-      "label": "ROBOTICS",
-      "lang": "Hinglish",
-      "time": "2026-11-24T21:38"
-    },
     {
       "id": "17956723905312160",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "SCI-FI TECH",
       "lang": "Hinglish",
       "time": "2026-12-15T22:16"
+    },
+    {
+      "id": "18110025208991333",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2026-12-16T01:39"
     }
   ]
 }

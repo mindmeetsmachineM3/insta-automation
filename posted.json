@@ -302,7 +302,6 @@
     "https://www.livemint.com/technology/meitybacked-centre-in-dehradun-to-help-startups-build-indigenous-industry-4-0-technologies-11797404350927.html"
   ],
   "headlines": [
-    "SIM nikaali toh WhatsApp band? - India mein WhatsApp, Telegram aur Signal ke liye SIM-binding rules 1 Jan 2027 se laagu honge.",
     "$12 million ka seed fund kiske liye? - Reflection Robotics ko $12M funding mili hai precise electronics manufacturing ke liye AI models banane.",
     "India me banenge smart glasses? - Pebble agle mahine se India me smart glasses ki manufacturing shuru kar raha hai.",
     "CoreXY 3D printers itne tez kyun? - Stationary motors aur smart kinematics se CoreXY prints me weight kam aur precision badh jati hai.",
@@ -341,10 +340,10 @@
     "1.43-metre ka desi bipedal robot? - Bengaluru startup General Autonomy ne Army House ke event me kiya showcase.",
     "Plastic batteries ka agla safar - Kaise conductive polymers future devices ko badal sakte hain",
     "AWS aur STMicro ka naya agreement - AWS ne AI data centres ke liye STMicroelectronics ke sath kiya agreement.",
-    "Dehradun me Industry 4.0 kaise? - MeitY aur STPI ne Dehradun me indigenous Industry 4.0 startups ke liye incubation centre launch kiya."
+    "Dehradun me Industry 4.0 kaise? - MeitY aur STPI ne Dehradun me indigenous Industry 4.0 startups ke liye incubation centre launch kiya.",
+    "Robot chalane wala elastic actuaor - Kaise series elastic actuators robots ko safer banate hain"
   ],
   "themes": [
-    "circuit",
     "matrix",
     "cyber_city",
     "manga",
@@ -363,7 +362,8 @@
     "hologram",
     "synthwave",
     "manga",
-    "cyber_city"
+    "cyber_city",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17915614917488918",
-      "voice": "gemini-tts:Orus",
-      "label": "FUTURE TECH",
-      "lang": "Hinglish",
-      "time": "2026-11-25T22:47"
-    },
     {
       "id": "18115822480892955",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "MECHATRONICS",
       "lang": "Hinglish",
       "time": "2026-12-16T19:00"
+    },
+    {
+      "id": "18127655728931170",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2026-12-16T20:07"
     }
   ]
 }

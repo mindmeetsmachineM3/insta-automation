@@ -1,7 +1,5 @@
 {
   "links": [
-    "https://newatlas.com/robotics/ucla-scientists-android-phone-walking-robot-companion/",
-    "https://techcrunch.com/2026/10/13/science-corporation-implants-its-vision-restoring-chip-in-its-first-stargardt-disease-patient/",
     "https://www.sciencedaily.com/releases/2026/08/260827010504.htm",
     "https://techcrunch.com/2026/10/14/scimplify-raises-25m-to-challenge-chinas-grip-on-critical-materials-with-ai/",
     "https://techcrunch.com/2026/10/14/ricursive-intelligence-is-betting-on-ai-designed-chips-to-help-solve-the-compute-crisis/",
@@ -299,10 +297,11 @@
     "https://analyticsindiamag.com/ai-news/aktoria-robotics-raises-6-million-seed-round-led-by-accel-to-build-robot-training-data-embargoed-for-730pm-15th-dec",
     "https://www.livemint.com/technology/tech-news/noise-launches-noma-intelliflow-air-purifiers-with-ai-features-pm2-5-sensors-and-four-stage-filtration-11797333536963.html",
     "https://economictimes.indiatimes.com/tech/technology/abb-to-spend-200-million-expanding-factories-for-data-centres-electrification-components/articleshow/136749364.cms",
-    "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech"
+    "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech",
+    "https://www.thehindu.com/sci-tech/technology/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say/article71820813.ece",
+    "https://economictimes.indiatimes.com/tech/technology/inspur-linked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist-records-show/articleshow/136776676.cms"
   ],
   "headlines": [
-    "2nm chip aur 9GB RAM? - Leaks ke hisaab se isme 4,430 mAh battery aur naya processor mil sakta hai.",
     "Nuclear waste par naya MobED robot kaise? - Hyundai aur Kia ne mass-produced MobED robot ki pehli industrial deployment start ki hai.",
     "Paani se bomb defuse kaise hota hai? - DRDO ka Daksh robot IEDs ko blast kiye bina water jet disruptor se disarm karta hai.",
     "Retro look, par gearbox gayab? - Lyric Cycles ne launch ki 1970s cafe racer style wali electric motorcycle Vinyl.",
@@ -341,10 +340,10 @@
     "364 din ka udhaar? - Nvidia ne Amazon aur Meta ko diya payment ka naya time window.",
     "Bharat ke deep-tech plans kaise ruke? - PSLV setbacks, quantum hardware delays aur funding pauses ne badhai mushkilein.",
     "Data centres ke liye $200M? - ABB Europe me data centre equipment production ke liye $200M invest kar raha hai.",
-    "$8.3 million military AI ke liye? - ASTRM Intelligence Labs develop kar raha hai military ke liye AI software aur hardware."
+    "$8.3 million military AI ke liye? - ASTRM Intelligence Labs develop kar raha hai military ke liye AI software aur hardware.",
+    "Ban ke baad bhi chip delivery? - ByteDance ko US export controls ke bawajood mile computing chips"
   ],
   "themes": [
-    "sunset",
     "circuit",
     "synthwave",
     "aurora",
@@ -363,7 +362,8 @@
     "sunset",
     "synthwave",
     "circuit",
-    "manga"
+    "manga",
+    "sunset"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17956723905312160",
-      "voice": "gemini-tts:Orus",
-      "label": "SCI-FI TECH",
-      "lang": "Hinglish",
-      "time": "2026-11-24T23:17"
-    },
     {
       "id": "18057664094815850",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-16T01:39"
+    },
+    {
+      "id": "18121434020278809",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-16T05:18"
     }
   ]
 }

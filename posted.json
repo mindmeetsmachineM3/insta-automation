@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://techcrunch.com/2026/10/15/meta-launches-an-open-weight-model-that-runs-on-macs/",
     "https://www.theverge.com/ai-artificial-intelligence/1012510/openai-chatgpt-google-chrome-tabs",
     "https://interestingengineering.com/military/hanwha-50kw-laser-vehicle-drone-defense",
     "https://www.theverge.com/tech/1012748/nvidia-rtx-spark-windows-arm-laptops-asus-hp-lenovo-impressions",
@@ -299,10 +298,10 @@
     "https://analyticsindiamag.com/ai-news/general-autonomy-shows-humanoid-robot-taara-at-army-house-event-ahead-of-vijay-diwas",
     "https://analyticsindiamag.com/ai-news/openais-jalapeo-chip-beats-nvidias-vera-rubin-by-17x-on-power-efficiency",
     "https://analyticsindiamag.com/ai-news/kello-reports-946-on-exa-people-search-benchmark-discloses-371-million-seed-round",
-    "https://analyticsindiamag.com/ai-news/stmicroelectronics-to-supply-laser-chips-to-aws-for-ai-data-centres"
+    "https://analyticsindiamag.com/ai-news/stmicroelectronics-to-supply-laser-chips-to-aws-for-ai-data-centres",
+    "https://www.livemint.com/technology/meitybacked-centre-in-dehradun-to-help-startups-build-indigenous-industry-4-0-technologies-11797404350927.html"
   ],
   "headlines": [
-    "Dukan ka stock AI sambhale toh? - Agentic commerce idea jo inventory tracking aur wholesale orders ko automate kar sakta hai.",
     "SIM nikaali toh WhatsApp band? - India mein WhatsApp, Telegram aur Signal ke liye SIM-binding rules 1 Jan 2027 se laagu honge.",
     "$12 million ka seed fund kiske liye? - Reflection Robotics ko $12M funding mili hai precise electronics manufacturing ke liye AI models banane.",
     "India me banenge smart glasses? - Pebble agle mahine se India me smart glasses ki manufacturing shuru kar raha hai.",
@@ -341,10 +340,10 @@
     "Ban ke baad bhi chip delivery? - ByteDance ko US export controls ke bawajood mile computing chips",
     "1.43-metre ka desi bipedal robot? - Bengaluru startup General Autonomy ne Army House ke event me kiya showcase.",
     "Plastic batteries ka agla safar - Kaise conductive polymers future devices ko badal sakte hain",
-    "AWS aur STMicro ka naya agreement - AWS ne AI data centres ke liye STMicroelectronics ke sath kiya agreement."
+    "AWS aur STMicro ka naya agreement - AWS ne AI data centres ke liye STMicroelectronics ke sath kiya agreement.",
+    "Dehradun me Industry 4.0 kaise? - MeitY aur STPI ne Dehradun me indigenous Industry 4.0 startups ke liye incubation centre launch kiya."
   ],
   "themes": [
-    "sunset",
     "circuit",
     "matrix",
     "cyber_city",
@@ -363,7 +362,8 @@
     "sunset",
     "hologram",
     "synthwave",
-    "manga"
+    "manga",
+    "cyber_city"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18114790721231961",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-11-25T20:40"
-    },
     {
       "id": "17915614917488918",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-12-16T17:31"
+    },
+    {
+      "id": "18153521074555672",
+      "voice": "gemini-tts:Orus",
+      "label": "MECHATRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-16T19:00"
     }
   ]
 }

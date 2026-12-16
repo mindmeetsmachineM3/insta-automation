@@ -1,7 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/military/hanwha-50kw-laser-vehicle-drone-defense",
-    "https://www.theverge.com/tech/1012748/nvidia-rtx-spark-windows-arm-laptops-asus-hp-lenovo-impressions",
     "https://techcrunch.com/2026/10/16/replit-is-no-longer-working-with-anthropic-ceo-says/",
     "https://techcrunch.com/video/a-nvidia-insider-turned-vc-on-why-robotics-hasnt-hit-its-chatgpt-moment-yet/",
     "https://techcrunch.com/2026/10/17/meta-removes-language-that-raised-scraping-and-ai-training-concerns/",
@@ -299,10 +297,11 @@
     "https://analyticsindiamag.com/ai-news/kello-reports-946-on-exa-people-search-benchmark-discloses-371-million-seed-round",
     "https://analyticsindiamag.com/ai-news/stmicroelectronics-to-supply-laser-chips-to-aws-for-ai-data-centres",
     "https://www.livemint.com/technology/meitybacked-centre-in-dehradun-to-help-startups-build-indigenous-industry-4-0-technologies-11797404350927.html",
-    "https://yourstory.com/2026/12/growthcap-ventures-targets-30-startups-for-its-rs-1000-cr-second-fund"
+    "https://yourstory.com/2026/12/growthcap-ventures-targets-30-startups-for-its-rs-1000-cr-second-fund",
+    "https://analyticsindiamag.com/ai-news/vyomic-raises-115-mn-to-build-indias-own-satellite-navigation-network",
+    "https://yourstory.com/2026/12/mapmyindia-launches-mappls-world-3d-ai-mapping"
   ],
   "headlines": [
-    "India me banenge smart glasses? - Pebble agle mahine se India me smart glasses ki manufacturing shuru kar raha hai.",
     "CoreXY 3D printers itne tez kyun? - Stationary motors aur smart kinematics se CoreXY prints me weight kam aur precision badh jati hai.",
     "Helicopter take-off, plane jaisi speed? - Kaise hybrid VTOL drones vertical takeoff aur long-range flight ek saath karte hain.",
     "12,000 nits display wala phone? - Motorola Signature 27 flagship naye features ke saath India mein launch ho gaya.",
@@ -341,10 +340,10 @@
     "AWS aur STMicro ka naya agreement - AWS ne AI data centres ke liye STMicroelectronics ke sath kiya agreement.",
     "Dehradun me Industry 4.0 kaise? - MeitY aur STPI ne Dehradun me indigenous Industry 4.0 startups ke liye incubation centre launch kiya.",
     "Robot chalane wala elastic actuaor - Kaise series elastic actuators robots ko safer banate hain",
-    "Rs 1000 crore ka naya fund - Robotics aur AI startups ke liye bada mauka"
+    "Rs 1000 crore ka naya fund - Robotics aur AI startups ke liye bada mauka",
+    "3D city environments ka beta access? - Real-time navigation tools aur developer APIs ke saath naya digital platform aaya hai."
   ],
   "themes": [
-    "cyber_city",
     "manga",
     "sunset",
     "synthwave",
@@ -363,7 +362,8 @@
     "manga",
     "cyber_city",
     "hologram",
-    "matrix"
+    "matrix",
+    "sunset"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18115822480892955",
-      "voice": "gemini-tts:Orus",
-      "label": "MECHATRONICS",
-      "lang": "Hinglish",
-      "time": "2026-11-25T23:57"
-    },
     {
       "id": "18000099882020801",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-16T20:07"
+    },
+    {
+      "id": "18034087220878441",
+      "voice": "gemini-tts:Orus",
+      "label": "NEW INNOVATION",
+      "lang": "Hinglish",
+      "time": "2026-12-16T21:59"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://www.sciencedaily.com/releases/2026/08/260827010504.htm",
     "https://techcrunch.com/2026/10/14/scimplify-raises-25m-to-challenge-chinas-grip-on-critical-materials-with-ai/",
     "https://techcrunch.com/2026/10/14/ricursive-intelligence-is-betting-on-ai-designed-chips-to-help-solve-the-compute-crisis/",
     "https://techcrunch.com/2026/10/15/amazons-bee-launches-two-new-personal-ai-devices-starting-at-75/",
@@ -299,10 +298,10 @@
     "https://economictimes.indiatimes.com/tech/technology/abb-to-spend-200-million-expanding-factories-for-data-centres-electrification-components/articleshow/136749364.cms",
     "https://yourstory.com/2026/12/astrm-intelligence-labs-bags-83m-to-build-ai-powered-battlefield-tech",
     "https://www.thehindu.com/sci-tech/technology/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say/article71820813.ece",
-    "https://economictimes.indiatimes.com/tech/technology/inspur-linked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist-records-show/articleshow/136776676.cms"
+    "https://economictimes.indiatimes.com/tech/technology/inspur-linked-firms-shipped-4-billion-in-servers-to-bytedance-after-us-blacklist-records-show/articleshow/136776676.cms",
+    "https://analyticsindiamag.com/ai-news/general-autonomy-shows-humanoid-robot-taara-at-army-house-event-ahead-of-vijay-diwas"
   ],
   "headlines": [
-    "Nuclear waste par naya MobED robot kaise? - Hyundai aur Kia ne mass-produced MobED robot ki pehli industrial deployment start ki hai.",
     "Paani se bomb defuse kaise hota hai? - DRDO ka Daksh robot IEDs ko blast kiye bina water jet disruptor se disarm karta hai.",
     "Retro look, par gearbox gayab? - Lyric Cycles ne launch ki 1970s cafe racer style wali electric motorcycle Vinyl.",
     "Dukan ka stock AI sambhale toh? - Agentic commerce idea jo inventory tracking aur wholesale orders ko automate kar sakta hai.",
@@ -341,10 +340,10 @@
     "Bharat ke deep-tech plans kaise ruke? - PSLV setbacks, quantum hardware delays aur funding pauses ne badhai mushkilein.",
     "Data centres ke liye $200M? - ABB Europe me data centre equipment production ke liye $200M invest kar raha hai.",
     "$8.3 million military AI ke liye? - ASTRM Intelligence Labs develop kar raha hai military ke liye AI software aur hardware.",
-    "Ban ke baad bhi chip delivery? - ByteDance ko US export controls ke bawajood mile computing chips"
+    "Ban ke baad bhi chip delivery? - ByteDance ko US export controls ke bawajood mile computing chips",
+    "1.43-metre ka desi bipedal robot? - Bengaluru startup General Autonomy ne Army House ke event me kiya showcase."
   ],
   "themes": [
-    "circuit",
     "synthwave",
     "aurora",
     "sunset",
@@ -363,7 +362,8 @@
     "synthwave",
     "circuit",
     "manga",
-    "sunset"
+    "sunset",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

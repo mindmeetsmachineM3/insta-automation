@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://techcrunch.com/2026/10/17/meta-removes-language-that-raised-scraping-and-ai-training-concerns/",
     "https://www.theverge.com/ai-artificial-intelligence/1013541/a-woman-was-arrested-in-philly-for-blocking-a-delivery-robot",
     "https://techcrunch.com/2026/10/18/anthropic-says-its-committing-5-of-its-shares-to-a-public-benefit-fund/",
     "https://interestingengineering.com/ai-robotics/robotic-arm-artificial-skin-emarm",
@@ -299,10 +298,10 @@
     "https://analyticsindiamag.com/ai-news/vyomic-raises-115-mn-to-build-indias-own-satellite-navigation-network",
     "https://yourstory.com/2026/12/mapmyindia-launches-mappls-world-3d-ai-mapping",
     "https://analyticsindiamag.com/ai-news/arm-anthropic-expand-ai-standard-for-robotics-and-industrial-automation",
-    "https://yourstory.com/2026/12/india-eu-fta-35b-clean-tech-trade-opportunity-reshapes-auto-manufacturing-landscape"
+    "https://yourstory.com/2026/12/india-eu-fta-35b-clean-tech-trade-opportunity-reshapes-auto-manufacturing-landscape",
+    "https://analyticsindiamag.com/ai-features/the-ai-and-tech-takeovers-that-never-happened-in-2026"
   ],
   "headlines": [
-    "MIT me banega naya quantum system - Google karega MIT ke naye Quantum Systems Laboratory ko build aur maintain.",
     "iPhone assembly ke baad ab kya? - Data center hardware demand ab manufacturing ko traditional iPhone assembly se aage badha rahi hai.",
     "Bina battery badhaye double range kaise? - DARPA ka naya software drones ko eagles ki tarah soar karna sikhayega.",
     "Bada AI data center achanak kyu ruka? - Nscale ne funding kami aur Nvidia talks stall hone par US project pause kiya.",
@@ -341,10 +340,10 @@
     "Star sensor: 0.01\u00b0 ki precision kaise? - Chandrayaan-3 ke star sensor ki tiny camera se spacecraft ki exact orientation ka raaz",
     "Satellite ko ghumane ka secret kaise? - ISRO ke RISAT\u20112B me reaction wheel se fuel\u2011free attitude control kaise hota hai",
     "3.5B ka clean-tech mauka - Modular EV charging & battery swap hub using EU clean\u2011tech parts, India\u2011made",
-    "Star Trek wala tricorder real ho gaya - Scans your body using near-infrared light just like science fiction."
+    "Star Trek wala tricorder real ho gaya - Scans your body using near-infrared light just like science fiction.",
+    "9 deals toot gaye - 2026 mein tech deals kyun fail huin?"
   ],
   "themes": [
-    "cyber_city",
     "manga",
     "hologram",
     "sunset",
@@ -363,7 +362,8 @@
     "aurora",
     "synthwave",
     "circuit",
-    "matrix"
+    "matrix",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17932227156179820",
-      "voice": "gemini-tts:Orus",
-      "label": "SCI-FI TECH",
-      "lang": "Hinglish",
-      "time": "2026-11-26T22:38"
-    },
     {
       "id": "18214399882365083",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "SCI-FI TECH",
       "lang": "Hinglish",
       "time": "2026-12-17T18:36"
+    },
+    {
+      "id": "18138717622684153",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2026-12-17T20:02"
     }
   ]
 }

@@ -302,7 +302,6 @@
     "https://analyticsindiamag.com/ai-news/arm-anthropic-expand-ai-standard-for-robotics-and-industrial-automation"
   ],
   "headlines": [
-    "Helicopter take-off, plane jaisi speed? - Kaise hybrid VTOL drones vertical takeoff aur long-range flight ek saath karte hain.",
     "12,000 nits display wala phone? - Motorola Signature 27 flagship naye features ke saath India mein launch ho gaya.",
     "Earbud case se meeting summary kaise? - Imagine ek aisa smart earbud case jo aapki daily discussions aur meetings ko automatically notes me badal de.",
     "Robotic arm wala smart display? - Apple 2027 tak HomeView robotic smart device launch karne ki planning kar raha hai",
@@ -341,10 +340,10 @@
     "Robot chalane wala elastic actuaor - Kaise series elastic actuators robots ko safer banate hain",
     "Rs 1000 crore ka naya fund - Robotics aur AI startups ke liye bada mauka",
     "3D city environments ka beta access? - Real-time navigation tools aur developer APIs ke saath naya digital platform aaya hai.",
-    "AI seedhe hardware kaise control karega? - Arm aur Anthropic ka Model Hardware Standard expand hua industrial robotics ke liye."
+    "AI seedhe hardware kaise control karega? - Arm aur Anthropic ka Model Hardware Standard expand hua industrial robotics ke liye.",
+    "Star sensor: 0.01\u00b0 ki precision kaise? - Chandrayaan-3 ke star sensor ki tiny camera se spacecraft ki exact orientation ka raaz"
   ],
   "themes": [
-    "sunset",
     "synthwave",
     "matrix",
     "aurora",
@@ -363,7 +362,8 @@
     "hologram",
     "matrix",
     "sunset",
-    "manga"
+    "manga",
+    "aurora"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18000099882020801",
-      "voice": "gemini-tts:Orus",
-      "label": "MECHATRONICS",
-      "lang": "Hinglish",
-      "time": "2026-11-26T14:38"
-    },
     {
       "id": "18099328412673887",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "NEW INNOVATION",
       "lang": "Hinglish",
       "time": "2026-12-16T21:59"
+    },
+    {
+      "id": "18166367185503246",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-17T13:37"
     }
   ]
 }

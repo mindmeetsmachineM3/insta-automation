@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://techcrunch.com/video/a-nvidia-insider-turned-vc-on-why-robotics-hasnt-hit-its-chatgpt-moment-yet/",
     "https://techcrunch.com/2026/10/17/meta-removes-language-that-raised-scraping-and-ai-training-concerns/",
     "https://www.theverge.com/ai-artificial-intelligence/1013541/a-woman-was-arrested-in-philly-for-blocking-a-delivery-robot",
     "https://techcrunch.com/2026/10/18/anthropic-says-its-committing-5-of-its-shares-to-a-public-benefit-fund/",
@@ -299,10 +298,10 @@
     "https://yourstory.com/2026/12/growthcap-ventures-targets-30-startups-for-its-rs-1000-cr-second-fund",
     "https://analyticsindiamag.com/ai-news/vyomic-raises-115-mn-to-build-indias-own-satellite-navigation-network",
     "https://yourstory.com/2026/12/mapmyindia-launches-mappls-world-3d-ai-mapping",
-    "https://analyticsindiamag.com/ai-news/arm-anthropic-expand-ai-standard-for-robotics-and-industrial-automation"
+    "https://analyticsindiamag.com/ai-news/arm-anthropic-expand-ai-standard-for-robotics-and-industrial-automation",
+    "https://yourstory.com/2026/12/india-eu-fta-35b-clean-tech-trade-opportunity-reshapes-auto-manufacturing-landscape"
   ],
   "headlines": [
-    "Earbud case se meeting summary kaise? - Imagine ek aisa smart earbud case jo aapki daily discussions aur meetings ko automatically notes me badal de.",
     "Robotic arm wala smart display? - Apple 2027 tak HomeView robotic smart device launch karne ki planning kar raha hai",
     "MIT me banega naya quantum system - Google karega MIT ke naye Quantum Systems Laboratory ko build aur maintain.",
     "iPhone assembly ke baad ab kya? - Data center hardware demand ab manufacturing ko traditional iPhone assembly se aage badha rahi hai.",
@@ -341,10 +340,10 @@
     "3D city environments ka beta access? - Real-time navigation tools aur developer APIs ke saath naya digital platform aaya hai.",
     "AI seedhe hardware kaise control karega? - Arm aur Anthropic ka Model Hardware Standard expand hua industrial robotics ke liye.",
     "Star sensor: 0.01\u00b0 ki precision kaise? - Chandrayaan-3 ke star sensor ki tiny camera se spacecraft ki exact orientation ka raaz",
-    "Satellite ko ghumane ka secret kaise? - ISRO ke RISAT\u20112B me reaction wheel se fuel\u2011free attitude control kaise hota hai"
+    "Satellite ko ghumane ka secret kaise? - ISRO ke RISAT\u20112B me reaction wheel se fuel\u2011free attitude control kaise hota hai",
+    "3.5B ka clean-tech mauka - Modular EV charging & battery swap hub using EU clean\u2011tech parts, India\u2011made"
   ],
   "themes": [
-    "matrix",
     "aurora",
     "cyber_city",
     "manga",
@@ -363,7 +362,8 @@
     "sunset",
     "manga",
     "aurora",
-    "synthwave"
+    "synthwave",
+    "circuit"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

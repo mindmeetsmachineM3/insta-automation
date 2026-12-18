@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/ai-robotics/robotic-arm-artificial-skin-emarm",
     "https://techcrunch.com/2026/10/19/amazon-is-taking-its-biggest-shot-at-nvidia-yet-with-new-torchneuron-dev-tool/",
     "https://techcrunch.com/2026/10/20/us-orders-federal-agencies-to-remove-chinas-deepseek-ai-from-their-systems/",
     "https://techcrunch.com/2026/10/20/openai-acquires-startup-orchestra-bio%e2%81%a0-to-beef-up-its-biotech-business/",
@@ -299,10 +298,10 @@
     "https://yourstory.com/2026/12/india-eu-fta-35b-clean-tech-trade-opportunity-reshapes-auto-manufacturing-landscape",
     "https://analyticsindiamag.com/ai-features/the-ai-and-tech-takeovers-that-never-happened-in-2026",
     "https://analyticsindiamag.com/ai-news/unimech-breaks-ground-on-320-cr-semiconductor-facility-in-bengaluru",
-    "https://economictimes.indiatimes.com/tech/technology/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/articleshow/136842918.cms"
+    "https://economictimes.indiatimes.com/tech/technology/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/articleshow/136842918.cms",
+    "https://analyticsindiamag.com/ai-news/teradyne-robotics-sets-up-bengaluru-hub-as-electronics-automation-demand-grows"
   ],
   "headlines": [
-    "Bina battery badhaye double range kaise? - DARPA ka naya software drones ko eagles ki tarah soar karna sikhayega.",
     "Bada AI data center achanak kyu ruka? - Nscale ne funding kami aur Nvidia talks stall hone par US project pause kiya.",
     "230V se microchip ko kaise bachaye? - Optocoupler light beam ka use karke microcontrollers ko high voltage damage se bachata hai.",
     "Khaali parking se kamai kaise? - Unused private parking spots ko smart barriers se monetize karne ka ek innovative concept.",
@@ -341,10 +340,10 @@
     "3.5B ka clean-tech mauka - Modular EV charging & battery swap hub using EU clean\u2011tech parts, India\u2011made",
     "Star Trek wala tricorder real ho gaya - Scans your body using near-infrared light just like science fiction.",
     "9 deals toot gaye - 2026 mein tech deals kyun fail huin?",
-    "2 million AI chips ka target - Huawei ka naya plan Nvidia ko challenge karne ka."
+    "2 million AI chips ka target - Huawei ka naya plan Nvidia ko challenge karne ka.",
+    "Physical AI hub Bengaluru me kaise? - Teradyne Robotics ne shuru ki nayi research aur testing facility"
   ],
   "themes": [
-    "hologram",
     "sunset",
     "synthwave",
     "circuit",
@@ -363,7 +362,8 @@
     "circuit",
     "matrix",
     "hologram",
-    "manga"
+    "manga",
+    "synthwave"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18214399882365083",
-      "voice": "gemini-tts:Orus",
-      "label": "FUTURE TECH",
-      "lang": "Hinglish",
-      "time": "2026-11-27T00:04"
-    },
     {
       "id": "18653734531049079",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-17T20:02"
+    },
+    {
+      "id": "17995971303116726",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2026-12-18T13:05"
     }
   ]
 }

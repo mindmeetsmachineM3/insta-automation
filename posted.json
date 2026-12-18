@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://techcrunch.com/2026/10/20/openai-acquires-startup-orchestra-bio%e2%81%a0-to-beef-up-its-biotech-business/",
     "https://newatlas.com/military/quantum-systems-electric-drone-unofficial-speed-record/",
     "https://techcrunch.com/2026/10/20/anthropic-pitches-ai-safety-bill-that-may-block-a-model-if-50-people-could-be-killed/",
     "https://techcrunch.com/2026/10/21/recursive-launches-flint-a-laptop-coding-model-it-says-was-largely-built-by-ai/",
@@ -299,10 +298,10 @@
     "https://economictimes.indiatimes.com/tech/technology/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/articleshow/136842918.cms",
     "https://analyticsindiamag.com/ai-news/teradyne-robotics-sets-up-bengaluru-hub-as-electronics-automation-demand-grows",
     "https://yourstory.com/2026/12/ev-market-sees-record-sales-in-2026-driven-by-legacy-brands-but-challenges-persist",
-    "https://economictimes.indiatimes.com/tech/technology/five-takeaways-from-us-commerce-chiefs-senate-hearing-on-nvidia-chips/articleshow/136838897.cms"
+    "https://economictimes.indiatimes.com/tech/technology/five-takeaways-from-us-commerce-chiefs-senate-hearing-on-nvidia-chips/articleshow/136838897.cms",
+    "https://newatlas.com/space-systems/spacex-space-launch-firsts/"
   ],
   "headlines": [
-    "ChatGPT nahi, ab naya hardware? - OpenAI ne Shanghai mein Aolian naam se nayi supply chain entity shuru ki hai.",
     "2028 tak fighter drones bina pilot ke? - Ghost Bat drone program ka exercise successful raha. 2028 tak deployment possible hai.",
     "AI chips par physical tracking kyu? - Jensen Huang announced physical tracking and strict export licensing for Nvidia AI chips.",
     "Rocket engine bina weld ke kaise? - Indian startup ne banaya world ka pehla single-piece 3D printed rocket engine.",
@@ -341,10 +340,10 @@
     "Physical AI hub Bengaluru me kaise? - Teradyne Robotics ne shuru ki nayi research aur testing facility",
     "Kaise ek chip banati 3D map? - IIT Madras ka MEMS\u2011based LiDAR, chhota size, kam cost, drones\u2011robots ke liye ideal",
     "EV battery health, kaise predict kare? - Open-source AI models on a tiny, India-made dongle give real-time EV battery health alerts and service booking.",
-    "3 ghante ki grilling - Senate hearing mein AI chip sales par kya hua"
+    "3 ghante ki grilling - Senate hearing mein AI chip sales par kya hua",
+    "Starship Flight 16 kab hai? - December 20 ko launch hoga SpaceX ka naya rocket."
   ],
   "themes": [
-    "manga",
     "sunset",
     "hologram",
     "synthwave",
@@ -363,7 +362,8 @@
     "synthwave",
     "sunset",
     "aurora",
-    "circuit"
+    "circuit",
+    "cyber_city"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18080048204742974",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-11-28T13:49"
-    },
     {
       "id": "17960197866296035",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-12-18T18:21"
+    },
+    {
+      "id": "18114955172186587",
+      "voice": "gemini-tts:Orus",
+      "label": "SCI-FI TECH",
+      "lang": "Hinglish",
+      "time": "2026-12-18T20:05"
     }
   ]
 }

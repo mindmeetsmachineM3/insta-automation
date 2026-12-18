@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://techcrunch.com/2026/10/20/us-orders-federal-agencies-to-remove-chinas-deepseek-ai-from-their-systems/",
     "https://techcrunch.com/2026/10/20/openai-acquires-startup-orchestra-bio%e2%81%a0-to-beef-up-its-biotech-business/",
     "https://newatlas.com/military/quantum-systems-electric-drone-unofficial-speed-record/",
     "https://techcrunch.com/2026/10/20/anthropic-pitches-ai-safety-bill-that-may-block-a-model-if-50-people-could-be-killed/",
@@ -299,10 +298,10 @@
     "https://analyticsindiamag.com/ai-news/unimech-breaks-ground-on-320-cr-semiconductor-facility-in-bengaluru",
     "https://economictimes.indiatimes.com/tech/technology/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/articleshow/136842918.cms",
     "https://analyticsindiamag.com/ai-news/teradyne-robotics-sets-up-bengaluru-hub-as-electronics-automation-demand-grows",
-    "https://yourstory.com/2026/12/ev-market-sees-record-sales-in-2026-driven-by-legacy-brands-but-challenges-persist"
+    "https://yourstory.com/2026/12/ev-market-sees-record-sales-in-2026-driven-by-legacy-brands-but-challenges-persist",
+    "https://economictimes.indiatimes.com/tech/technology/five-takeaways-from-us-commerce-chiefs-senate-hearing-on-nvidia-chips/articleshow/136838897.cms"
   ],
   "headlines": [
-    "Khaali parking se kamai kaise? - Unused private parking spots ko smart barriers se monetize karne ka ek innovative concept.",
     "ChatGPT nahi, ab naya hardware? - OpenAI ne Shanghai mein Aolian naam se nayi supply chain entity shuru ki hai.",
     "2028 tak fighter drones bina pilot ke? - Ghost Bat drone program ka exercise successful raha. 2028 tak deployment possible hai.",
     "AI chips par physical tracking kyu? - Jensen Huang announced physical tracking and strict export licensing for Nvidia AI chips.",
@@ -341,10 +340,10 @@
     "2 million AI chips ka target - Huawei ka naya plan Nvidia ko challenge karne ka.",
     "Physical AI hub Bengaluru me kaise? - Teradyne Robotics ne shuru ki nayi research aur testing facility",
     "Kaise ek chip banati 3D map? - IIT Madras ka MEMS\u2011based LiDAR, chhota size, kam cost, drones\u2011robots ke liye ideal",
-    "EV battery health, kaise predict kare? - Open-source AI models on a tiny, India-made dongle give real-time EV battery health alerts and service booking."
+    "EV battery health, kaise predict kare? - Open-source AI models on a tiny, India-made dongle give real-time EV battery health alerts and service booking.",
+    "3 ghante ki grilling - Senate hearing mein AI chip sales par kya hua"
   ],
   "themes": [
-    "circuit",
     "manga",
     "sunset",
     "hologram",
@@ -363,7 +362,8 @@
     "manga",
     "synthwave",
     "sunset",
-    "aurora"
+    "aurora",
+    "circuit"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17867446869696950",
-      "voice": "gemini-tts:Orus",
-      "label": "NEW INNOVATION",
-      "lang": "Hinglish",
-      "time": "2026-11-27T22:20"
-    },
     {
       "id": "18080048204742974",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-18T16:07"
+    },
+    {
+      "id": "18094393925261734",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-18T18:21"
     }
   ]
 }

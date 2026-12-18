@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://techcrunch.com/2026/10/19/amazon-is-taking-its-biggest-shot-at-nvidia-yet-with-new-torchneuron-dev-tool/",
     "https://techcrunch.com/2026/10/20/us-orders-federal-agencies-to-remove-chinas-deepseek-ai-from-their-systems/",
     "https://techcrunch.com/2026/10/20/openai-acquires-startup-orchestra-bio%e2%81%a0-to-beef-up-its-biotech-business/",
     "https://newatlas.com/military/quantum-systems-electric-drone-unofficial-speed-record/",
@@ -299,10 +298,10 @@
     "https://analyticsindiamag.com/ai-features/the-ai-and-tech-takeovers-that-never-happened-in-2026",
     "https://analyticsindiamag.com/ai-news/unimech-breaks-ground-on-320-cr-semiconductor-facility-in-bengaluru",
     "https://economictimes.indiatimes.com/tech/technology/huawei-targets-over-2-million-ai-chips-in-2027-but-memory-shortage-threatens-goal-sources-say/articleshow/136842918.cms",
-    "https://analyticsindiamag.com/ai-news/teradyne-robotics-sets-up-bengaluru-hub-as-electronics-automation-demand-grows"
+    "https://analyticsindiamag.com/ai-news/teradyne-robotics-sets-up-bengaluru-hub-as-electronics-automation-demand-grows",
+    "https://yourstory.com/2026/12/ev-market-sees-record-sales-in-2026-driven-by-legacy-brands-but-challenges-persist"
   ],
   "headlines": [
-    "230V se microchip ko kaise bachaye? - Optocoupler light beam ka use karke microcontrollers ko high voltage damage se bachata hai.",
     "Khaali parking se kamai kaise? - Unused private parking spots ko smart barriers se monetize karne ka ek innovative concept.",
     "ChatGPT nahi, ab naya hardware? - OpenAI ne Shanghai mein Aolian naam se nayi supply chain entity shuru ki hai.",
     "2028 tak fighter drones bina pilot ke? - Ghost Bat drone program ka exercise successful raha. 2028 tak deployment possible hai.",
@@ -341,10 +340,10 @@
     "9 deals toot gaye - 2026 mein tech deals kyun fail huin?",
     "2 million AI chips ka target - Huawei ka naya plan Nvidia ko challenge karne ka.",
     "Physical AI hub Bengaluru me kaise? - Teradyne Robotics ne shuru ki nayi research aur testing facility",
-    "Kaise ek chip banati 3D map? - IIT Madras ka MEMS\u2011based LiDAR, chhota size, kam cost, drones\u2011robots ke liye ideal"
+    "Kaise ek chip banati 3D map? - IIT Madras ka MEMS\u2011based LiDAR, chhota size, kam cost, drones\u2011robots ke liye ideal",
+    "EV battery health, kaise predict kare? - Open-source AI models on a tiny, India-made dongle give real-time EV battery health alerts and service booking."
   ],
   "themes": [
-    "synthwave",
     "circuit",
     "manga",
     "sunset",
@@ -363,7 +362,8 @@
     "hologram",
     "manga",
     "synthwave",
-    "sunset"
+    "sunset",
+    "aurora"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

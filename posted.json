@@ -302,7 +302,6 @@
     "https://analyticsindiamag.com/ai-news/teradyne-robotics-sets-up-bengaluru-hub-as-electronics-automation-demand-grows"
   ],
   "headlines": [
-    "Bada AI data center achanak kyu ruka? - Nscale ne funding kami aur Nvidia talks stall hone par US project pause kiya.",
     "230V se microchip ko kaise bachaye? - Optocoupler light beam ka use karke microcontrollers ko high voltage damage se bachata hai.",
     "Khaali parking se kamai kaise? - Unused private parking spots ko smart barriers se monetize karne ka ek innovative concept.",
     "ChatGPT nahi, ab naya hardware? - OpenAI ne Shanghai mein Aolian naam se nayi supply chain entity shuru ki hai.",
@@ -341,10 +340,10 @@
     "Star Trek wala tricorder real ho gaya - Scans your body using near-infrared light just like science fiction.",
     "9 deals toot gaye - 2026 mein tech deals kyun fail huin?",
     "2 million AI chips ka target - Huawei ka naya plan Nvidia ko challenge karne ka.",
-    "Physical AI hub Bengaluru me kaise? - Teradyne Robotics ne shuru ki nayi research aur testing facility"
+    "Physical AI hub Bengaluru me kaise? - Teradyne Robotics ne shuru ki nayi research aur testing facility",
+    "Kaise ek chip banati 3D map? - IIT Madras ka MEMS\u2011based LiDAR, chhota size, kam cost, drones\u2011robots ke liye ideal"
   ],
   "themes": [
-    "sunset",
     "synthwave",
     "circuit",
     "manga",
@@ -363,7 +362,8 @@
     "matrix",
     "hologram",
     "manga",
-    "synthwave"
+    "synthwave",
+    "sunset"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18653734531049079",
-      "voice": "gemini-tts:Orus",
-      "label": "NEW INNOVATION",
-      "lang": "Hinglish",
-      "time": "2026-11-27T19:16"
-    },
     {
       "id": "17867446869696950",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-18T13:05"
+    },
+    {
+      "id": "18118874870144835",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2026-12-18T16:07"
     }
   ]
 }

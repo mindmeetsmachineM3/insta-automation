@@ -302,7 +302,6 @@
     "https://www.thehindu.com/sci-tech/technology/second-google-engineer-resigns-publicly-amid-ai-concerns/article71833962.ece"
   ],
   "headlines": [
-    "Nasdaq 100 me entry kaise? - Anthropic ab December 21 se Nasdaq 100 index ka hissa banne ja rahi hai.",
     "99% hawa, par aag beasar? - ISRO ka banaya ultra-light aerogel cryogenic rockets aur thermal suits dono ko protect karta hai.",
     "Drone hawa me freeze kaise? - PID algorithm: kaise sensors, code aur motors milkar drone ko ek spot par balance karte hain.",
     "Chatbot speech hai ya product? - US court ne Character.AI ke First Amendment defense ko reject kar diya.",
@@ -341,10 +340,10 @@
     "Wiring ki problem khatam? - Ek naye flip dot display design mein sirf 9 solenoids aur ek motor lagti hai.",
     "Battery Smart ka 1,650 Cr IPO - Tiger Global-backed EV battery swapping startup ne file kiya DRHP.",
     "DJI India ke prices kyu badhe? - December 19 se products ke daam revise ho gaye hain",
-    "AI fast chal raha hai? - Kya AI development ko slow karna chahiye safety ke liye?"
+    "AI fast chal raha hai? - Kya AI development ko slow karna chahiye safety ke liye?",
+    "Bijli ke bina memory kaise? - Floating gate transistor data ko bina power ke kaise yaad rakhta hai."
   ],
   "themes": [
-    "matrix",
     "sunset",
     "manga",
     "aurora",
@@ -363,7 +362,8 @@
     "sunset",
     "cyber_city",
     "circuit",
-    "hologram"
+    "hologram",
+    "aurora"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18134853982744337",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-11-29T13:54"
-    },
     {
       "id": "18124061962983395",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-12-19T15:17"
+    },
+    {
+      "id": "17952450675367398",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-19T19:21"
     }
   ]
 }

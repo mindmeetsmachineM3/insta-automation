@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/transportation/air-purifying-vehicle-airfive-brake-dust-capture",
     "https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions/",
     "https://spectrum.ieee.org/wikipedia-wikiproject-ai-writing-cleanup",
     "https://interestingengineering.com/military/us-funds-cargo-aircraft-30-less-fuel",
@@ -299,10 +298,10 @@
     "https://newatlas.com/space-systems/spacex-space-launch-firsts/",
     "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
     "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms",
-    "https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/"
+    "https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/",
+    "https://inc42.com/buzz/tiger-global-backed-battery-smart-files-drhp-for-%e2%82%b91650-cr-ipo/"
   ],
   "headlines": [
-    "GPU khareedna nahi, rent par lena? - Imagine ek smart hardware rental model jahan high-end AI chips developers ko hourly lease par milein.",
     "Purane phone, naye daam kaise? - Memory chip ke badhte daam ki wajah se brands purane models ko mehenge daam par launch kar rahe hain.",
     "Math problems ab machines solve karengi? - AI systems are now tackling complex math challenges once reserved exclusively for humans.",
     "Nasdaq 100 me entry kaise? - Anthropic ab December 21 se Nasdaq 100 index ka hissa banne ja rahi hai.",
@@ -341,10 +340,10 @@
     "Starship Flight 16 kab hai? - December 20 ko launch hoga SpaceX ka naya rocket.",
     "Bina spring ke rover kaise chala? - Pragyan rover ka rocker-bogie mechanism aur uska clever engineering balance.",
     "OpenAI ko bhi nahi pata! - Autonomous agents ab khud AI models bana rahe hain, par researchers unke decisions nahi samajh pa rahe.",
-    "Wiring ki problem khatam? - Ek naye flip dot display design mein sirf 9 solenoids aur ek motor lagti hai."
+    "Wiring ki problem khatam? - Ek naye flip dot display design mein sirf 9 solenoids aur ek motor lagti hai.",
+    "Battery Smart ka 1,650 Cr IPO - Tiger Global-backed EV battery swapping startup ne file kiya DRHP."
   ],
   "themes": [
-    "manga",
     "cyber_city",
     "hologram",
     "matrix",
@@ -363,7 +362,8 @@
     "cyber_city",
     "synthwave",
     "hologram",
-    "sunset"
+    "sunset",
+    "cyber_city"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18114579653357385",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-11-28T19:09"
-    },
     {
       "id": "17999486616027149",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "MECHATRONICS",
       "lang": "Hinglish",
       "time": "2026-12-19T11:08"
+    },
+    {
+      "id": "18124021636997227",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-19T13:14"
     }
   ]
 }

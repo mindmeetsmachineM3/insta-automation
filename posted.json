@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://techcrunch.com/2026/10/21/recursive-launches-flint-a-laptop-coding-model-it-says-was-largely-built-by-ai/",
     "https://interestingengineering.com/transportation/air-purifying-vehicle-airfive-brake-dust-capture",
     "https://techcrunch.com/2026/10/22/deepseek-reportedly-raises-15b-days-after-us-restrictions/",
     "https://spectrum.ieee.org/wikipedia-wikiproject-ai-writing-cleanup",
@@ -299,10 +298,10 @@
     "https://economictimes.indiatimes.com/tech/technology/five-takeaways-from-us-commerce-chiefs-senate-hearing-on-nvidia-chips/articleshow/136838897.cms",
     "https://newatlas.com/space-systems/spacex-space-launch-firsts/",
     "https://inc42.com/buzz/semicon-2-0-meity-issues-guidelines-for-chip-design-incentives/",
-    "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms"
+    "https://economictimes.indiatimes.com/tech/artificial-intelligence/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-on-key-choices/articleshow/136867779.cms",
+    "https://hackaday.com/2026/12/18/flippin-awesome-50x9-display-only-needs-9-solenoids-and-a-motor/"
   ],
   "headlines": [
-    "Rocket engine bina weld ke kaise? - Indian startup ne banaya world ka pehla single-piece 3D printed rocket engine.",
     "GPU khareedna nahi, rent par lena? - Imagine ek smart hardware rental model jahan high-end AI chips developers ko hourly lease par milein.",
     "Purane phone, naye daam kaise? - Memory chip ke badhte daam ki wajah se brands purane models ko mehenge daam par launch kar rahe hain.",
     "Math problems ab machines solve karengi? - AI systems are now tackling complex math challenges once reserved exclusively for humans.",
@@ -341,10 +340,10 @@
     "3 ghante ki grilling - Senate hearing mein AI chip sales par kya hua",
     "Starship Flight 16 kab hai? - December 20 ko launch hoga SpaceX ka naya rocket.",
     "Bina spring ke rover kaise chala? - Pragyan rover ka rocker-bogie mechanism aur uska clever engineering balance.",
-    "OpenAI ko bhi nahi pata! - Autonomous agents ab khud AI models bana rahe hain, par researchers unke decisions nahi samajh pa rahe."
+    "OpenAI ko bhi nahi pata! - Autonomous agents ab khud AI models bana rahe hain, par researchers unke decisions nahi samajh pa rahe.",
+    "Wiring ki problem khatam? - Ek naye flip dot display design mein sirf 9 solenoids aur ek motor lagti hai."
   ],
   "themes": [
-    "synthwave",
     "manga",
     "cyber_city",
     "hologram",
@@ -363,7 +362,8 @@
     "circuit",
     "cyber_city",
     "synthwave",
-    "hologram"
+    "hologram",
+    "sunset"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18121590001789715",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-11-28T16:54"
-    },
     {
       "id": "18114579653357385",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-19T08:47"
+    },
+    {
+      "id": "18123586627800711",
+      "voice": "gemini-tts:Orus",
+      "label": "MECHATRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-19T11:08"
     }
   ]
 }

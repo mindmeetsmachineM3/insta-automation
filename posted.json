@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://techcrunch.com/2026/10/22/uber-rival-indrive-eyes-2027-robotaxi-tests-in-central-asia-with-pony-ai-and-nvidia/",
     "https://interestingengineering.com/military/us-abrams-tanks-perch-drone-launcher",
     "https://www.theverge.com/ai-artificial-intelligence/1018021/openai-training-top-ai-models-no-internet",
     "https://techcrunch.com/2026/10/23/openai-says-it-will-no-longer-train-its-ai-models-on-the-live-internet-citing-significant-risks/",
@@ -299,10 +298,10 @@
     "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
     "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
     "https://www.livemint.com/technology/motorola-razr-flex-27-vs-iphone-duo-how-the-two-foldables-differ-in-design-display-and-specifications-11797675697036.html",
-    "https://yourstory.com/2026/12/10-big-developments-in-indias-deep-tech-and-defence-sectors"
+    "https://yourstory.com/2026/12/10-big-developments-in-indias-deep-tech-and-defence-sectors",
+    "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/"
   ],
   "headlines": [
-    "5 robots, ab warehouse mein? - Alphadroid ne India mein bane 5 autonomous robots launch kiye jo ab warehouse mein kaam karenge.",
     "China ka 79-foot autonomous ship - Ek naya robotic vessel jo bina crew ke samandar mein chal sakta hai.",
     "Nvidia ka 219 crore ka daav? - L&T ki AI infra subsidiary LTN Compute mein Nvidia le raha hai 14.04% tak stake.",
     "Heere se bane computer chips? - Imagine high-speed processors built entirely from diamond materials.",
@@ -341,10 +340,10 @@
     "Microsoft par 3 patents ka case? - Neural AI ne Microsoft par GPU se heavy AI tasks process karne waale 3 patents ka lawsuit file kiya.",
     "Robots ka dimaag kaise kaam karta hai? - World Mechanics $30M funding ke saath robots ke neural networks par research karega.",
     "165Hz screen aur 5000mAh battery? - Motorola Razr Flex 27 ka compact design Apple ke foldable iPhone Duo ko takkar de raha hai.",
-    "51 kW laser aur desi chips? - Desi satellite navigation se le kar autonomous drone interceptors tak ki poori detail."
+    "51 kW laser aur desi chips? - Desi satellite navigation se le kar autonomous drone interceptors tak ki poori detail.",
+    "Bina pilot solar inspection kaise? - Edge-AI micro-drones solar panels ke damage aur dust ko automatically spot kar sakte hain."
   ],
   "themes": [
-    "matrix",
     "hologram",
     "manga",
     "synthwave",
@@ -363,7 +362,8 @@
     "synthwave",
     "circuit",
     "cyber_city",
-    "hologram"
+    "hologram",
+    "synthwave"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

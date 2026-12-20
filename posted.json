@@ -302,7 +302,6 @@
     "https://www.thehindu.com/sci-tech/technology/second-google-engineer-resigns-publicly-amid-ai-concerns/article71833962.ece"
   ],
   "headlines": [
-    "99% hawa, par aag beasar? - ISRO ka banaya ultra-light aerogel cryogenic rockets aur thermal suits dono ko protect karta hai.",
     "Drone hawa me freeze kaise? - PID algorithm: kaise sensors, code aur motors milkar drone ko ek spot par balance karte hain.",
     "Chatbot speech hai ya product? - US court ne Character.AI ke First Amendment defense ko reject kar diya.",
     "1800 degree ka kaam room temp par kaise? - Tiny diamond tip se heat-resistant metal ko room temperature par restructure kiya gaya.",
@@ -341,10 +340,10 @@
     "Battery Smart ka 1,650 Cr IPO - Tiger Global-backed EV battery swapping startup ne file kiya DRHP.",
     "DJI India ke prices kyu badhe? - December 19 se products ke daam revise ho gaye hain",
     "AI fast chal raha hai? - Kya AI development ko slow karna chahiye safety ke liye?",
-    "Bijli ke bina memory kaise? - Floating gate transistor data ko bina power ke kaise yaad rakhta hai."
+    "Bijli ke bina memory kaise? - Floating gate transistor data ko bina power ke kaise yaad rakhta hai.",
+    "32,768 Hz ka secret maths kya hai? - Har digital watch aur microcontroller RTC me yahi exact frequency kyu use hoti hai?"
   ],
   "themes": [
-    "sunset",
     "manga",
     "aurora",
     "synthwave",
@@ -363,7 +362,8 @@
     "cyber_city",
     "circuit",
     "hologram",
-    "aurora"
+    "aurora",
+    "sunset"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18124061962983395",
-      "voice": "gemini-tts:Orus",
-      "label": "FUTURE TECH",
-      "lang": "Hinglish",
-      "time": "2026-11-29T15:43"
-    },
     {
       "id": "18381726706213651",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-12-19T19:21"
+    },
+    {
+      "id": "18341975257277900",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-20T08:51"
     }
   ]
 }

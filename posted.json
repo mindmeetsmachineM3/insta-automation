@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://spectrum.ieee.org/agility-robotics-digit-5-redesign",
     "https://techcrunch.com/2026/10/22/uber-rival-indrive-eyes-2027-robotaxi-tests-in-central-asia-with-pony-ai-and-nvidia/",
     "https://interestingengineering.com/military/us-abrams-tanks-perch-drone-launcher",
     "https://www.theverge.com/ai-artificial-intelligence/1018021/openai-training-top-ai-models-no-internet",
@@ -299,10 +298,10 @@
     "https://economictimes.indiatimes.com/tech/technology/microsoft-sued-over-technology-used-in-ai-processing-chips/articleshow/136870384.cms",
     "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
     "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
-    "https://www.livemint.com/technology/motorola-razr-flex-27-vs-iphone-duo-how-the-two-foldables-differ-in-design-display-and-specifications-11797675697036.html"
+    "https://www.livemint.com/technology/motorola-razr-flex-27-vs-iphone-duo-how-the-two-foldables-differ-in-design-display-and-specifications-11797675697036.html",
+    "https://yourstory.com/2026/12/10-big-developments-in-indias-deep-tech-and-defence-sectors"
   ],
   "headlines": [
-    "Copper se aage niobium phosphide? - Stanford researchers ne dhoonda niobium phosphide, jo chhota hone par behtar electricity conduct karta hai.",
     "5 robots, ab warehouse mein? - Alphadroid ne India mein bane 5 autonomous robots launch kiye jo ab warehouse mein kaam karenge.",
     "China ka 79-foot autonomous ship - Ek naya robotic vessel jo bina crew ke samandar mein chal sakta hai.",
     "Nvidia ka 219 crore ka daav? - L&T ki AI infra subsidiary LTN Compute mein Nvidia le raha hai 14.04% tak stake.",
@@ -341,10 +340,10 @@
     "32,768 Hz ka secret maths kya hai? - Har digital watch aur microcontroller RTC me yahi exact frequency kyu use hoti hai?",
     "Microsoft par 3 patents ka case? - Neural AI ne Microsoft par GPU se heavy AI tasks process karne waale 3 patents ka lawsuit file kiya.",
     "Robots ka dimaag kaise kaam karta hai? - World Mechanics $30M funding ke saath robots ke neural networks par research karega.",
-    "165Hz screen aur 5000mAh battery? - Motorola Razr Flex 27 ka compact design Apple ke foldable iPhone Duo ko takkar de raha hai."
+    "165Hz screen aur 5000mAh battery? - Motorola Razr Flex 27 ka compact design Apple ke foldable iPhone Duo ko takkar de raha hai.",
+    "51 kW laser aur desi chips? - Desi satellite navigation se le kar autonomous drone interceptors tak ki poori detail."
   ],
   "themes": [
-    "circuit",
     "matrix",
     "hologram",
     "manga",
@@ -363,7 +362,8 @@
     "sunset",
     "synthwave",
     "circuit",
-    "cyber_city"
+    "cyber_city",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18109837151197785",
-      "voice": "gemini-tts:Orus",
-      "label": "ROBOTICS",
-      "lang": "Hinglish",
-      "time": "2026-11-29T21:31"
-    },
     {
       "id": "18130507450924876",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-12-20T12:43"
+    },
+    {
+      "id": "18176956147451070",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-20T15:32"
     }
   ]
 }

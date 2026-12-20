@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/military/us-abrams-tanks-perch-drone-launcher",
     "https://www.theverge.com/ai-artificial-intelligence/1018021/openai-training-top-ai-models-no-internet",
     "https://techcrunch.com/2026/10/23/openai-says-it-will-no-longer-train-its-ai-models-on-the-live-internet-citing-significant-risks/",
     "https://techcrunch.com/2026/10/22/former-openai-science-lead-launches-warp-science-to-automate-wet-labs-with-robots/",
@@ -299,10 +298,10 @@
     "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
     "https://www.livemint.com/technology/motorola-razr-flex-27-vs-iphone-duo-how-the-two-foldables-differ-in-design-display-and-specifications-11797675697036.html",
     "https://yourstory.com/2026/12/10-big-developments-in-indias-deep-tech-and-defence-sectors",
-    "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/"
+    "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/",
+    "https://newatlas.com/ai-humanoids/openai-skydive-computer-control/"
   ],
   "headlines": [
-    "China ka 79-foot autonomous ship - Ek naya robotic vessel jo bina crew ke samandar mein chal sakta hai.",
     "Nvidia ka 219 crore ka daav? - L&T ki AI infra subsidiary LTN Compute mein Nvidia le raha hai 14.04% tak stake.",
     "Heere se bane computer chips? - Imagine high-speed processors built entirely from diamond materials.",
     "364 din ka udhaar? - Nvidia ne Amazon aur Meta ko diya payment ka naya time window.",
@@ -341,10 +340,10 @@
     "Robots ka dimaag kaise kaam karta hai? - World Mechanics $30M funding ke saath robots ke neural networks par research karega.",
     "165Hz screen aur 5000mAh battery? - Motorola Razr Flex 27 ka compact design Apple ke foldable iPhone Duo ko takkar de raha hai.",
     "51 kW laser aur desi chips? - Desi satellite navigation se le kar autonomous drone interceptors tak ki poori detail.",
-    "Bina pilot solar inspection kaise? - Edge-AI micro-drones solar panels ke damage aur dust ko automatically spot kar sakte hain."
+    "Bina pilot solar inspection kaise? - Edge-AI micro-drones solar panels ke damage aur dust ko automatically spot kar sakte hain.",
+    "Mouse aur keyboard ka alternative? - OpenAI ka naya Skydive tool computer use karne ka tareeqa badal sakta hai."
   ],
   "themes": [
-    "hologram",
     "manga",
     "synthwave",
     "sunset",
@@ -363,7 +362,8 @@
     "circuit",
     "cyber_city",
     "hologram",
-    "synthwave"
+    "synthwave",
+    "sunset"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18130507450924876",
-      "voice": "gemini-tts:Orus",
-      "label": "FUTURE TECH",
-      "lang": "Hinglish",
-      "time": "2026-11-30T12:34"
-    },
     {
       "id": "18130443988923336",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-12-20T15:32"
+    },
+    {
+      "id": "18121965361818368",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2026-12-20T19:39"
     }
   ]
 }

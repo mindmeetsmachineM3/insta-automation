@@ -302,7 +302,6 @@
     "https://newatlas.com/ai-humanoids/openai-skydive-computer-control/"
   ],
   "headlines": [
-    "Heere se bane computer chips? - Imagine high-speed processors built entirely from diamond materials.",
     "364 din ka udhaar? - Nvidia ne Amazon aur Meta ko diya payment ka naya time window.",
     "Bharat ke deep-tech plans kaise ruke? - PSLV setbacks, quantum hardware delays aur funding pauses ne badhai mushkilein.",
     "Data centres ke liye $200M? - ABB Europe me data centre equipment production ke liye $200M invest kar raha hai.",
@@ -341,10 +340,10 @@
     "51 kW laser aur desi chips? - Desi satellite navigation se le kar autonomous drone interceptors tak ki poori detail.",
     "Bina pilot solar inspection kaise? - Edge-AI micro-drones solar panels ke damage aur dust ko automatically spot kar sakte hain.",
     "Mouse aur keyboard ka alternative? - OpenAI ka naya Skydive tool computer use karne ka tareeqa badal sakta hai.",
-    "Servo motor itna accurate kaise hai? - Jab mechanics, electronics aur software ek sath kaam karte hain"
+    "Servo motor itna accurate kaise hai? - Jab mechanics, electronics aur software ek sath kaam karte hain",
+    "Robot me muscle kaise banti hai? - Jaano Shape Memory Alloy wire ke baare me!"
   ],
   "themes": [
-    "synthwave",
     "sunset",
     "aurora",
     "circuit",
@@ -363,7 +362,8 @@
     "hologram",
     "synthwave",
     "sunset",
-    "manga"
+    "manga",
+    "circuit"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18054651737821166",
-      "voice": "gemini-tts:Orus",
-      "label": "ROBOTICS",
-      "lang": "Hinglish",
-      "time": "2026-11-30T17:32"
-    },
     {
       "id": "18119445416042022",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "MECHATRONICS",
       "lang": "Hinglish",
       "time": "2026-12-21T09:52"
+    },
+    {
+      "id": "18189293344437776",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2026-12-21T12:27"
     }
   ]
 }

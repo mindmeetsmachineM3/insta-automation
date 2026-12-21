@@ -302,7 +302,6 @@
     "https://inc42.com/features/ais-2027-frontier-security-robotics-and-the-race-to-lower-cost/"
   ],
   "headlines": [
-    "$8.3 million military AI ke liye? - ASTRM Intelligence Labs develop kar raha hai military ke liye AI software aur hardware.",
     "Ban ke baad bhi chip delivery? - ByteDance ko US export controls ke bawajood mile computing chips",
     "1.43-metre ka desi bipedal robot? - Bengaluru startup General Autonomy ne Army House ke event me kiya showcase.",
     "Plastic batteries ka agla safar - Kaise conductive polymers future devices ko badal sakte hain",
@@ -341,10 +340,10 @@
     "Robot me muscle kaise banti hai? - Jaano Shape Memory Alloy wire ke baare me!",
     "Campfire ya laser anti-mosquito? - 2026 mein aaye ajeeb RV aur camping gadgets",
     "Invisible implant, sach ya sapna? - Bina dikhne wale cochlear implants ke liye companies ki race, microphones se nerve stimulation tak.",
-    "AI hardware ki race mein naya mod - Cost kam aur security badhane ki taraf naye kadam"
+    "AI hardware ki race mein naya mod - Cost kam aur security badhane ki taraf naye kadam",
+    "Keyboard me aisi kya khasiyat hai? - Jaano mechanical switches ka magic aur unke andar ke tiny metal pieces ki kahani."
   ],
   "themes": [
-    "cyber_city",
     "synthwave",
     "hologram",
     "sunset",
@@ -363,7 +362,8 @@
     "circuit",
     "hologram",
     "aurora",
-    "sunset"
+    "sunset",
+    "manga"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18139839583655308",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-12-01T04:07"
-    },
     {
       "id": "17909213676670749",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "SCI-FI TECH",
       "lang": "Hinglish",
       "time": "2026-12-21T15:52"
+    },
+    {
+      "id": "18106449278555470",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-21T22:46"
     }
   ]
 }

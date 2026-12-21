@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://www.theverge.com/ai-artificial-intelligence/1018021/openai-training-top-ai-models-no-internet",
     "https://techcrunch.com/2026/10/23/openai-says-it-will-no-longer-train-its-ai-models-on-the-live-internet-citing-significant-risks/",
     "https://techcrunch.com/2026/10/22/former-openai-science-lead-launches-warp-science-to-automate-wet-labs-with-robots/",
     "https://techcrunch.com/2026/10/23/hottest-toy-for-christmas-nvidia-ceo-plays-with-adorable-microduck-robots-20000-sell/",
@@ -299,10 +298,10 @@
     "https://www.livemint.com/technology/motorola-razr-flex-27-vs-iphone-duo-how-the-two-foldables-differ-in-design-display-and-specifications-11797675697036.html",
     "https://yourstory.com/2026/12/10-big-developments-in-indias-deep-tech-and-defence-sectors",
     "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/",
-    "https://newatlas.com/ai-humanoids/openai-skydive-computer-control/"
+    "https://newatlas.com/ai-humanoids/openai-skydive-computer-control/",
+    "https://newatlas.com/outdoor-gear/2026-weird-camping-gear/"
   ],
   "headlines": [
-    "364 din ka udhaar? - Nvidia ne Amazon aur Meta ko diya payment ka naya time window.",
     "Bharat ke deep-tech plans kaise ruke? - PSLV setbacks, quantum hardware delays aur funding pauses ne badhai mushkilein.",
     "Data centres ke liye $200M? - ABB Europe me data centre equipment production ke liye $200M invest kar raha hai.",
     "$8.3 million military AI ke liye? - ASTRM Intelligence Labs develop kar raha hai military ke liye AI software aur hardware.",
@@ -341,10 +340,10 @@
     "Bina pilot solar inspection kaise? - Edge-AI micro-drones solar panels ke damage aur dust ko automatically spot kar sakte hain.",
     "Mouse aur keyboard ka alternative? - OpenAI ka naya Skydive tool computer use karne ka tareeqa badal sakta hai.",
     "Servo motor itna accurate kaise hai? - Jab mechanics, electronics aur software ek sath kaam karte hain",
-    "Robot me muscle kaise banti hai? - Jaano Shape Memory Alloy wire ke baare me!"
+    "Robot me muscle kaise banti hai? - Jaano Shape Memory Alloy wire ke baare me!",
+    "Campfire ya laser anti-mosquito? - 2026 mein aaye ajeeb RV aur camping gadgets"
   ],
   "themes": [
-    "sunset",
     "aurora",
     "circuit",
     "cyber_city",
@@ -363,7 +362,8 @@
     "synthwave",
     "sunset",
     "manga",
-    "circuit"
+    "circuit",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18119445416042022",
-      "voice": "gemini-tts:Orus",
-      "label": "FUTURE TECH",
-      "lang": "Hinglish",
-      "time": "2026-11-30T21:23"
-    },
     {
       "id": "17948086224090424",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-21T12:27"
+    },
+    {
+      "id": "18125324308961662",
+      "voice": "gemini-tts:Orus",
+      "label": "SCI-FI TECH",
+      "lang": "Hinglish",
+      "time": "2026-12-21T13:39"
     }
   ]
 }

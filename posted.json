@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/ai-robotics/anymal-robot-solves-giant-rubiks-cube-with-feet",
     "https://interestingengineering.com/energy/lithium-battery-that-retains-90-capacity",
     "https://techcrunch.com/2026/10/26/anthropic-officially-files-for-its-public-debut/",
     "https://newatlas.com/medical/photo-predict-cancer-treatment-faceage-facesurvival/",
@@ -299,10 +298,10 @@
     "https://yourstory.com/2026/12/ai-frontier-hubballi-physics-motors-robotics-revolution",
     "https://inc42.com/features/can-indias-deeptech-startups-turn-innovation-into-revenue-in-2027/",
     "https://interestingengineering.com/military/aircraft-apkws-rockets-counter-drone-missions",
-    "https://www.thehindu.com/sci-tech/technology/gadgets/dyson-launches-v8-cyclone-vacuum-cleaner-in-india/article71844078.ece"
+    "https://www.thehindu.com/sci-tech/technology/gadgets/dyson-launches-v8-cyclone-vacuum-cleaner-in-india/article71844078.ece",
+    "https://www.thehindu.com/sci-tech/technology/gadgets/moto-watch-ultra-review-solid-start-to-ultra-genre-but-with-compromises/article71840518.ece"
   ],
   "headlines": [
-    "Robot chalane wala elastic actuaor - Kaise series elastic actuators robots ko safer banate hain",
     "Rs 1000 crore ka naya fund - Robotics aur AI startups ke liye bada mauka",
     "3D city environments ka beta access? - Real-time navigation tools aur developer APIs ke saath naya digital platform aaya hai.",
     "AI seedhe hardware kaise control karega? - Arm aur Anthropic ka Model Hardware Standard expand hua industrial robotics ke liye.",
@@ -341,10 +340,10 @@
     "CPU ke paas fan kyun hota hai? - Jaano microprocessors me thermal paste ka asli kaam kya hai.",
     "70 rockets on F-15 jets? - F-15 jets can now carry 70 laser-guided rockets using a new adapter.",
     "Motor adhe step par kaise rukti hai? - 3D printers aur CNC machines me microstepping ka software magic.",
-    "7 cells ka power boost - Dyson ke naye V8 Cyclone vacuum cleaner mein battery life aur cleaning power kaise milti hai?"
+    "7 cells ka power boost - Dyson ke naye V8 Cyclone vacuum cleaner mein battery life aur cleaning power kaise milti hai?",
+    "Moto Watch Ultra price reveal - Pehli Wear OS watch jisme hai Qira AI, dekho iska price."
   ],
   "themes": [
-    "hologram",
     "aurora",
     "sunset",
     "synthwave",
@@ -363,7 +362,8 @@
     "circuit",
     "cyber_city",
     "matrix",
-    "sunset"
+    "sunset",
+    "aurora"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17897750637617593",
-      "voice": "gemini-tts:Orus",
-      "label": "SCI-FI TECH",
-      "lang": "Hinglish",
-      "time": "2026-12-03T01:14"
-    },
     {
       "id": "18392847154237159",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "MECHATRONICS",
       "lang": "Hinglish",
       "time": "2026-12-22T17:44"
+    },
+    {
+      "id": "18657702205065314",
+      "voice": "gemini-tts:Orus",
+      "label": "FUTURE TECH",
+      "lang": "Hinglish",
+      "time": "2026-12-22T20:58"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://hackaday.com/2026/10/24/pushing-bluetooth-out-to-12-kilometers/",
     "https://techcrunch.com/2026/10/24/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
     "https://techcrunch.com/podcast/physical-ai-is-more-than-robots-says-the-nvidia-veteran-now-investing-in-it/",
     "https://www.theverge.com/ai-artificial-intelligence/1018205/blue-planet-iii-authentic-organic-ai",
@@ -299,10 +298,10 @@
     "https://spectrum.ieee.org/fully-implantable-cochlear-implant-device",
     "https://yourstory.com/2026/12/devsparks-delhi-mapmyindia-living-map-ai-geospatial-data",
     "https://analyticsindiamag.com/deep-tech/move-over-foxconn-8-deals-that-powered-indias-chip-push-in-2026",
-    "https://inc42.com/features/ais-2027-frontier-security-robotics-and-the-race-to-lower-cost/"
+    "https://inc42.com/features/ais-2027-frontier-security-robotics-and-the-race-to-lower-cost/",
+    "https://yourstory.com/2026/12/ai-frontier-hubballi-physics-motors-robotics-revolution"
   ],
   "headlines": [
-    "Ban ke baad bhi chip delivery? - ByteDance ko US export controls ke bawajood mile computing chips",
     "1.43-metre ka desi bipedal robot? - Bengaluru startup General Autonomy ne Army House ke event me kiya showcase.",
     "Plastic batteries ka agla safar - Kaise conductive polymers future devices ko badal sakte hain",
     "AWS aur STMicro ka naya agreement - AWS ne AI data centres ke liye STMicroelectronics ke sath kiya agreement.",
@@ -341,10 +340,10 @@
     "Campfire ya laser anti-mosquito? - 2026 mein aaye ajeeb RV aur camping gadgets",
     "Invisible implant, sach ya sapna? - Bina dikhne wale cochlear implants ke liye companies ki race, microphones se nerve stimulation tak.",
     "AI hardware ki race mein naya mod - Cost kam aur security badhane ki taraf naye kadam",
-    "Keyboard me aisi kya khasiyat hai? - Jaano mechanical switches ka magic aur unke andar ke tiny metal pieces ki kahani."
+    "Keyboard me aisi kya khasiyat hai? - Jaano mechanical switches ka magic aur unke andar ke tiny metal pieces ki kahani.",
+    "Bharat me AI hardware kaise banega? - Hubballi ki Physics Motors precision actuators se robotics hardware ki dikkat door kar rahi hai."
   ],
   "themes": [
-    "synthwave",
     "hologram",
     "sunset",
     "cyber_city",
@@ -363,7 +362,8 @@
     "hologram",
     "aurora",
     "sunset",
-    "manga"
+    "manga",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

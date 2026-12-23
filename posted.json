@@ -302,7 +302,6 @@
     "https://yourstory.com/2026/12/ai-powered-lending-improving-credit-decisions-through-machine-learning"
   ],
   "headlines": [
-    "3.5B ka clean-tech mauka - Modular EV charging & battery swap hub using EU clean\u2011tech parts, India\u2011made",
     "Star Trek wala tricorder real ho gaya - Scans your body using near-infrared light just like science fiction.",
     "9 deals toot gaye - 2026 mein tech deals kyun fail huin?",
     "2 million AI chips ka target - Huawei ka naya plan Nvidia ko challenge karne ka.",
@@ -341,10 +340,10 @@
     "CVE-2026-145459 fix aaya! - Apple ne address kiya actively exploited security flaw jo MobileBackup ko karta tha impact.",
     "940 billion dollar ka AI debt? - Data centres aur chips ke liye financing kahan ja rahi hai?",
     "Harmonic drive kaise kaam karta hai? - Zero backlash aur high torque ka secret mechanical engineering marvel.",
-    "AI se badlegi lending? - Machine learning se kaise behtar honge credit decisions"
+    "AI se badlegi lending? - Machine learning se kaise behtar honge credit decisions",
+    "Suraj ki roshni se chalega rocket? - ISRO ki electric propulsion research badlegi space travel ka future."
   ],
   "themes": [
-    "hologram",
     "synthwave",
     "sunset",
     "manga",
@@ -363,7 +362,8 @@
     "hologram",
     "cyber_city",
     "aurora",
-    "manga"
+    "manga",
+    "synthwave"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18393065914235365",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-12-03T16:06"
-    },
     {
       "id": "18124604971752255",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-23T16:56"
+    },
+    {
+      "id": "18087662555394605",
+      "voice": "gemini-tts:Orus",
+      "label": "FUTURE TECH",
+      "lang": "Hinglish",
+      "time": "2026-12-23T20:05"
     }
   ]
 }

@@ -302,7 +302,6 @@
     "https://www.livemint.com/technology/ai-infrastructure-financing-to-touch-usd-940-billion-in-2027-before-easing-in-2028-morgan-stanley-11798016745318.html"
   ],
   "headlines": [
-    "Star sensor: 0.01\u00b0 ki precision kaise? - Chandrayaan-3 ke star sensor ki tiny camera se spacecraft ki exact orientation ka raaz",
     "Satellite ko ghumane ka secret kaise? - ISRO ke RISAT\u20112B me reaction wheel se fuel\u2011free attitude control kaise hota hai",
     "3.5B ka clean-tech mauka - Modular EV charging & battery swap hub using EU clean\u2011tech parts, India\u2011made",
     "Star Trek wala tricorder real ho gaya - Scans your body using near-infrared light just like science fiction.",
@@ -341,10 +340,10 @@
     "Moto Watch Ultra price reveal - Pehli Wear OS watch jisme hai Qira AI, dekho iska price.",
     "Waymo par $2.5 million ka jurmana - California commission ne Alphabet ke robotaxi unit par lagaya penalty.",
     "CVE-2026-145459 fix aaya! - Apple ne address kiya actively exploited security flaw jo MobileBackup ko karta tha impact.",
-    "940 billion dollar ka AI debt? - Data centres aur chips ke liye financing kahan ja rahi hai?"
+    "940 billion dollar ka AI debt? - Data centres aur chips ke liye financing kahan ja rahi hai?",
+    "Harmonic drive kaise kaam karta hai? - Zero backlash aur high torque ka secret mechanical engineering marvel."
   ],
   "themes": [
-    "circuit",
     "cyber_city",
     "hologram",
     "synthwave",
@@ -363,7 +362,8 @@
     "aurora",
     "synthwave",
     "hologram",
-    "cyber_city"
+    "cyber_city",
+    "aurora"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18503410348106983",
-      "voice": "gemini-tts:Orus",
-      "label": "FUTURE TECH",
-      "lang": "Hinglish",
-      "time": "2026-12-03T10:15"
-    },
     {
       "id": "18393065914235365",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-12-23T15:03"
+    },
+    {
+      "id": "17984297114918311",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2026-12-23T16:56"
     }
   ]
 }

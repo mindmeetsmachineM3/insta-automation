@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/ai-robotics/companion-robots-silicone-skin-100-languages",
-    "https://www.theverge.com/ai-artificial-intelligence/1018994/anthropic-ipo-ai-data-center-energy-climate-risk",
-    "https://newatlas.com/robotics/eluminator-electronic-skin-displays-touch-as-light/",
     "https://interestingengineering.com/transportation/hybrid-electric-aircraft-manhattan-aviation-first",
     "https://techcrunch.com/2026/10/27/general-compute-raises-100-million-series-a-countering-the-neocloud-disaster-narrative/",
     "https://techcrunch.com/2026/10/27/the-data-center-boom-has-an-upside-innovation-for-the-us-grid/",
@@ -299,10 +296,12 @@
     "https://www.thehindu.com/sci-tech/technology/gadgets/moto-watch-ultra-review-solid-start-to-ultra-genre-but-with-compromises/article71840518.ece",
     "https://www.thehindu.com/sci-tech/technology/nvidia-chips-found-in-iranian-drones-says-report/article71847597.ece",
     "https://analyticsindiamag.com/ai-news/anthropics-ai-agents-get-more-than-45-of-their-instructions-from-each-other",
-    "https://economictimes.indiatimes.com/tech/technology/california-proposes-2-5-million-penalty-on-waymo-over-transporting-minors/articleshow/136968767.cms"
+    "https://economictimes.indiatimes.com/tech/technology/california-proposes-2-5-million-penalty-on-waymo-over-transporting-minors/articleshow/136968767.cms",
+    "https://economictimes.indiatimes.com/tech/technology/ai-for-the-real-world-industrial-ai-digital-twins-and-the-eigen-engineering-agent-at-siemens-transform-innovation-day-2026/articleshow/136973337.cms",
+    "https://analyticsindiamag.com/ai-news/intel-finds-a-22-bn-opening-in-chinas-ai-chip-market-as-nvidia-falters",
+    "https://analyticsindiamag.com/ai-news/apple-fixes-iphone-security-flaw-exploited-in-targeted-cyberattacks"
   ],
   "headlines": [
-    "3D city environments ka beta access? - Real-time navigation tools aur developer APIs ke saath naya digital platform aaya hai.",
     "AI seedhe hardware kaise control karega? - Arm aur Anthropic ka Model Hardware Standard expand hua industrial robotics ke liye.",
     "Star sensor: 0.01\u00b0 ki precision kaise? - Chandrayaan-3 ke star sensor ki tiny camera se spacecraft ki exact orientation ka raaz",
     "Satellite ko ghumane ka secret kaise? - ISRO ke RISAT\u20112B me reaction wheel se fuel\u2011free attitude control kaise hota hai",
@@ -341,10 +340,10 @@
     "Motor adhe step par kaise rukti hai? - 3D printers aur CNC machines me microstepping ka software magic.",
     "7 cells ka power boost - Dyson ke naye V8 Cyclone vacuum cleaner mein battery life aur cleaning power kaise milti hai?",
     "Moto Watch Ultra price reveal - Pehli Wear OS watch jisme hai Qira AI, dekho iska price.",
-    "Waymo par $2.5 million ka jurmana - California commission ne Alphabet ke robotaxi unit par lagaya penalty."
+    "Waymo par $2.5 million ka jurmana - California commission ne Alphabet ke robotaxi unit par lagaya penalty.",
+    "CVE-2026-145459 fix aaya! - Apple ne address kiya actively exploited security flaw jo MobileBackup ko karta tha impact."
   ],
   "themes": [
-    "sunset",
     "synthwave",
     "circuit",
     "cyber_city",
@@ -363,7 +362,8 @@
     "matrix",
     "sunset",
     "aurora",
-    "synthwave"
+    "synthwave",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

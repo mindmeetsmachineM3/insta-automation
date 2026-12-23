@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/transportation/hybrid-electric-aircraft-manhattan-aviation-first",
     "https://techcrunch.com/2026/10/27/general-compute-raises-100-million-series-a-countering-the-neocloud-disaster-narrative/",
     "https://techcrunch.com/2026/10/27/the-data-center-boom-has-an-upside-innovation-for-the-us-grid/",
     "https://hackaday.com/2026/10/27/simd-accelerated-machine-vision-on-an-esp32-s3/",
@@ -299,10 +298,10 @@
     "https://economictimes.indiatimes.com/tech/technology/california-proposes-2-5-million-penalty-on-waymo-over-transporting-minors/articleshow/136968767.cms",
     "https://economictimes.indiatimes.com/tech/technology/ai-for-the-real-world-industrial-ai-digital-twins-and-the-eigen-engineering-agent-at-siemens-transform-innovation-day-2026/articleshow/136973337.cms",
     "https://analyticsindiamag.com/ai-news/intel-finds-a-22-bn-opening-in-chinas-ai-chip-market-as-nvidia-falters",
-    "https://analyticsindiamag.com/ai-news/apple-fixes-iphone-security-flaw-exploited-in-targeted-cyberattacks"
+    "https://analyticsindiamag.com/ai-news/apple-fixes-iphone-security-flaw-exploited-in-targeted-cyberattacks",
+    "https://www.livemint.com/technology/ai-infrastructure-financing-to-touch-usd-940-billion-in-2027-before-easing-in-2028-morgan-stanley-11798016745318.html"
   ],
   "headlines": [
-    "AI seedhe hardware kaise control karega? - Arm aur Anthropic ka Model Hardware Standard expand hua industrial robotics ke liye.",
     "Star sensor: 0.01\u00b0 ki precision kaise? - Chandrayaan-3 ke star sensor ki tiny camera se spacecraft ki exact orientation ka raaz",
     "Satellite ko ghumane ka secret kaise? - ISRO ke RISAT\u20112B me reaction wheel se fuel\u2011free attitude control kaise hota hai",
     "3.5B ka clean-tech mauka - Modular EV charging & battery swap hub using EU clean\u2011tech parts, India\u2011made",
@@ -341,10 +340,10 @@
     "7 cells ka power boost - Dyson ke naye V8 Cyclone vacuum cleaner mein battery life aur cleaning power kaise milti hai?",
     "Moto Watch Ultra price reveal - Pehli Wear OS watch jisme hai Qira AI, dekho iska price.",
     "Waymo par $2.5 million ka jurmana - California commission ne Alphabet ke robotaxi unit par lagaya penalty.",
-    "CVE-2026-145459 fix aaya! - Apple ne address kiya actively exploited security flaw jo MobileBackup ko karta tha impact."
+    "CVE-2026-145459 fix aaya! - Apple ne address kiya actively exploited security flaw jo MobileBackup ko karta tha impact.",
+    "940 billion dollar ka AI debt? - Data centres aur chips ke liye financing kahan ja rahi hai?"
   ],
   "themes": [
-    "synthwave",
     "circuit",
     "cyber_city",
     "hologram",
@@ -363,7 +362,8 @@
     "sunset",
     "aurora",
     "synthwave",
-    "hologram"
+    "hologram",
+    "cyber_city"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17958454986038560",
-      "voice": "gemini-tts:Orus",
-      "label": "ROBOTICS",
-      "lang": "Hinglish",
-      "time": "2026-12-03T09:00"
-    },
     {
       "id": "18503410348106983",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-23T09:20"
+    },
+    {
+      "id": "18146539546725937",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-23T15:03"
     }
   ]
 }

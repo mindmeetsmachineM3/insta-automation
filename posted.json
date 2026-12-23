@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/energy/lithium-battery-that-retains-90-capacity",
-    "https://techcrunch.com/2026/10/26/anthropic-officially-files-for-its-public-debut/",
-    "https://newatlas.com/medical/photo-predict-cancer-treatment-faceage-facesurvival/",
     "https://interestingengineering.com/ai-robotics/companion-robots-silicone-skin-100-languages",
     "https://www.theverge.com/ai-artificial-intelligence/1018994/anthropic-ipo-ai-data-center-energy-climate-risk",
     "https://newatlas.com/robotics/eluminator-electronic-skin-displays-touch-as-light/",
@@ -299,10 +296,12 @@
     "https://inc42.com/features/can-indias-deeptech-startups-turn-innovation-into-revenue-in-2027/",
     "https://interestingengineering.com/military/aircraft-apkws-rockets-counter-drone-missions",
     "https://www.thehindu.com/sci-tech/technology/gadgets/dyson-launches-v8-cyclone-vacuum-cleaner-in-india/article71844078.ece",
-    "https://www.thehindu.com/sci-tech/technology/gadgets/moto-watch-ultra-review-solid-start-to-ultra-genre-but-with-compromises/article71840518.ece"
+    "https://www.thehindu.com/sci-tech/technology/gadgets/moto-watch-ultra-review-solid-start-to-ultra-genre-but-with-compromises/article71840518.ece",
+    "https://www.thehindu.com/sci-tech/technology/nvidia-chips-found-in-iranian-drones-says-report/article71847597.ece",
+    "https://analyticsindiamag.com/ai-news/anthropics-ai-agents-get-more-than-45-of-their-instructions-from-each-other",
+    "https://economictimes.indiatimes.com/tech/technology/california-proposes-2-5-million-penalty-on-waymo-over-transporting-minors/articleshow/136968767.cms"
   ],
   "headlines": [
-    "Rs 1000 crore ka naya fund - Robotics aur AI startups ke liye bada mauka",
     "3D city environments ka beta access? - Real-time navigation tools aur developer APIs ke saath naya digital platform aaya hai.",
     "AI seedhe hardware kaise control karega? - Arm aur Anthropic ka Model Hardware Standard expand hua industrial robotics ke liye.",
     "Star sensor: 0.01\u00b0 ki precision kaise? - Chandrayaan-3 ke star sensor ki tiny camera se spacecraft ki exact orientation ka raaz",
@@ -341,10 +340,10 @@
     "70 rockets on F-15 jets? - F-15 jets can now carry 70 laser-guided rockets using a new adapter.",
     "Motor adhe step par kaise rukti hai? - 3D printers aur CNC machines me microstepping ka software magic.",
     "7 cells ka power boost - Dyson ke naye V8 Cyclone vacuum cleaner mein battery life aur cleaning power kaise milti hai?",
-    "Moto Watch Ultra price reveal - Pehli Wear OS watch jisme hai Qira AI, dekho iska price."
+    "Moto Watch Ultra price reveal - Pehli Wear OS watch jisme hai Qira AI, dekho iska price.",
+    "Waymo par $2.5 million ka jurmana - California commission ne Alphabet ke robotaxi unit par lagaya penalty."
   ],
   "themes": [
-    "aurora",
     "sunset",
     "synthwave",
     "circuit",
@@ -363,7 +362,8 @@
     "cyber_city",
     "matrix",
     "sunset",
-    "aurora"
+    "aurora",
+    "synthwave"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18392847154237159",
-      "voice": "gemini-tts:Orus",
-      "label": "FUTURE TECH",
-      "lang": "Hinglish",
-      "time": "2026-12-03T05:36"
-    },
     {
       "id": "17958454986038560",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "FUTURE TECH",
       "lang": "Hinglish",
       "time": "2026-12-22T20:58"
+    },
+    {
+      "id": "18108544583543963",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2026-12-23T09:20"
     }
   ]
 }

@@ -302,7 +302,6 @@
     "https://yourstory.com/2026/12/indias-ev-companies-are-exploring-revenue-streams-beyond-vehicle-sales"
   ],
   "headlines": [
-    "EV battery health, kaise predict kare? - Open-source AI models on a tiny, India-made dongle give real-time EV battery health alerts and service booking.",
     "3 ghante ki grilling - Senate hearing mein AI chip sales par kya hua",
     "Starship Flight 16 kab hai? - December 20 ko launch hoga SpaceX ka naya rocket.",
     "Bina spring ke rover kaise chala? - Pragyan rover ka rocker-bogie mechanism aur uska clever engineering balance.",
@@ -341,10 +340,10 @@
     "Bina support ke 3D print kaise? - Fixture-based printing se traditional FDM me supports ki zaroorat khatam ho sakti hai.",
     "Amaravati me naya quantum mission? - IBM Ventures-backed BQP joins Andhra Quantum Mission to build algorithms and talent.",
     "India me AI ka bada mauka - Physical AI market in India expected to reach 8.8 billion dollars by 2030",
-    "Gaadi bechne ke baad kamaai kaise? - Imagine EV makers making money through software and service after the vehicle leaves."
+    "Gaadi bechne ke baad kamaai kaise? - Imagine EV makers making money through software and service after the vehicle leaves.",
+    "Invisible hone ka asli science kya hai? - Metamaterials light ko object ke chaaro taraf mod dete hain bina reflect kiye."
   ],
   "themes": [
-    "aurora",
     "sunset",
     "manga",
     "hologram",
@@ -363,7 +362,8 @@
     "circuit",
     "cyber_city",
     "matrix",
-    "sunset"
+    "sunset",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18403213612202153",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-12-05T18:29"
-    },
     {
       "id": "18128117038929501",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-24T17:37"
+    },
+    {
+      "id": "18082782017588428",
+      "voice": "gemini-tts:Orus",
+      "label": "SCI-FI TECH",
+      "lang": "Hinglish",
+      "time": "2026-12-24T20:35"
     }
   ]
 }

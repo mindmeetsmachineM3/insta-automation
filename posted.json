@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/innovation/heating-method-recovers-antimony",
     "https://www.theverge.com/gadgets/1021405/akai-open-source-mpc-sample-key",
     "https://interestingengineering.com/space/self-assembling-spacecraft-orbital-test",
     "https://interestingengineering.com/innovation/mit-prosthetic-limb-control",
@@ -299,10 +298,10 @@
     "https://www.livemint.com/technology/ai-infrastructure-financing-to-touch-usd-940-billion-in-2027-before-easing-in-2028-morgan-stanley-11798016745318.html",
     "https://yourstory.com/2026/12/ai-powered-lending-improving-credit-decisions-through-machine-learning",
     "https://inc42.com/buzz/precision-engineering-startup-five-lasercut-bags-%e2%82%b920-cr-to-bolster-manufacturing/",
-    "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/"
+    "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
+    "https://analyticsindiamag.com/ai-news/ibm-ventures-backed-bqp-to-join-ap-quantum-mission-in-amaravati"
   ],
   "headlines": [
-    "2 million AI chips ka target - Huawei ka naya plan Nvidia ko challenge karne ka.",
     "Physical AI hub Bengaluru me kaise? - Teradyne Robotics ne shuru ki nayi research aur testing facility",
     "Kaise ek chip banati 3D map? - IIT Madras ka MEMS\u2011based LiDAR, chhota size, kam cost, drones\u2011robots ke liye ideal",
     "EV battery health, kaise predict kare? - Open-source AI models on a tiny, India-made dongle give real-time EV battery health alerts and service booking.",
@@ -341,10 +340,10 @@
     "AI se badlegi lending? - Machine learning se kaise behtar honge credit decisions",
     "Suraj ki roshni se chalega rocket? - ISRO ki electric propulsion research badlegi space travel ka future.",
     "20 crore se manufacturing tez? - Five Lasercut ne raised kiye 2.2 million dollars Negen ke saath",
-    "Bina support ke 3D print kaise? - Fixture-based printing se traditional FDM me supports ki zaroorat khatam ho sakti hai."
+    "Bina support ke 3D print kaise? - Fixture-based printing se traditional FDM me supports ki zaroorat khatam ho sakti hai.",
+    "Amaravati me naya quantum mission? - IBM Ventures-backed BQP joins Andhra Quantum Mission to build algorithms and talent."
   ],
   "themes": [
-    "manga",
     "circuit",
     "hologram",
     "aurora",
@@ -363,7 +362,8 @@
     "manga",
     "synthwave",
     "hologram",
-    "circuit"
+    "circuit",
+    "cyber_city"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18107940605643706",
-      "voice": "gemini-tts:Orus",
-      "label": "MECHATRONICS",
-      "lang": "Hinglish",
-      "time": "2026-12-05T13:57"
-    },
     {
       "id": "17905413939655399",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "MECHATRONICS",
       "lang": "Hinglish",
       "time": "2026-12-24T12:05"
+    },
+    {
+      "id": "17995794714084818",
+      "voice": "gemini-tts:Orus",
+      "label": "NEW INNOVATION",
+      "lang": "Hinglish",
+      "time": "2026-12-24T14:09"
     }
   ]
 }

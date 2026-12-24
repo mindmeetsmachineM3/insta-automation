@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/innovation/mit-prosthetic-limb-control",
     "https://techcrunch.com/2026/10/28/microsoft-just-shared-azures-actual-revenue-in-dollars-33-2-billion/",
     "https://hackaday.com/2026/10/28/battery-prototype-uses-superextensive-quantum-effects-to-charge-faster/",
     "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
@@ -299,10 +298,10 @@
     "https://hackaday.com/2026/12/24/fixture-based-3d-printing-for-no-supports/",
     "https://analyticsindiamag.com/ai-news/ibm-ventures-backed-bqp-to-join-ap-quantum-mission-in-amaravati",
     "https://analyticsindiamag.com/ai-news/india-clears-23-deep-tech-projects-for-1214-cr-under-second-rdi-cohort",
-    "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/"
+    "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/",
+    "https://yourstory.com/2026/12/indias-ev-companies-are-exploring-revenue-streams-beyond-vehicle-sales"
   ],
   "headlines": [
-    "Kaise ek chip banati 3D map? - IIT Madras ka MEMS\u2011based LiDAR, chhota size, kam cost, drones\u2011robots ke liye ideal",
     "EV battery health, kaise predict kare? - Open-source AI models on a tiny, India-made dongle give real-time EV battery health alerts and service booking.",
     "3 ghante ki grilling - Senate hearing mein AI chip sales par kya hua",
     "Starship Flight 16 kab hai? - December 20 ko launch hoga SpaceX ka naya rocket.",
@@ -341,10 +340,10 @@
     "20 crore se manufacturing tez? - Five Lasercut ne raised kiye 2.2 million dollars Negen ke saath",
     "Bina support ke 3D print kaise? - Fixture-based printing se traditional FDM me supports ki zaroorat khatam ho sakti hai.",
     "Amaravati me naya quantum mission? - IBM Ventures-backed BQP joins Andhra Quantum Mission to build algorithms and talent.",
-    "India me AI ka bada mauka - Physical AI market in India expected to reach 8.8 billion dollars by 2030"
+    "India me AI ka bada mauka - Physical AI market in India expected to reach 8.8 billion dollars by 2030",
+    "Gaadi bechne ke baad kamaai kaise? - Imagine EV makers making money through software and service after the vehicle leaves."
   ],
   "themes": [
-    "hologram",
     "aurora",
     "sunset",
     "manga",
@@ -363,7 +362,8 @@
     "hologram",
     "circuit",
     "cyber_city",
-    "matrix"
+    "matrix",
+    "sunset"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

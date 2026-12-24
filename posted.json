@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://techcrunch.com/2026/10/27/the-data-center-boom-has-an-upside-innovation-for-the-us-grid/",
     "https://hackaday.com/2026/10/27/simd-accelerated-machine-vision-on-an-esp32-s3/",
     "https://interestingengineering.com/innovation/heating-method-recovers-antimony",
     "https://www.theverge.com/gadgets/1021405/akai-open-source-mpc-sample-key",
@@ -299,10 +298,10 @@
     "https://analyticsindiamag.com/ai-news/intel-finds-a-22-bn-opening-in-chinas-ai-chip-market-as-nvidia-falters",
     "https://analyticsindiamag.com/ai-news/apple-fixes-iphone-security-flaw-exploited-in-targeted-cyberattacks",
     "https://www.livemint.com/technology/ai-infrastructure-financing-to-touch-usd-940-billion-in-2027-before-easing-in-2028-morgan-stanley-11798016745318.html",
-    "https://yourstory.com/2026/12/ai-powered-lending-improving-credit-decisions-through-machine-learning"
+    "https://yourstory.com/2026/12/ai-powered-lending-improving-credit-decisions-through-machine-learning",
+    "https://inc42.com/buzz/precision-engineering-startup-five-lasercut-bags-%e2%82%b920-cr-to-bolster-manufacturing/"
   ],
   "headlines": [
-    "Star Trek wala tricorder real ho gaya - Scans your body using near-infrared light just like science fiction.",
     "9 deals toot gaye - 2026 mein tech deals kyun fail huin?",
     "2 million AI chips ka target - Huawei ka naya plan Nvidia ko challenge karne ka.",
     "Physical AI hub Bengaluru me kaise? - Teradyne Robotics ne shuru ki nayi research aur testing facility",
@@ -341,10 +340,10 @@
     "940 billion dollar ka AI debt? - Data centres aur chips ke liye financing kahan ja rahi hai?",
     "Harmonic drive kaise kaam karta hai? - Zero backlash aur high torque ka secret mechanical engineering marvel.",
     "AI se badlegi lending? - Machine learning se kaise behtar honge credit decisions",
-    "Suraj ki roshni se chalega rocket? - ISRO ki electric propulsion research badlegi space travel ka future."
+    "Suraj ki roshni se chalega rocket? - ISRO ki electric propulsion research badlegi space travel ka future.",
+    "20 crore se manufacturing tez? - Five Lasercut ne raised kiye 2.2 million dollars Negen ke saath"
   ],
   "themes": [
-    "synthwave",
     "sunset",
     "manga",
     "circuit",
@@ -363,7 +362,8 @@
     "cyber_city",
     "aurora",
     "manga",
-    "synthwave"
+    "synthwave",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

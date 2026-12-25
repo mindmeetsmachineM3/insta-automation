@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://spectrum.ieee.org/beta-technologies-electric-aircraft",
     "https://newatlas.com/military/new-image-sheds-light-on-chinas-secret-spaceplane/",
     "https://techcrunch.com/2026/10/30/5-days-left-your-last-chance-to-connect-scale-and-save-at-techcrunch-founder-summit-2026/",
     "https://interestingengineering.com/science/light-form-3d-printed-progressive-lenses",
@@ -299,10 +298,10 @@
     "https://yourstory.com/2026/12/indias-ev-companies-are-exploring-revenue-streams-beyond-vehicle-sales",
     "https://yourstory.com/2026/12/rdi-fund-backs-23-projects-with-rs-1214-crore",
     "https://analyticsindiamag.com/deep-tech/what-india-actually-shipped-in-2026-13-semiconductor-milestones",
-    "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
+    "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+    "https://yourstory.com/2026/12/neuralink-blindsight-fda-first-human-implant"
   ],
   "headlines": [
-    "Battery Smart ka 1,650 Cr IPO - Tiger Global-backed EV battery swapping startup ne file kiya DRHP.",
     "DJI India ke prices kyu badhe? - December 19 se products ke daam revise ho gaye hain",
     "AI fast chal raha hai? - Kya AI development ko slow karna chahiye safety ke liye?",
     "Bijli ke bina memory kaise? - Floating gate transistor data ko bina power ke kaise yaad rakhta hai.",
@@ -341,10 +340,10 @@
     "2026 mein 5 facilities aur global chips? - Indian-designed chips ne working silicon status haasil karke customer pilots tak jagah banai.",
     "Home robot jo daraayega nahi - Tuesday Labs ek cute aur relatable home robot develop kar raha hai",
     "Kya humanoids bina slip ke chalte hain? - Jaano Zero-Moment Point ka physics jo robot ko girne nahi deta.",
-    "Watch kaise karta hai GPS track? - Jaano GPS receiver chips ke andar ke crystal oscillators ka kamaal."
+    "Watch kaise karta hai GPS track? - Jaano GPS receiver chips ke andar ke crystal oscillators ka kamaal.",
+    "Bina hardware rocket testing kaise? - Imagine ek platform jahan young engineers reusable rocket landing code ko digital twin me test karein."
   ],
   "themes": [
-    "matrix",
     "sunset",
     "aurora",
     "synthwave",
@@ -363,7 +362,8 @@
     "synthwave",
     "aurora",
     "hologram",
-    "matrix"
+    "matrix",
+    "synthwave"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

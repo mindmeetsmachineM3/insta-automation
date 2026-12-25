@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://techcrunch.com/2026/10/28/microsoft-just-shared-azures-actual-revenue-in-dollars-33-2-billion/",
     "https://hackaday.com/2026/10/28/battery-prototype-uses-superextensive-quantum-effects-to-charge-faster/",
     "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
     "https://spectrum.ieee.org/beta-technologies-electric-aircraft",
@@ -299,10 +298,10 @@
     "https://analyticsindiamag.com/ai-news/ibm-ventures-backed-bqp-to-join-ap-quantum-mission-in-amaravati",
     "https://analyticsindiamag.com/ai-news/india-clears-23-deep-tech-projects-for-1214-cr-under-second-rdi-cohort",
     "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/",
-    "https://yourstory.com/2026/12/indias-ev-companies-are-exploring-revenue-streams-beyond-vehicle-sales"
+    "https://yourstory.com/2026/12/indias-ev-companies-are-exploring-revenue-streams-beyond-vehicle-sales",
+    "https://yourstory.com/2026/12/rdi-fund-backs-23-projects-with-rs-1214-crore"
   ],
   "headlines": [
-    "3 ghante ki grilling - Senate hearing mein AI chip sales par kya hua",
     "Starship Flight 16 kab hai? - December 20 ko launch hoga SpaceX ka naya rocket.",
     "Bina spring ke rover kaise chala? - Pragyan rover ka rocker-bogie mechanism aur uska clever engineering balance.",
     "OpenAI ko bhi nahi pata! - Autonomous agents ab khud AI models bana rahe hain, par researchers unke decisions nahi samajh pa rahe.",
@@ -341,10 +340,10 @@
     "Amaravati me naya quantum mission? - IBM Ventures-backed BQP joins Andhra Quantum Mission to build algorithms and talent.",
     "India me AI ka bada mauka - Physical AI market in India expected to reach 8.8 billion dollars by 2030",
     "Gaadi bechne ke baad kamaai kaise? - Imagine EV makers making money through software and service after the vehicle leaves.",
-    "Invisible hone ka asli science kya hai? - Metamaterials light ko object ke chaaro taraf mod dete hain bina reflect kiye."
+    "Invisible hone ka asli science kya hai? - Metamaterials light ko object ke chaaro taraf mod dete hain bina reflect kiye.",
+    "1 lakh crore se 23 projects? - India ke RDI Fund ne AI aur robotics ke 23 deep-tech projects ke liye Rs 1,214 crore allocate kiye."
   ],
   "themes": [
-    "sunset",
     "manga",
     "hologram",
     "circuit",
@@ -363,7 +362,8 @@
     "cyber_city",
     "matrix",
     "sunset",
-    "hologram"
+    "hologram",
+    "circuit"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18128117038929501",
-      "voice": "gemini-tts:Orus",
-      "label": "SCI-FI TECH",
-      "lang": "Hinglish",
-      "time": "2026-12-05T21:27"
-    },
     {
       "id": "17918377524281903",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "SCI-FI TECH",
       "lang": "Hinglish",
       "time": "2026-12-24T20:35"
+    },
+    {
+      "id": "18098060192197494",
+      "voice": "gemini-tts:Orus",
+      "label": "FUTURE TECH",
+      "lang": "Hinglish",
+      "time": "2026-12-25T09:40"
     }
   ]
 }

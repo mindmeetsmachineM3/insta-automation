@@ -302,7 +302,6 @@
     "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
   ],
   "headlines": [
-    "OpenAI ko bhi nahi pata! - Autonomous agents ab khud AI models bana rahe hain, par researchers unke decisions nahi samajh pa rahe.",
     "Wiring ki problem khatam? - Ek naye flip dot display design mein sirf 9 solenoids aur ek motor lagti hai.",
     "Battery Smart ka 1,650 Cr IPO - Tiger Global-backed EV battery swapping startup ne file kiya DRHP.",
     "DJI India ke prices kyu badhe? - December 19 se products ke daam revise ho gaye hain",
@@ -341,10 +340,10 @@
     "Invisible hone ka asli science kya hai? - Metamaterials light ko object ke chaaro taraf mod dete hain bina reflect kiye.",
     "1 lakh crore se 23 projects? - India ke RDI Fund ne AI aur robotics ke 23 deep-tech projects ke liye Rs 1,214 crore allocate kiye.",
     "2026 mein 5 facilities aur global chips? - Indian-designed chips ne working silicon status haasil karke customer pilots tak jagah banai.",
-    "Home robot jo daraayega nahi - Tuesday Labs ek cute aur relatable home robot develop kar raha hai"
+    "Home robot jo daraayega nahi - Tuesday Labs ek cute aur relatable home robot develop kar raha hai",
+    "Kya humanoids bina slip ke chalte hain? - Jaano Zero-Moment Point ka physics jo robot ko girne nahi deta."
   ],
   "themes": [
-    "circuit",
     "cyber_city",
     "matrix",
     "sunset",
@@ -363,7 +362,8 @@
     "hologram",
     "circuit",
     "synthwave",
-    "aurora"
+    "aurora",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17932453500183433",
-      "voice": "gemini-tts:Orus",
-      "label": "NEW INNOVATION",
-      "lang": "Hinglish",
-      "time": "2026-12-06T15:58"
-    },
     {
       "id": "17906838483373016",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-25T11:54"
+    },
+    {
+      "id": "18105304301396377",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2026-12-25T14:13"
     }
   ]
 }

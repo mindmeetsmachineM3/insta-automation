@@ -302,7 +302,6 @@
     "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
   ],
   "headlines": [
-    "Wiring ki problem khatam? - Ek naye flip dot display design mein sirf 9 solenoids aur ek motor lagti hai.",
     "Battery Smart ka 1,650 Cr IPO - Tiger Global-backed EV battery swapping startup ne file kiya DRHP.",
     "DJI India ke prices kyu badhe? - December 19 se products ke daam revise ho gaye hain",
     "AI fast chal raha hai? - Kya AI development ko slow karna chahiye safety ke liye?",
@@ -341,10 +340,10 @@
     "1 lakh crore se 23 projects? - India ke RDI Fund ne AI aur robotics ke 23 deep-tech projects ke liye Rs 1,214 crore allocate kiye.",
     "2026 mein 5 facilities aur global chips? - Indian-designed chips ne working silicon status haasil karke customer pilots tak jagah banai.",
     "Home robot jo daraayega nahi - Tuesday Labs ek cute aur relatable home robot develop kar raha hai",
-    "Kya humanoids bina slip ke chalte hain? - Jaano Zero-Moment Point ka physics jo robot ko girne nahi deta."
+    "Kya humanoids bina slip ke chalte hain? - Jaano Zero-Moment Point ka physics jo robot ko girne nahi deta.",
+    "Watch kaise karta hai GPS track? - Jaano GPS receiver chips ke andar ke crystal oscillators ka kamaal."
   ],
   "themes": [
-    "cyber_city",
     "matrix",
     "sunset",
     "aurora",
@@ -363,7 +362,8 @@
     "circuit",
     "synthwave",
     "aurora",
-    "hologram"
+    "hologram",
+    "matrix"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17906838483373016",
-      "voice": "gemini-tts:Orus",
-      "label": "NEW INNOVATION",
-      "lang": "Hinglish",
-      "time": "2026-12-06T17:11"
-    },
     {
       "id": "18135668269775206",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-25T14:13"
+    },
+    {
+      "id": "18110303390567544",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-25T15:48"
     }
   ]
 }

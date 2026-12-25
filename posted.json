@@ -302,7 +302,6 @@
     "https://yourstory.com/2026/12/neuralink-blindsight-fda-first-human-implant"
   ],
   "headlines": [
-    "DJI India ke prices kyu badhe? - December 19 se products ke daam revise ho gaye hain",
     "AI fast chal raha hai? - Kya AI development ko slow karna chahiye safety ke liye?",
     "Bijli ke bina memory kaise? - Floating gate transistor data ko bina power ke kaise yaad rakhta hai.",
     "32,768 Hz ka secret maths kya hai? - Har digital watch aur microcontroller RTC me yahi exact frequency kyu use hoti hai?",
@@ -341,10 +340,10 @@
     "Home robot jo daraayega nahi - Tuesday Labs ek cute aur relatable home robot develop kar raha hai",
     "Kya humanoids bina slip ke chalte hain? - Jaano Zero-Moment Point ka physics jo robot ko girne nahi deta.",
     "Watch kaise karta hai GPS track? - Jaano GPS receiver chips ke andar ke crystal oscillators ka kamaal.",
-    "Bina hardware rocket testing kaise? - Imagine ek platform jahan young engineers reusable rocket landing code ko digital twin me test karein."
+    "Bina hardware rocket testing kaise? - Imagine ek platform jahan young engineers reusable rocket landing code ko digital twin me test karein.",
+    "Bina spring rover kaise chalta hai? - Chandrayaan-3 ke Pragyan rover ka Rocker-Bogie mechanism lunar surface par stability deta hai."
   ],
   "themes": [
-    "sunset",
     "aurora",
     "synthwave",
     "hologram",
@@ -363,7 +362,8 @@
     "aurora",
     "hologram",
     "matrix",
-    "synthwave"
+    "synthwave",
+    "cyber_city"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18135668269775206",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-12-06T18:58"
-    },
     {
       "id": "18663366895051149",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-12-25T15:48"
+    },
+    {
+      "id": "17960848212276494",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2026-12-25T20:23"
     }
   ]
 }

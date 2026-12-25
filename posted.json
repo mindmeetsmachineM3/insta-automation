@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://techcrunch.com/2026/10/21/tesla-stars-optimus-robot-production-in-california-as-profit-falls-43/",
     "https://spectrum.ieee.org/beta-technologies-electric-aircraft",
     "https://newatlas.com/military/new-image-sheds-light-on-chinas-secret-spaceplane/",
     "https://techcrunch.com/2026/10/30/5-days-left-your-last-chance-to-connect-scale-and-save-at-techcrunch-founder-summit-2026/",
@@ -299,10 +298,10 @@
     "https://inc42.com/features/beyond-drones-and-warehouses-where-indias-physical-ai-opportunity-lies/",
     "https://yourstory.com/2026/12/indias-ev-companies-are-exploring-revenue-streams-beyond-vehicle-sales",
     "https://yourstory.com/2026/12/rdi-fund-backs-23-projects-with-rs-1214-crore",
-    "https://analyticsindiamag.com/deep-tech/what-india-actually-shipped-in-2026-13-semiconductor-milestones"
+    "https://analyticsindiamag.com/deep-tech/what-india-actually-shipped-in-2026-13-semiconductor-milestones",
+    "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/"
   ],
   "headlines": [
-    "Bina spring ke rover kaise chala? - Pragyan rover ka rocker-bogie mechanism aur uska clever engineering balance.",
     "OpenAI ko bhi nahi pata! - Autonomous agents ab khud AI models bana rahe hain, par researchers unke decisions nahi samajh pa rahe.",
     "Wiring ki problem khatam? - Ek naye flip dot display design mein sirf 9 solenoids aur ek motor lagti hai.",
     "Battery Smart ka 1,650 Cr IPO - Tiger Global-backed EV battery swapping startup ne file kiya DRHP.",
@@ -341,10 +340,10 @@
     "Gaadi bechne ke baad kamaai kaise? - Imagine EV makers making money through software and service after the vehicle leaves.",
     "Invisible hone ka asli science kya hai? - Metamaterials light ko object ke chaaro taraf mod dete hain bina reflect kiye.",
     "1 lakh crore se 23 projects? - India ke RDI Fund ne AI aur robotics ke 23 deep-tech projects ke liye Rs 1,214 crore allocate kiye.",
-    "2026 mein 5 facilities aur global chips? - Indian-designed chips ne working silicon status haasil karke customer pilots tak jagah banai."
+    "2026 mein 5 facilities aur global chips? - Indian-designed chips ne working silicon status haasil karke customer pilots tak jagah banai.",
+    "Home robot jo daraayega nahi - Tuesday Labs ek cute aur relatable home robot develop kar raha hai"
   ],
   "themes": [
-    "hologram",
     "circuit",
     "cyber_city",
     "matrix",
@@ -363,7 +362,8 @@
     "sunset",
     "hologram",
     "circuit",
-    "synthwave"
+    "synthwave",
+    "aurora"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17918377524281903",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-12-06T11:03"
-    },
     {
       "id": "17932453500183433",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "FUTURE TECH",
       "lang": "Hinglish",
       "time": "2026-12-25T09:40"
+    },
+    {
+      "id": "18434732272152496",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2026-12-25T11:54"
     }
   ]
 }

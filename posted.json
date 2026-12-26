@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://newatlas.com/military/new-image-sheds-light-on-chinas-secret-spaceplane/",
     "https://techcrunch.com/2026/10/30/5-days-left-your-last-chance-to-connect-scale-and-save-at-techcrunch-founder-summit-2026/",
     "https://interestingengineering.com/science/light-form-3d-printed-progressive-lenses",
     "https://newatlas.com/aircraft/virgin-galactic-apeiron-delta-class-spaceship/",
@@ -299,10 +298,10 @@
     "https://yourstory.com/2026/12/rdi-fund-backs-23-projects-with-rs-1214-crore",
     "https://analyticsindiamag.com/deep-tech/what-india-actually-shipped-in-2026-13-semiconductor-milestones",
     "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
-    "https://yourstory.com/2026/12/neuralink-blindsight-fda-first-human-implant"
+    "https://yourstory.com/2026/12/neuralink-blindsight-fda-first-human-implant",
+    "https://analyticsindiamag.com/ai-news/skyroot-expands-into-andhra-with-new-400-cr-rocket-manufacturing-campus-in-tirupati"
   ],
   "headlines": [
-    "AI fast chal raha hai? - Kya AI development ko slow karna chahiye safety ke liye?",
     "Bijli ke bina memory kaise? - Floating gate transistor data ko bina power ke kaise yaad rakhta hai.",
     "32,768 Hz ka secret maths kya hai? - Har digital watch aur microcontroller RTC me yahi exact frequency kyu use hoti hai?",
     "Microsoft par 3 patents ka case? - Neural AI ne Microsoft par GPU se heavy AI tasks process karne waale 3 patents ka lawsuit file kiya.",
@@ -341,10 +340,10 @@
     "Kya humanoids bina slip ke chalte hain? - Jaano Zero-Moment Point ka physics jo robot ko girne nahi deta.",
     "Watch kaise karta hai GPS track? - Jaano GPS receiver chips ke andar ke crystal oscillators ka kamaal.",
     "Bina hardware rocket testing kaise? - Imagine ek platform jahan young engineers reusable rocket landing code ko digital twin me test karein.",
-    "Bina spring rover kaise chalta hai? - Chandrayaan-3 ke Pragyan rover ka Rocker-Bogie mechanism lunar surface par stability deta hai."
+    "Bina spring rover kaise chalta hai? - Chandrayaan-3 ke Pragyan rover ka Rocker-Bogie mechanism lunar surface par stability deta hai.",
+    "Tirupati me 400 crore ka campus? - Skyroot is setting up its 294.67-acre Xpanse facility to support reusable launch vehicle development."
   ],
   "themes": [
-    "aurora",
     "synthwave",
     "hologram",
     "cyber_city",
@@ -363,7 +362,8 @@
     "hologram",
     "matrix",
     "synthwave",
-    "cyber_city"
+    "cyber_city",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

@@ -1,7 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/science/light-form-3d-printed-progressive-lenses",
-    "https://newatlas.com/aircraft/virgin-galactic-apeiron-delta-class-spaceship/",
     "https://www.theverge.com/tech/1023974/apple-intelligence-china-ios-27-3",
     "https://interestingengineering.com/energy/sodium-metal-battery-polymer-electrolyte-1000-cycles",
     "https://interestingengineering.com/transportation/joby-electric-air-taxi-flights-florida-airports",
@@ -299,10 +297,11 @@
     "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
     "https://yourstory.com/2026/12/neuralink-blindsight-fda-first-human-implant",
     "https://analyticsindiamag.com/ai-news/skyroot-expands-into-andhra-with-new-400-cr-rocket-manufacturing-campus-in-tirupati",
-    "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html"
+    "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html",
+    "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
+    "https://www.thehindu.com/sci-tech/technology/spacex-confirms-limiting-starlink-starshield-in-ukraine/article71851350.ece"
   ],
   "headlines": [
-    "32,768 Hz ka secret maths kya hai? - Har digital watch aur microcontroller RTC me yahi exact frequency kyu use hoti hai?",
     "Microsoft par 3 patents ka case? - Neural AI ne Microsoft par GPU se heavy AI tasks process karne waale 3 patents ka lawsuit file kiya.",
     "Robots ka dimaag kaise kaam karta hai? - World Mechanics $30M funding ke saath robots ke neural networks par research karega.",
     "165Hz screen aur 5000mAh battery? - Motorola Razr Flex 27 ka compact design Apple ke foldable iPhone Duo ko takkar de raha hai.",
@@ -341,10 +340,10 @@
     "Bina hardware rocket testing kaise? - Imagine ek platform jahan young engineers reusable rocket landing code ko digital twin me test karein.",
     "Bina spring rover kaise chalta hai? - Chandrayaan-3 ke Pragyan rover ka Rocker-Bogie mechanism lunar surface par stability deta hai.",
     "Tirupati me 400 crore ka campus? - Skyroot is setting up its 294.67-acre Xpanse facility to support reusable launch vehicle development.",
-    "31 rules se data secure kaise? - Nagpur tech firm ne cloud aur AI workplaces ke liye NEXIVAULT tool banaya hai."
+    "31 rules se data secure kaise? - Nagpur tech firm ne cloud aur AI workplaces ke liye NEXIVAULT tool banaya hai.",
+    "Starlink speed kam kyun? - SpaceX ne Ukraine mein apni satellite services ki restrict."
   ],
   "themes": [
-    "hologram",
     "cyber_city",
     "aurora",
     "manga",
@@ -363,7 +362,8 @@
     "synthwave",
     "cyber_city",
     "hologram",
-    "aurora"
+    "aurora",
+    "matrix"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17970420422980460",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-12-07T16:28"
-    },
     {
       "id": "18149165194597596",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "FUTURE TECH",
       "lang": "Hinglish",
       "time": "2026-12-26T11:23"
+    },
+    {
+      "id": "17943708786123474",
+      "voice": "gemini-tts:Orus",
+      "label": "SCI-FI TECH",
+      "lang": "Hinglish",
+      "time": "2026-12-26T15:05"
     }
   ]
 }

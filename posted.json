@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://www.theverge.com/tech/1023974/apple-intelligence-china-ios-27-3",
     "https://interestingengineering.com/energy/sodium-metal-battery-polymer-electrolyte-1000-cycles",
     "https://interestingengineering.com/transportation/joby-electric-air-taxi-flights-florida-airports",
     "https://hackaday.com/2026/10/30/how-britain-narrowly-escaped-a-grid-blackout-in-june-2026/",
@@ -299,10 +298,10 @@
     "https://analyticsindiamag.com/ai-news/skyroot-expands-into-andhra-with-new-400-cr-rocket-manufacturing-campus-in-tirupati",
     "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html",
     "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
-    "https://www.thehindu.com/sci-tech/technology/spacex-confirms-limiting-starlink-starshield-in-ukraine/article71851350.ece"
+    "https://www.thehindu.com/sci-tech/technology/spacex-confirms-limiting-starlink-starshield-in-ukraine/article71851350.ece",
+    "https://interestingengineering.com/military/shield-ai-x-bat-tethered-vertical-tests"
   ],
   "headlines": [
-    "Microsoft par 3 patents ka case? - Neural AI ne Microsoft par GPU se heavy AI tasks process karne waale 3 patents ka lawsuit file kiya.",
     "Robots ka dimaag kaise kaam karta hai? - World Mechanics $30M funding ke saath robots ke neural networks par research karega.",
     "165Hz screen aur 5000mAh battery? - Motorola Razr Flex 27 ka compact design Apple ke foldable iPhone Duo ko takkar de raha hai.",
     "51 kW laser aur desi chips? - Desi satellite navigation se le kar autonomous drone interceptors tak ki poori detail.",
@@ -341,10 +340,10 @@
     "Bina spring rover kaise chalta hai? - Chandrayaan-3 ke Pragyan rover ka Rocker-Bogie mechanism lunar surface par stability deta hai.",
     "Tirupati me 400 crore ka campus? - Skyroot is setting up its 294.67-acre Xpanse facility to support reusable launch vehicle development.",
     "31 rules se data secure kaise? - Nagpur tech firm ne cloud aur AI workplaces ke liye NEXIVAULT tool banaya hai.",
-    "Starlink speed kam kyun? - SpaceX ne Ukraine mein apni satellite services ki restrict."
+    "Starlink speed kam kyun? - SpaceX ne Ukraine mein apni satellite services ki restrict.",
+    "Runway ke bina udega drone? - Shield AI ne X-BAT fighter drone ke tethered vertical tests poore kiye."
   ],
   "themes": [
-    "cyber_city",
     "aurora",
     "manga",
     "synthwave",
@@ -363,7 +362,8 @@
     "cyber_city",
     "hologram",
     "aurora",
-    "matrix"
+    "matrix",
+    "synthwave"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18149165194597596",
-      "voice": "gemini-tts:Orus",
-      "label": "ROBOTICS",
-      "lang": "Hinglish",
-      "time": "2026-12-07T17:38"
-    },
     {
       "id": "18199310521393173",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "SCI-FI TECH",
       "lang": "Hinglish",
       "time": "2026-12-26T15:05"
+    },
+    {
+      "id": "18181945759458630",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2026-12-26T16:43"
     }
   ]
 }

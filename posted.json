@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/energy/sodium-metal-battery-polymer-electrolyte-1000-cycles",
     "https://interestingengineering.com/transportation/joby-electric-air-taxi-flights-florida-airports",
     "https://hackaday.com/2026/10/30/how-britain-narrowly-escaped-a-grid-blackout-in-june-2026/",
     "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/",
@@ -299,10 +298,10 @@
     "https://www.livemint.com/technology/tech-news/aadhaar-pan-upi-leaks-how-nagpur-tech-firm-s-nexivault-works-and-can-it-keep-your-data-safe-11798280400381.html",
     "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
     "https://www.thehindu.com/sci-tech/technology/spacex-confirms-limiting-starlink-starshield-in-ukraine/article71851350.ece",
-    "https://interestingengineering.com/military/shield-ai-x-bat-tethered-vertical-tests"
+    "https://interestingengineering.com/military/shield-ai-x-bat-tethered-vertical-tests",
+    "https://economictimes.indiatimes.com/tech/technology/buying-a-laptop-above-1-lakh-heres-why-snapdragon-deserves-your-attention/articleshow/137059261.cms"
   ],
   "headlines": [
-    "Robots ka dimaag kaise kaam karta hai? - World Mechanics $30M funding ke saath robots ke neural networks par research karega.",
     "165Hz screen aur 5000mAh battery? - Motorola Razr Flex 27 ka compact design Apple ke foldable iPhone Duo ko takkar de raha hai.",
     "51 kW laser aur desi chips? - Desi satellite navigation se le kar autonomous drone interceptors tak ki poori detail.",
     "Bina pilot solar inspection kaise? - Edge-AI micro-drones solar panels ke damage aur dust ko automatically spot kar sakte hain.",
@@ -341,10 +340,10 @@
     "Tirupati me 400 crore ka campus? - Skyroot is setting up its 294.67-acre Xpanse facility to support reusable launch vehicle development.",
     "31 rules se data secure kaise? - Nagpur tech firm ne cloud aur AI workplaces ke liye NEXIVAULT tool banaya hai.",
     "Starlink speed kam kyun? - SpaceX ne Ukraine mein apni satellite services ki restrict.",
-    "Runway ke bina udega drone? - Shield AI ne X-BAT fighter drone ke tethered vertical tests poore kiye."
+    "Runway ke bina udega drone? - Shield AI ne X-BAT fighter drone ke tethered vertical tests poore kiye.",
+    "80 TOPS NPU kya badlega? - Snapdragon X2 chips aur high NPU performance par ek nazariya."
   ],
   "themes": [
-    "aurora",
     "manga",
     "synthwave",
     "hologram",
@@ -363,7 +362,8 @@
     "hologram",
     "aurora",
     "matrix",
-    "synthwave"
+    "synthwave",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

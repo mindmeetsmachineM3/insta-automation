@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/transportation/joby-electric-air-taxi-flights-florida-airports",
     "https://hackaday.com/2026/10/30/how-britain-narrowly-escaped-a-grid-blackout-in-june-2026/",
     "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/",
     "https://hackaday.com/2026/10/31/3d-printed-einstein-szilard-refrigerator-cools-with-fire/",
@@ -299,10 +298,10 @@
     "https://inc42.com/buzz/skyroot-targets-40-rockets-a-year-with-tirupati-manufacturing-campus/",
     "https://www.thehindu.com/sci-tech/technology/spacex-confirms-limiting-starlink-starshield-in-ukraine/article71851350.ece",
     "https://interestingengineering.com/military/shield-ai-x-bat-tethered-vertical-tests",
-    "https://economictimes.indiatimes.com/tech/technology/buying-a-laptop-above-1-lakh-heres-why-snapdragon-deserves-your-attention/articleshow/137059261.cms"
+    "https://economictimes.indiatimes.com/tech/technology/buying-a-laptop-above-1-lakh-heres-why-snapdragon-deserves-your-attention/articleshow/137059261.cms",
+    "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling"
   ],
   "headlines": [
-    "165Hz screen aur 5000mAh battery? - Motorola Razr Flex 27 ka compact design Apple ke foldable iPhone Duo ko takkar de raha hai.",
     "51 kW laser aur desi chips? - Desi satellite navigation se le kar autonomous drone interceptors tak ki poori detail.",
     "Bina pilot solar inspection kaise? - Edge-AI micro-drones solar panels ke damage aur dust ko automatically spot kar sakte hain.",
     "Mouse aur keyboard ka alternative? - OpenAI ka naya Skydive tool computer use karne ka tareeqa badal sakta hai.",
@@ -341,10 +340,10 @@
     "31 rules se data secure kaise? - Nagpur tech firm ne cloud aur AI workplaces ke liye NEXIVAULT tool banaya hai.",
     "Starlink speed kam kyun? - SpaceX ne Ukraine mein apni satellite services ki restrict.",
     "Runway ke bina udega drone? - Shield AI ne X-BAT fighter drone ke tethered vertical tests poore kiye.",
-    "80 TOPS NPU kya badlega? - Snapdragon X2 chips aur high NPU performance par ek nazariya."
+    "80 TOPS NPU kya badlega? - Snapdragon X2 chips aur high NPU performance par ek nazariya.",
+    "Cooling pe 40% energy? - Data center cooling energy aur thermal throttling se bachne ke liye naya tarika."
   ],
   "themes": [
-    "manga",
     "synthwave",
     "hologram",
     "circuit",
@@ -363,7 +362,8 @@
     "aurora",
     "matrix",
     "synthwave",
-    "hologram"
+    "hologram",
+    "circuit"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18199310521393173",
-      "voice": "gemini-tts:Orus",
-      "label": "ROBOTICS",
-      "lang": "Hinglish",
-      "time": "2026-12-07T19:59"
-    },
     {
       "id": "18109682852565319",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-26T16:43"
+    },
+    {
+      "id": "18039395699917696",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-26T18:59"
     }
   ]
 }

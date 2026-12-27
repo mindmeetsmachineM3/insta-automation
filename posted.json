@@ -302,7 +302,6 @@
     "https://newatlas.com/technology/aviation-trick-helps-coin-copter-lift/"
   ],
   "headlines": [
-    "Robot me muscle kaise banti hai? - Jaano Shape Memory Alloy wire ke baare me!",
     "Campfire ya laser anti-mosquito? - 2026 mein aaye ajeeb RV aur camping gadgets",
     "Invisible implant, sach ya sapna? - Bina dikhne wale cochlear implants ke liye companies ki race, microphones se nerve stimulation tak.",
     "AI hardware ki race mein naya mod - Cost kam aur security badhane ki taraf naye kadam",
@@ -341,10 +340,10 @@
     "Robot ne bachaayi 4 jaanein - Ukrainian military ne front-line village se 4 civilians ko ground vehicle se evacuate kiya.",
     "Bina lithium ke banegi battery? - KPIT ne develop ki India ki pehli sodium-ion battery tech jo imports par dependency kam karegi.",
     "Star Trek ka communicator aaj haath mein - Jaano kaise wireless microwave technology ne sci-fi phone ko sach banaya",
-    "Paperclip jitna drone, taakat 4 guna - University of Washington ke researchers ne banaya coin-sized helicopter jo weight se 4x lift karta hai."
+    "Paperclip jitna drone, taakat 4 guna - University of Washington ke researchers ne banaya coin-sized helicopter jo weight se 4x lift karta hai.",
+    "Iron Man suit real me kaise? - DRDO ke powered exoskeleton se Indian soldiers severe terrain me heavy load utha sakte hain."
   ],
   "themes": [
-    "matrix",
     "sunset",
     "hologram",
     "circuit",
@@ -363,7 +362,8 @@
     "manga",
     "matrix",
     "cyber_city",
-    "aurora"
+    "aurora",
+    "synthwave"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18122839670044580",
-      "voice": "gemini-tts:Orus",
-      "label": "ROBOTICS",
-      "lang": "Hinglish",
-      "time": "2026-12-08T19:34"
-    },
     {
       "id": "18650808286024398",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-27T16:43"
+    },
+    {
+      "id": "18111257009455006",
+      "voice": "gemini-tts:Orus",
+      "label": "SCI-FI TECH",
+      "lang": "Hinglish",
+      "time": "2026-12-27T19:00"
     }
   ]
 }

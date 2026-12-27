@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/",
     "https://hackaday.com/2026/10/31/3d-printed-einstein-szilard-refrigerator-cools-with-fire/",
     "https://newatlas.com/architecture/sany-irootech-headquarters-best-tall-building/",
     "https://www.theverge.com/ai-artificial-intelligence/1023820/sam-altman-ram-shortage-cloud-servers",
@@ -299,10 +298,10 @@
     "https://interestingengineering.com/military/shield-ai-x-bat-tethered-vertical-tests",
     "https://economictimes.indiatimes.com/tech/technology/buying-a-laptop-above-1-lakh-heres-why-snapdragon-deserves-your-attention/articleshow/137059261.cms",
     "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
-    "https://www.livemint.com/technology/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-a-front-line-village-11798261251796.html"
+    "https://www.livemint.com/technology/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-a-front-line-village-11798261251796.html",
+    "https://newatlas.com/technology/aviation-trick-helps-coin-copter-lift/"
   ],
   "headlines": [
-    "Servo motor itna accurate kaise hai? - Jab mechanics, electronics aur software ek sath kaam karte hain",
     "Robot me muscle kaise banti hai? - Jaano Shape Memory Alloy wire ke baare me!",
     "Campfire ya laser anti-mosquito? - 2026 mein aaye ajeeb RV aur camping gadgets",
     "Invisible implant, sach ya sapna? - Bina dikhne wale cochlear implants ke liye companies ki race, microphones se nerve stimulation tak.",
@@ -341,10 +340,10 @@
     "Cooling pe 40% energy? - Data center cooling energy aur thermal throttling se bachne ke liye naya tarika.",
     "Robot ne bachaayi 4 jaanein - Ukrainian military ne front-line village se 4 civilians ko ground vehicle se evacuate kiya.",
     "Bina lithium ke banegi battery? - KPIT ne develop ki India ki pehli sodium-ion battery tech jo imports par dependency kam karegi.",
-    "Star Trek ka communicator aaj haath mein - Jaano kaise wireless microwave technology ne sci-fi phone ko sach banaya"
+    "Star Trek ka communicator aaj haath mein - Jaano kaise wireless microwave technology ne sci-fi phone ko sach banaya",
+    "Paperclip jitna drone, taakat 4 guna - University of Washington ke researchers ne banaya coin-sized helicopter jo weight se 4x lift karta hai."
   ],
   "themes": [
-    "cyber_city",
     "matrix",
     "sunset",
     "hologram",
@@ -363,7 +362,8 @@
     "circuit",
     "manga",
     "matrix",
-    "cyber_city"
+    "cyber_city",
+    "aurora"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18031371785939792",
-      "voice": "gemini-tts:Orus",
-      "label": "ROBOTICS",
-      "lang": "Hinglish",
-      "time": "2026-12-08T17:19"
-    },
     {
       "id": "18122839670044580",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "SCI-FI TECH",
       "lang": "Hinglish",
       "time": "2026-12-27T13:48"
+    },
+    {
+      "id": "18087311426345294",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2026-12-27T16:43"
     }
   ]
 }

@@ -302,7 +302,6 @@
     "https://analyticsindiamag.com/ai-news/the-first-country-to-charge-megaspeed-is-singapore"
   ],
   "headlines": [
-    "Keyboard me aisi kya khasiyat hai? - Jaano mechanical switches ka magic aur unke andar ke tiny metal pieces ki kahani.",
     "Bharat me AI hardware kaise banega? - Hubballi ki Physics Motors precision actuators se robotics hardware ki dikkat door kar rahi hai.",
     "CPU ke paas fan kyun hota hai? - Jaano microprocessors me thermal paste ka asli kaam kya hai.",
     "70 rockets on F-15 jets? - F-15 jets can now carry 70 laser-guided rockets using a new adapter.",
@@ -341,10 +340,10 @@
     "Iron Man suit real me kaise? - DRDO ke powered exoskeleton se Indian soldiers severe terrain me heavy load utha sakte hain.",
     "HBM4E chips: Performance behtar, bijli kam? - SK Hynix ne next-gen HBM4E memory chips ki production shuru kar di hai.",
     "1 week me extra thumb real laga? - Cambridge study shows human brains adapt to robotic extra limbs in 1 week without direct brain chips.",
-    "Nvidia chips ki illegal smuggling? - Singapore ne Megaspeed par criminal charges file kiye hain."
+    "Nvidia chips ki illegal smuggling? - Singapore ne Megaspeed par criminal charges file kiye hain.",
+    "Sonar se mapping - Samudra ki gehrai mein kaise chalti hai acoustic imaging?"
   ],
   "themes": [
-    "synthwave",
     "aurora",
     "hologram",
     "matrix",
@@ -363,7 +362,8 @@
     "synthwave",
     "manga",
     "circuit",
-    "hologram"
+    "hologram",
+    "matrix"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18123921812469320",
-      "voice": "gemini-tts:Orus",
-      "label": "ROBOTICS",
-      "lang": "Hinglish",
-      "time": "2026-12-09T15:43"
-    },
     {
       "id": "18158207908532783",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-12-28T17:01"
+    },
+    {
+      "id": "17902430355409968",
+      "voice": "gemini-tts:Orus",
+      "label": "NEW INNOVATION",
+      "lang": "Hinglish",
+      "time": "2026-12-28T19:06"
     }
   ]
 }

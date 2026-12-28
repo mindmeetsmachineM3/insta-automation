@@ -1,7 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/culture/china-plan-ai-deep-sea-robots-archaeology",
-    "https://www.theverge.com/tech/1023528/google-project-suncatcher-ai-satellite-transmission",
     "https://interestingengineering.com/innovation/scientists-develop-kerosene-gel-for-rocket",
     "https://interestingengineering.com/ai-robotics/meta-develops-humanoid-robot",
     "https://techcrunch.com/2026/11/01/openai-might-rebrand-its-data-centers-as-ai-compute-campuses/",
@@ -299,10 +297,11 @@
     "https://economictimes.indiatimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms",
     "https://newatlas.com/robotics/third-thumb-robotic-fmri-cambridge-prosthetics/",
     "https://analyticsindiamag.com/ai-news/the-first-country-to-charge-megaspeed-is-singapore",
-    "https://yourstory.com/2026/12/lam-research-gets-sez-approval-for-karnataka-manufacturing-plant"
+    "https://yourstory.com/2026/12/lam-research-gets-sez-approval-for-karnataka-manufacturing-plant",
+    "https://economictimes.indiatimes.com/tech/tech-and-gadgets/2026-tech-wrapped-iphone-duo-ai-agents-and-the-rise-of-screenless-wearables/videoshow/137104428.cms",
+    "https://yourstory.com/2026/12/apple-flaw-being-actively-exploited-says-cert-in"
   ],
   "headlines": [
-    "CPU ke paas fan kyun hota hai? - Jaano microprocessors me thermal paste ka asli kaam kya hai.",
     "70 rockets on F-15 jets? - F-15 jets can now carry 70 laser-guided rockets using a new adapter.",
     "Motor adhe step par kaise rukti hai? - 3D printers aur CNC machines me microstepping ka software magic.",
     "7 cells ka power boost - Dyson ke naye V8 Cyclone vacuum cleaner mein battery life aur cleaning power kaise milti hai?",
@@ -341,10 +340,10 @@
     "1 week me extra thumb real laga? - Cambridge study shows human brains adapt to robotic extra limbs in 1 week without direct brain chips.",
     "Nvidia chips ki illegal smuggling? - Singapore ne Megaspeed par criminal charges file kiye hain.",
     "Sonar se mapping - Samudra ki gehrai mein kaise chalti hai acoustic imaging?",
-    "29.69 hectare me banegi naye parts ki factory - Lam Research ko mili Karnataka me manufacturing facility ke liye SEZ approval"
+    "29.69 hectare me banegi naye parts ki factory - Lam Research ko mili Karnataka me manufacturing facility ke liye SEZ approval",
+    "Purane update wala iPhone kitna safe? - CERT-In ki nayi advisory, kya aapka device secure hai?"
   ],
   "themes": [
-    "hologram",
     "matrix",
     "synthwave",
     "cyber_city",
@@ -363,7 +362,8 @@
     "circuit",
     "hologram",
     "matrix",
-    "aurora"
+    "aurora",
+    "synthwave"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

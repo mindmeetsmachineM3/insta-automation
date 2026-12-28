@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://techcrunch.com/2026/10/31/apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake/",
     "https://newatlas.com/energy/villi-small-intestine-inspired-microbial-fuel-cell/",
     "https://interestingengineering.com/culture/china-plan-ai-deep-sea-robots-archaeology",
     "https://www.theverge.com/tech/1023528/google-project-suncatcher-ai-satellite-transmission",
@@ -299,10 +298,10 @@
     "https://analyticsindiamag.com/ai-news/unmannd-secures-5-mn-to-scale-its-drone-defence-systems",
     "https://analyticsindiamag.com/ai-news/lam-research-moves-ahead-with-1-bn-semiconductor-project-in-karnataka",
     "https://economictimes.indiatimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms",
-    "https://newatlas.com/robotics/third-thumb-robotic-fmri-cambridge-prosthetics/"
+    "https://newatlas.com/robotics/third-thumb-robotic-fmri-cambridge-prosthetics/",
+    "https://analyticsindiamag.com/ai-news/the-first-country-to-charge-megaspeed-is-singapore"
   ],
   "headlines": [
-    "AI hardware ki race mein naya mod - Cost kam aur security badhane ki taraf naye kadam",
     "Keyboard me aisi kya khasiyat hai? - Jaano mechanical switches ka magic aur unke andar ke tiny metal pieces ki kahani.",
     "Bharat me AI hardware kaise banega? - Hubballi ki Physics Motors precision actuators se robotics hardware ki dikkat door kar rahi hai.",
     "CPU ke paas fan kyun hota hai? - Jaano microprocessors me thermal paste ka asli kaam kya hai.",
@@ -341,10 +340,10 @@
     "Paperclip jitna drone, taakat 4 guna - University of Washington ke researchers ne banaya coin-sized helicopter jo weight se 4x lift karta hai.",
     "Iron Man suit real me kaise? - DRDO ke powered exoskeleton se Indian soldiers severe terrain me heavy load utha sakte hain.",
     "HBM4E chips: Performance behtar, bijli kam? - SK Hynix ne next-gen HBM4E memory chips ki production shuru kar di hai.",
-    "1 week me extra thumb real laga? - Cambridge study shows human brains adapt to robotic extra limbs in 1 week without direct brain chips."
+    "1 week me extra thumb real laga? - Cambridge study shows human brains adapt to robotic extra limbs in 1 week without direct brain chips.",
+    "Nvidia chips ki illegal smuggling? - Singapore ne Megaspeed par criminal charges file kiye hain."
   ],
   "themes": [
-    "circuit",
     "synthwave",
     "aurora",
     "hologram",
@@ -363,7 +362,8 @@
     "aurora",
     "synthwave",
     "manga",
-    "circuit"
+    "circuit",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18031288676703712",
-      "voice": "gemini-tts:Orus",
-      "label": "NEW INNOVATION",
-      "lang": "Hinglish",
-      "time": "2026-12-09T01:36"
-    },
     {
       "id": "18123921812469320",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ROBOTICS",
       "lang": "Hinglish",
       "time": "2026-12-28T13:49"
+    },
+    {
+      "id": "18063511088816142",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-28T17:01"
     }
   ]
 }

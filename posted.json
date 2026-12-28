@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/science/china-sound-waves-stimulate-damaged-brains",
     "https://techcrunch.com/2026/10/31/apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake/",
     "https://newatlas.com/energy/villi-small-intestine-inspired-microbial-fuel-cell/",
     "https://interestingengineering.com/culture/china-plan-ai-deep-sea-robots-archaeology",
@@ -299,10 +298,10 @@
     "https://newatlas.com/technology/aviation-trick-helps-coin-copter-lift/",
     "https://analyticsindiamag.com/ai-news/unmannd-secures-5-mn-to-scale-its-drone-defence-systems",
     "https://analyticsindiamag.com/ai-news/lam-research-moves-ahead-with-1-bn-semiconductor-project-in-karnataka",
-    "https://economictimes.indiatimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms"
+    "https://economictimes.indiatimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms",
+    "https://newatlas.com/robotics/third-thumb-robotic-fmri-cambridge-prosthetics/"
   ],
   "headlines": [
-    "Invisible implant, sach ya sapna? - Bina dikhne wale cochlear implants ke liye companies ki race, microphones se nerve stimulation tak.",
     "AI hardware ki race mein naya mod - Cost kam aur security badhane ki taraf naye kadam",
     "Keyboard me aisi kya khasiyat hai? - Jaano mechanical switches ka magic aur unke andar ke tiny metal pieces ki kahani.",
     "Bharat me AI hardware kaise banega? - Hubballi ki Physics Motors precision actuators se robotics hardware ki dikkat door kar rahi hai.",
@@ -341,10 +340,10 @@
     "Star Trek ka communicator aaj haath mein - Jaano kaise wireless microwave technology ne sci-fi phone ko sach banaya",
     "Paperclip jitna drone, taakat 4 guna - University of Washington ke researchers ne banaya coin-sized helicopter jo weight se 4x lift karta hai.",
     "Iron Man suit real me kaise? - DRDO ke powered exoskeleton se Indian soldiers severe terrain me heavy load utha sakte hain.",
-    "HBM4E chips: Performance behtar, bijli kam? - SK Hynix ne next-gen HBM4E memory chips ki production shuru kar di hai."
+    "HBM4E chips: Performance behtar, bijli kam? - SK Hynix ne next-gen HBM4E memory chips ki production shuru kar di hai.",
+    "1 week me extra thumb real laga? - Cambridge study shows human brains adapt to robotic extra limbs in 1 week without direct brain chips."
   ],
   "themes": [
-    "hologram",
     "circuit",
     "synthwave",
     "aurora",
@@ -363,7 +362,8 @@
     "cyber_city",
     "aurora",
     "synthwave",
-    "manga"
+    "manga",
+    "circuit"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18650808286024398",
-      "voice": "gemini-tts:Orus",
-      "label": "MECHATRONICS",
-      "lang": "Hinglish",
-      "time": "2026-12-08T21:39"
-    },
     {
       "id": "18031288676703712",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "SCI-FI TECH",
       "lang": "Hinglish",
       "time": "2026-12-27T19:00"
+    },
+    {
+      "id": "18662701177007627",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2026-12-28T13:49"
     }
   ]
 }

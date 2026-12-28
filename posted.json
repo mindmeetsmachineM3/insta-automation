@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://hackaday.com/2026/10/31/3d-printed-einstein-szilard-refrigerator-cools-with-fire/",
-    "https://newatlas.com/architecture/sany-irootech-headquarters-best-tall-building/",
-    "https://www.theverge.com/ai-artificial-intelligence/1023820/sam-altman-ram-shortage-cloud-servers",
     "https://interestingengineering.com/science/china-sound-waves-stimulate-damaged-brains",
     "https://techcrunch.com/2026/10/31/apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake/",
     "https://newatlas.com/energy/villi-small-intestine-inspired-microbial-fuel-cell/",
@@ -299,10 +296,12 @@
     "https://economictimes.indiatimes.com/tech/technology/buying-a-laptop-above-1-lakh-heres-why-snapdragon-deserves-your-attention/articleshow/137059261.cms",
     "https://spectrum.ieee.org/ai-data-center-microfluidics-cooling",
     "https://www.livemint.com/technology/ukrainian-soldiers-use-ground-robot-to-evacuate-4-civilians-from-a-front-line-village-11798261251796.html",
-    "https://newatlas.com/technology/aviation-trick-helps-coin-copter-lift/"
+    "https://newatlas.com/technology/aviation-trick-helps-coin-copter-lift/",
+    "https://analyticsindiamag.com/ai-news/unmannd-secures-5-mn-to-scale-its-drone-defence-systems",
+    "https://analyticsindiamag.com/ai-news/lam-research-moves-ahead-with-1-bn-semiconductor-project-in-karnataka",
+    "https://economictimes.indiatimes.com/tech/technology/sk-hynix-starts-hbm4e-chip-production-as-samsung-rivalry-intensifies/articleshow/137095479.cms"
   ],
   "headlines": [
-    "Campfire ya laser anti-mosquito? - 2026 mein aaye ajeeb RV aur camping gadgets",
     "Invisible implant, sach ya sapna? - Bina dikhne wale cochlear implants ke liye companies ki race, microphones se nerve stimulation tak.",
     "AI hardware ki race mein naya mod - Cost kam aur security badhane ki taraf naye kadam",
     "Keyboard me aisi kya khasiyat hai? - Jaano mechanical switches ka magic aur unke andar ke tiny metal pieces ki kahani.",
@@ -341,10 +340,10 @@
     "Bina lithium ke banegi battery? - KPIT ne develop ki India ki pehli sodium-ion battery tech jo imports par dependency kam karegi.",
     "Star Trek ka communicator aaj haath mein - Jaano kaise wireless microwave technology ne sci-fi phone ko sach banaya",
     "Paperclip jitna drone, taakat 4 guna - University of Washington ke researchers ne banaya coin-sized helicopter jo weight se 4x lift karta hai.",
-    "Iron Man suit real me kaise? - DRDO ke powered exoskeleton se Indian soldiers severe terrain me heavy load utha sakte hain."
+    "Iron Man suit real me kaise? - DRDO ke powered exoskeleton se Indian soldiers severe terrain me heavy load utha sakte hain.",
+    "HBM4E chips: Performance behtar, bijli kam? - SK Hynix ne next-gen HBM4E memory chips ki production shuru kar di hai."
   ],
   "themes": [
-    "sunset",
     "hologram",
     "circuit",
     "synthwave",
@@ -363,7 +362,8 @@
     "matrix",
     "cyber_city",
     "aurora",
-    "synthwave"
+    "synthwave",
+    "manga"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

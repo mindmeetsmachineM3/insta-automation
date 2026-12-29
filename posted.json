@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://techcrunch.com/2026/11/01/openai-might-rebrand-its-data-centers-as-ai-compute-campuses/",
     "https://interestingengineering.com/science/cryogenic-chip-chiller-uses-60000-rpm-turbine",
     "https://interestingengineering.com/energy/70000wh-energy-storage-built-old-ev-batteries",
     "https://www.theverge.com/ai-artificial-intelligence/1024604/openai-data-center-grid-protection-program",
@@ -299,10 +298,10 @@
     "https://economictimes.indiatimes.com/tech/tech-and-gadgets/2026-tech-wrapped-iphone-duo-ai-agents-and-the-rise-of-screenless-wearables/videoshow/137104428.cms",
     "https://yourstory.com/2026/12/apple-flaw-being-actively-exploited-says-cert-in",
     "https://spectrum.ieee.org/neuromorphic-gadgets",
-    "https://www.livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html"
+    "https://www.livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
+    "https://www.livemint.com/technology/gadgets/xiaomi-to-launch-redmi-a8-pro-in-india-on-january-11-days-after-xiaomi-18-pro-debut-what-to-expect-11798542035803.html"
   ],
   "headlines": [
-    "7 cells ka power boost - Dyson ke naye V8 Cyclone vacuum cleaner mein battery life aur cleaning power kaise milti hai?",
     "Moto Watch Ultra price reveal - Pehli Wear OS watch jisme hai Qira AI, dekho iska price.",
     "Waymo par $2.5 million ka jurmana - California commission ne Alphabet ke robotaxi unit par lagaya penalty.",
     "CVE-2026-145459 fix aaya! - Apple ne address kiya actively exploited security flaw jo MobileBackup ko karta tha impact.",
@@ -341,10 +340,10 @@
     "29.69 hectare me banegi naye parts ki factory - Lam Research ko mili Karnataka me manufacturing facility ke liye SEZ approval",
     "Purane update wala iPhone kitna safe? - CERT-In ki nayi advisory, kya aapka device secure hai?",
     "Brain jaisi chip, power ultra low - Neuromorphic computers brain ki wiring mimic karenge.",
-    "Decisions AI ke, risk kiska? - Autonomous AI agents par RBI ne customer protection aur accountability ke risks highlight kiye."
+    "Decisions AI ke, risk kiska? - Autonomous AI agents par RBI ne customer protection aur accountability ke risks highlight kiye.",
+    "Teen rangon mein naya phone - Xiaomi 18 Pro launch ke chaar din baad aaya naya device"
   ],
   "themes": [
-    "cyber_city",
     "hologram",
     "aurora",
     "matrix",
@@ -363,7 +362,8 @@
     "aurora",
     "synthwave",
     "hologram",
-    "circuit"
+    "circuit",
+    "sunset"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18144617425746545",
-      "voice": "gemini-tts:Orus",
-      "label": "MECHATRONICS",
-      "lang": "Hinglish",
-      "time": "2026-12-09T23:34"
-    },
     {
       "id": "18113847908281641",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "SCI-FI TECH",
       "lang": "Hinglish",
       "time": "2026-12-28T23:34"
+    },
+    {
+      "id": "17955286383367422",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-29T14:12"
     }
   ]
 }

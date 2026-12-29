@@ -302,7 +302,6 @@
     "https://spectrum.ieee.org/analog-ai-chips"
   ],
   "headlines": [
-    "Waymo par $2.5 million ka jurmana - California commission ne Alphabet ke robotaxi unit par lagaya penalty.",
     "CVE-2026-145459 fix aaya! - Apple ne address kiya actively exploited security flaw jo MobileBackup ko karta tha impact.",
     "940 billion dollar ka AI debt? - Data centres aur chips ke liye financing kahan ja rahi hai?",
     "Harmonic drive kaise kaam karta hai? - Zero backlash aur high torque ka secret mechanical engineering marvel.",
@@ -341,10 +340,10 @@
     "Brain jaisi chip, power ultra low - Neuromorphic computers brain ki wiring mimic karenge.",
     "Decisions AI ke, risk kiska? - Autonomous AI agents par RBI ne customer protection aur accountability ke risks highlight kiye.",
     "Teen rangon mein naya phone - Xiaomi 18 Pro launch ke chaar din baad aaya naya device",
-    "Analog chip data centers ke liye - Mythic AI launches Vanguard analog chip for LLMs in 2027."
+    "Analog chip data centers ke liye - Mythic AI launches Vanguard analog chip for LLMs in 2027.",
+    "Isro ka star sensor - Space me bina GPS ke satellite kaise rasta dhoondhta hai?"
   ],
   "themes": [
-    "aurora",
     "matrix",
     "synthwave",
     "hologram",
@@ -363,7 +362,8 @@
     "hologram",
     "circuit",
     "sunset",
-    "aurora"
+    "aurora",
+    "manga"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17915310807308154",
-      "voice": "gemini-tts:Orus",
-      "label": "MECHATRONICS",
-      "lang": "Hinglish",
-      "time": "2026-12-10T17:24"
-    },
     {
       "id": "18038346728886645",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-12-29T15:20"
+    },
+    {
+      "id": "18129604334297476",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-29T19:02"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/energy/70000wh-energy-storage-built-old-ev-batteries",
     "https://www.theverge.com/ai-artificial-intelligence/1024604/openai-data-center-grid-protection-program",
     "https://www.sciencedaily.com/releases/2026/10/261022081302.htm",
     "https://interestingengineering.com/ai-robotics/openai-pando-git-backend-code-commit-surge",
@@ -299,10 +298,10 @@
     "https://spectrum.ieee.org/neuromorphic-gadgets",
     "https://www.livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
     "https://www.livemint.com/technology/gadgets/xiaomi-to-launch-redmi-a8-pro-in-india-on-january-11-days-after-xiaomi-18-pro-debut-what-to-expect-11798542035803.html",
-    "https://spectrum.ieee.org/analog-ai-chips"
+    "https://spectrum.ieee.org/analog-ai-chips",
+    "https://analyticsindiamag.com/ai-features/2026-made-forward-deployed-engineers-a-hot-hire-finding-them-is-harder"
   ],
   "headlines": [
-    "CVE-2026-145459 fix aaya! - Apple ne address kiya actively exploited security flaw jo MobileBackup ko karta tha impact.",
     "940 billion dollar ka AI debt? - Data centres aur chips ke liye financing kahan ja rahi hai?",
     "Harmonic drive kaise kaam karta hai? - Zero backlash aur high torque ka secret mechanical engineering marvel.",
     "AI se badlegi lending? - Machine learning se kaise behtar honge credit decisions",
@@ -341,10 +340,10 @@
     "Decisions AI ke, risk kiska? - Autonomous AI agents par RBI ne customer protection aur accountability ke risks highlight kiye.",
     "Teen rangon mein naya phone - Xiaomi 18 Pro launch ke chaar din baad aaya naya device",
     "Analog chip data centers ke liye - Mythic AI launches Vanguard analog chip for LLMs in 2027.",
-    "Isro ka star sensor - Space me bina GPS ke satellite kaise rasta dhoondhta hai?"
+    "Isro ka star sensor - Space me bina GPS ke satellite kaise rasta dhoondhta hai?",
+    "Forward deployed engineers ki shortage kyun? - Indian IT aur startups ke liye naye type ka tech role kyun ban gaya hai ek bada challenge."
   ],
   "themes": [
-    "matrix",
     "synthwave",
     "hologram",
     "circuit",
@@ -363,7 +362,8 @@
     "circuit",
     "sunset",
     "aurora",
-    "manga"
+    "manga",
+    "cyber_city"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

@@ -1,7 +1,5 @@
 {
   "links": [
-    "https://www.theverge.com/ai-artificial-intelligence/1024604/openai-data-center-grid-protection-program",
-    "https://www.sciencedaily.com/releases/2026/10/261022081302.htm",
     "https://interestingengineering.com/ai-robotics/openai-pando-git-backend-code-commit-surge",
     "https://techcrunch.com/2026/11/02/apple-watchs-ai-features-for-rewinding-and-recapping-conversations-begin-beta-testing/",
     "https://interestingengineering.com/energy/new-ev-battery-delivers-faster-charging",
@@ -299,10 +297,11 @@
     "https://www.livemint.com/technology/rbi-flags-accountability-risks-as-autonomous-ai-agents-gain-ground-in-banking-11798530098304.html",
     "https://www.livemint.com/technology/gadgets/xiaomi-to-launch-redmi-a8-pro-in-india-on-january-11-days-after-xiaomi-18-pro-debut-what-to-expect-11798542035803.html",
     "https://spectrum.ieee.org/analog-ai-chips",
-    "https://analyticsindiamag.com/ai-features/2026-made-forward-deployed-engineers-a-hot-hire-finding-them-is-harder"
+    "https://analyticsindiamag.com/ai-features/2026-made-forward-deployed-engineers-a-hot-hire-finding-them-is-harder",
+    "https://inc42.com/buzz/can-battery-smarts-%e2%82%b91650-cr-ipo-clear-the-path-to-profits/",
+    "https://analyticsindiamag.com/ai-news/oracle-lines-up-157-billion-broadcom-loan-for-openais-jalapeo-chips-report"
   ],
   "headlines": [
-    "AI se badlegi lending? - Machine learning se kaise behtar honge credit decisions",
     "Suraj ki roshni se chalega rocket? - ISRO ki electric propulsion research badlegi space travel ka future.",
     "20 crore se manufacturing tez? - Five Lasercut ne raised kiye 2.2 million dollars Negen ke saath",
     "Bina support ke 3D print kaise? - Fixture-based printing se traditional FDM me supports ki zaroorat khatam ho sakti hai.",
@@ -341,10 +340,10 @@
     "Isro ka star sensor - Space me bina GPS ke satellite kaise rasta dhoondhta hai?",
     "Forward deployed engineers ki shortage kyun? - Indian IT aur startups ke liye naye type ka tech role kyun ban gaya hai ek bada challenge.",
     "Paani pe chalne wala fuel! - Jaano kaise solid oxide cells paani se clean hydrogen banate hain.",
-    "Daant ke andar robot kaise? - IISc ke researchers ne banaye magnetic nanorobots jo root canal me bacteria khatam karte hain."
+    "Daant ke andar robot kaise? - IISc ke researchers ne banaye magnetic nanorobots jo root canal me bacteria khatam karte hain.",
+    "Jalape\u00f1o chip par 15.7 billion? - Oracle ne OpenAI ke Jalape\u00f1o AI chip ko khareedne ke liye $15.7 billion loan arrange kiya."
   ],
   "themes": [
-    "circuit",
     "manga",
     "matrix",
     "cyber_city",
@@ -363,7 +362,8 @@
     "manga",
     "cyber_city",
     "hologram",
-    "matrix"
+    "matrix",
+    "sunset"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

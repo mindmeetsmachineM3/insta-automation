@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/energy/iter-330-tonne-toroidal-field-coil-34ka-test",
     "https://techcrunch.com/2026/11/03/data-centers-are-turning-to-old-jet-engines-as-the-wait-for-power-grows/",
     "https://interestingengineering.com/military/x-bat-combat-drone-full-scale-prototype",
     "https://techcrunch.com/2026/11/04/techcrunch-founder-summit-2026-todays-the-day/",
@@ -299,10 +298,10 @@
     "https://inc42.com/features/indias-defence-ai-and-the-missing-link/",
     "https://economictimes.indiatimes.com/tech/technology/what-to-know-about-how-new-us-chip-export-curbs-would-impact-china-and-the-world/articleshow/137126030.cms",
     "https://www.livemint.com/technology/gadgets/apples-iphone-18e-leaked-with-flagship-upgrades-camera-control-dynamic-island-tipped-for-first-time-11798624544374.html",
-    "https://www.thehindu.com/sci-tech/technology/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/article71871183.ece"
+    "https://www.thehindu.com/sci-tech/technology/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/article71871183.ece",
+    "https://www.thehindu.com/sci-tech/technology/chinas-push-to-bring-robots-into-everyday-life/article71873825.ece"
   ],
   "headlines": [
-    "Bina support ke 3D print kaise? - Fixture-based printing se traditional FDM me supports ki zaroorat khatam ho sakti hai.",
     "Amaravati me naya quantum mission? - IBM Ventures-backed BQP joins Andhra Quantum Mission to build algorithms and talent.",
     "India me AI ka bada mauka - Physical AI market in India expected to reach 8.8 billion dollars by 2030",
     "Gaadi bechne ke baad kamaai kaise? - Imagine EV makers making money through software and service after the vehicle leaves.",
@@ -341,10 +340,10 @@
     "Daant ke andar robot kaise? - IISc ke researchers ne banaye magnetic nanorobots jo root canal me bacteria khatam karte hain.",
     "Jalape\u00f1o chip par 15.7 billion? - Oracle ne OpenAI ke Jalape\u00f1o AI chip ko khareedne ke liye $15.7 billion loan arrange kiya.",
     "Data zyada, decisions mushkil kaise? - Defence forces ke samne intelligence overload aur data filtering ka naya challenge.",
-    "Nvidia ka market hold abhi kam ho raha hai - Customers ko ab rivals se chips lene par Nvidia access kho dene ka darr nahi hai."
+    "Nvidia ka market hold abhi kam ho raha hai - Customers ko ab rivals se chips lene par Nvidia access kho dene ka darr nahi hai.",
+    "Mall mein robots bik rahe hain? - Beijing mein khula Robot Mall aur sadakon par utri driverless vehicles."
   ],
   "themes": [
-    "cyber_city",
     "aurora",
     "synthwave",
     "manga",
@@ -363,7 +362,8 @@
     "matrix",
     "sunset",
     "manga",
-    "synthwave"
+    "synthwave",
+    "aurora"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17970229548236666",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-12-11T23:51"
-    },
     {
       "id": "18405568762201940",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-12-30T17:30"
+    },
+    {
+      "id": "18124271642004476",
+      "voice": "gemini-tts:Orus",
+      "label": "MECHATRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-30T18:45"
     }
   ]
 }

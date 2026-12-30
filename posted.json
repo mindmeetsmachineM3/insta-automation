@@ -302,7 +302,6 @@
     "https://yourstory.com/2026/12/agents-build-guardrails-lessons-hexalog-xane-ai"
   ],
   "headlines": [
-    "India me AI ka bada mauka - Physical AI market in India expected to reach 8.8 billion dollars by 2030",
     "Gaadi bechne ke baad kamaai kaise? - Imagine EV makers making money through software and service after the vehicle leaves.",
     "Invisible hone ka asli science kya hai? - Metamaterials light ko object ke chaaro taraf mod dete hain bina reflect kiye.",
     "1 lakh crore se 23 projects? - India ke RDI Fund ne AI aur robotics ke 23 deep-tech projects ke liye Rs 1,214 crore allocate kiye.",
@@ -341,10 +340,10 @@
     "Data zyada, decisions mushkil kaise? - Defence forces ke samne intelligence overload aur data filtering ka naya challenge.",
     "Nvidia ka market hold abhi kam ho raha hai - Customers ko ab rivals se chips lene par Nvidia access kho dene ka darr nahi hai.",
     "Mall mein robots bik rahe hain? - Beijing mein khula Robot Mall aur sadakon par utri driverless vehicles.",
-    "Kya har hospital robot-ready hoga? - Modular robotic arms jo existing operating theatres ke saath kaam karke surgery sasti bana sakein."
+    "Kya har hospital robot-ready hoga? - Modular robotic arms jo existing operating theatres ke saath kaam karke surgery sasti bana sakein.",
+    "IIT Madras ki desi processor chip? - RISC-V based Shakti processor bina kisi foreign royalty ke smart devices chala sakta hai."
   ],
   "themes": [
-    "synthwave",
     "manga",
     "circuit",
     "hologram",
@@ -363,7 +362,8 @@
     "manga",
     "synthwave",
     "aurora",
-    "circuit"
+    "circuit",
+    "sunset"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18405568762201940",
-      "voice": "gemini-tts:Orus",
-      "label": "NEW INNOVATION",
-      "lang": "Hinglish",
-      "time": "2026-12-12T01:34"
-    },
     {
       "id": "18440168275151434",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "MECHATRONICS",
       "lang": "Hinglish",
       "time": "2026-12-30T18:45"
+    },
+    {
+      "id": "18152261485596286",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-30T20:26"
     }
   ]
 }

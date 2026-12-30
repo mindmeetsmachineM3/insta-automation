@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/ai-robotics/openai-pando-git-backend-code-commit-surge",
     "https://techcrunch.com/2026/11/02/apple-watchs-ai-features-for-rewinding-and-recapping-conversations-begin-beta-testing/",
     "https://interestingengineering.com/energy/new-ev-battery-delivers-faster-charging",
     "https://interestingengineering.com/military/us-army-flies-first-heavy-fuel-engine",
@@ -299,10 +298,10 @@
     "https://spectrum.ieee.org/analog-ai-chips",
     "https://analyticsindiamag.com/ai-features/2026-made-forward-deployed-engineers-a-hot-hire-finding-them-is-harder",
     "https://inc42.com/buzz/can-battery-smarts-%e2%82%b91650-cr-ipo-clear-the-path-to-profits/",
-    "https://analyticsindiamag.com/ai-news/oracle-lines-up-157-billion-broadcom-loan-for-openais-jalapeo-chips-report"
+    "https://analyticsindiamag.com/ai-news/oracle-lines-up-157-billion-broadcom-loan-for-openais-jalapeo-chips-report",
+    "https://inc42.com/features/indias-defence-ai-and-the-missing-link/"
   ],
   "headlines": [
-    "Suraj ki roshni se chalega rocket? - ISRO ki electric propulsion research badlegi space travel ka future.",
     "20 crore se manufacturing tez? - Five Lasercut ne raised kiye 2.2 million dollars Negen ke saath",
     "Bina support ke 3D print kaise? - Fixture-based printing se traditional FDM me supports ki zaroorat khatam ho sakti hai.",
     "Amaravati me naya quantum mission? - IBM Ventures-backed BQP joins Andhra Quantum Mission to build algorithms and talent.",
@@ -341,10 +340,10 @@
     "Forward deployed engineers ki shortage kyun? - Indian IT aur startups ke liye naye type ka tech role kyun ban gaya hai ek bada challenge.",
     "Paani pe chalne wala fuel! - Jaano kaise solid oxide cells paani se clean hydrogen banate hain.",
     "Daant ke andar robot kaise? - IISc ke researchers ne banaye magnetic nanorobots jo root canal me bacteria khatam karte hain.",
-    "Jalape\u00f1o chip par 15.7 billion? - Oracle ne OpenAI ke Jalape\u00f1o AI chip ko khareedne ke liye $15.7 billion loan arrange kiya."
+    "Jalape\u00f1o chip par 15.7 billion? - Oracle ne OpenAI ke Jalape\u00f1o AI chip ko khareedne ke liye $15.7 billion loan arrange kiya.",
+    "Data zyada, decisions mushkil kaise? - Defence forces ke samne intelligence overload aur data filtering ka naya challenge."
   ],
   "themes": [
-    "manga",
     "matrix",
     "cyber_city",
     "aurora",
@@ -363,7 +362,8 @@
     "cyber_city",
     "hologram",
     "matrix",
-    "sunset"
+    "sunset",
+    "manga"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18012129653833958",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-12-11T04:39"
-    },
     {
       "id": "18151724419582016",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "NEW INNOVATION",
       "lang": "Hinglish",
       "time": "2026-12-30T10:00"
+    },
+    {
+      "id": "17928753984221052",
+      "voice": "gemini-tts:Orus",
+      "label": "FUTURE TECH",
+      "lang": "Hinglish",
+      "time": "2026-12-30T12:25"
     }
   ]
 }

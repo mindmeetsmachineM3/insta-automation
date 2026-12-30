@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/military/x-bat-combat-drone-full-scale-prototype",
     "https://techcrunch.com/2026/11/04/techcrunch-founder-summit-2026-todays-the-day/",
     "https://www.theverge.com/ai-artificial-intelligence/1026867/qualcomm-earnings-data-centers",
     "https://techcrunch.com/2026/11/04/almost-no-one-uses-ai-agents-to-book-their-uber-company-says/",
@@ -299,10 +298,10 @@
     "https://www.livemint.com/technology/gadgets/apples-iphone-18e-leaked-with-flagship-upgrades-camera-control-dynamic-island-tipped-for-first-time-11798624544374.html",
     "https://www.thehindu.com/sci-tech/technology/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/article71871183.ece",
     "https://www.thehindu.com/sci-tech/technology/chinas-push-to-bring-robots-into-everyday-life/article71873825.ece",
-    "https://yourstory.com/2026/12/agents-build-guardrails-lessons-hexalog-xane-ai"
+    "https://yourstory.com/2026/12/agents-build-guardrails-lessons-hexalog-xane-ai",
+    "https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application/"
   ],
   "headlines": [
-    "Gaadi bechne ke baad kamaai kaise? - Imagine EV makers making money through software and service after the vehicle leaves.",
     "Invisible hone ka asli science kya hai? - Metamaterials light ko object ke chaaro taraf mod dete hain bina reflect kiye.",
     "1 lakh crore se 23 projects? - India ke RDI Fund ne AI aur robotics ke 23 deep-tech projects ke liye Rs 1,214 crore allocate kiye.",
     "2026 mein 5 facilities aur global chips? - Indian-designed chips ne working silicon status haasil karke customer pilots tak jagah banai.",
@@ -341,10 +340,10 @@
     "Nvidia ka market hold abhi kam ho raha hai - Customers ko ab rivals se chips lene par Nvidia access kho dene ka darr nahi hai.",
     "Mall mein robots bik rahe hain? - Beijing mein khula Robot Mall aur sadakon par utri driverless vehicles.",
     "Kya har hospital robot-ready hoga? - Modular robotic arms jo existing operating theatres ke saath kaam karke surgery sasti bana sakein.",
-    "IIT Madras ki desi processor chip? - RISC-V based Shakti processor bina kisi foreign royalty ke smart devices chala sakta hai."
+    "IIT Madras ki desi processor chip? - RISC-V based Shakti processor bina kisi foreign royalty ke smart devices chala sakta hai.",
+    "Moon ke liye 605 satellites! - SpaceX ne US FCC ko Lunarlink constellation ke liye file kiya."
   ],
   "themes": [
-    "manga",
     "circuit",
     "hologram",
     "matrix",
@@ -363,7 +362,8 @@
     "synthwave",
     "aurora",
     "circuit",
-    "sunset"
+    "sunset",
+    "matrix"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18440168275151434",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-12-12T07:55"
-    },
     {
       "id": "18097954379280318",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "ELECTRONICS",
       "lang": "Hinglish",
       "time": "2026-12-30T20:26"
+    },
+    {
+      "id": "18037587893916269",
+      "voice": "gemini-tts:Orus",
+      "label": "SCI-FI TECH",
+      "lang": "Hinglish",
+      "time": "2026-12-30T21:44"
     }
   ]
 }

@@ -302,7 +302,6 @@
     "https://analyticsindiamag.com/ai-features/2026-made-forward-deployed-engineers-a-hot-hire-finding-them-is-harder"
   ],
   "headlines": [
-    "Harmonic drive kaise kaam karta hai? - Zero backlash aur high torque ka secret mechanical engineering marvel.",
     "AI se badlegi lending? - Machine learning se kaise behtar honge credit decisions",
     "Suraj ki roshni se chalega rocket? - ISRO ki electric propulsion research badlegi space travel ka future.",
     "20 crore se manufacturing tez? - Five Lasercut ne raised kiye 2.2 million dollars Negen ke saath",
@@ -341,10 +340,10 @@
     "Analog chip data centers ke liye - Mythic AI launches Vanguard analog chip for LLMs in 2027.",
     "Isro ka star sensor - Space me bina GPS ke satellite kaise rasta dhoondhta hai?",
     "Forward deployed engineers ki shortage kyun? - Indian IT aur startups ke liye naye type ka tech role kyun ban gaya hai ek bada challenge.",
-    "Paani pe chalne wala fuel! - Jaano kaise solid oxide cells paani se clean hydrogen banate hain."
+    "Paani pe chalne wala fuel! - Jaano kaise solid oxide cells paani se clean hydrogen banate hain.",
+    "Daant ke andar robot kaise? - IISc ke researchers ne banaye magnetic nanorobots jo root canal me bacteria khatam karte hain."
   ],
   "themes": [
-    "hologram",
     "circuit",
     "manga",
     "matrix",
@@ -363,7 +362,8 @@
     "aurora",
     "manga",
     "cyber_city",
-    "hologram"
+    "hologram",
+    "matrix"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18136178413829004",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-12-10T23:11"
-    },
     {
       "id": "18012129653833958",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "NEW INNOVATION",
       "lang": "Hinglish",
       "time": "2026-12-29T21:00"
+    },
+    {
+      "id": "18120815117163679",
+      "voice": "gemini-tts:Orus",
+      "label": "NEW INNOVATION",
+      "lang": "Hinglish",
+      "time": "2026-12-30T10:00"
     }
   ]
 }

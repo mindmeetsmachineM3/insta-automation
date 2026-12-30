@@ -1,8 +1,5 @@
 {
   "links": [
-    "https://techcrunch.com/2026/11/02/apple-watchs-ai-features-for-rewinding-and-recapping-conversations-begin-beta-testing/",
-    "https://interestingengineering.com/energy/new-ev-battery-delivers-faster-charging",
-    "https://interestingengineering.com/military/us-army-flies-first-heavy-fuel-engine",
     "https://interestingengineering.com/energy/iter-330-tonne-toroidal-field-coil-34ka-test",
     "https://techcrunch.com/2026/11/03/data-centers-are-turning-to-old-jet-engines-as-the-wait-for-power-grows/",
     "https://interestingengineering.com/military/x-bat-combat-drone-full-scale-prototype",
@@ -299,10 +296,12 @@
     "https://analyticsindiamag.com/ai-features/2026-made-forward-deployed-engineers-a-hot-hire-finding-them-is-harder",
     "https://inc42.com/buzz/can-battery-smarts-%e2%82%b91650-cr-ipo-clear-the-path-to-profits/",
     "https://analyticsindiamag.com/ai-news/oracle-lines-up-157-billion-broadcom-loan-for-openais-jalapeo-chips-report",
-    "https://inc42.com/features/indias-defence-ai-and-the-missing-link/"
+    "https://inc42.com/features/indias-defence-ai-and-the-missing-link/",
+    "https://economictimes.indiatimes.com/tech/technology/what-to-know-about-how-new-us-chip-export-curbs-would-impact-china-and-the-world/articleshow/137126030.cms",
+    "https://www.livemint.com/technology/gadgets/apples-iphone-18e-leaked-with-flagship-upgrades-camera-control-dynamic-island-tipped-for-first-time-11798624544374.html",
+    "https://www.thehindu.com/sci-tech/technology/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/article71871183.ece"
   ],
   "headlines": [
-    "20 crore se manufacturing tez? - Five Lasercut ne raised kiye 2.2 million dollars Negen ke saath",
     "Bina support ke 3D print kaise? - Fixture-based printing se traditional FDM me supports ki zaroorat khatam ho sakti hai.",
     "Amaravati me naya quantum mission? - IBM Ventures-backed BQP joins Andhra Quantum Mission to build algorithms and talent.",
     "India me AI ka bada mauka - Physical AI market in India expected to reach 8.8 billion dollars by 2030",
@@ -341,10 +340,10 @@
     "Paani pe chalne wala fuel! - Jaano kaise solid oxide cells paani se clean hydrogen banate hain.",
     "Daant ke andar robot kaise? - IISc ke researchers ne banaye magnetic nanorobots jo root canal me bacteria khatam karte hain.",
     "Jalape\u00f1o chip par 15.7 billion? - Oracle ne OpenAI ke Jalape\u00f1o AI chip ko khareedne ke liye $15.7 billion loan arrange kiya.",
-    "Data zyada, decisions mushkil kaise? - Defence forces ke samne intelligence overload aur data filtering ka naya challenge."
+    "Data zyada, decisions mushkil kaise? - Defence forces ke samne intelligence overload aur data filtering ka naya challenge.",
+    "Nvidia ka market hold abhi kam ho raha hai - Customers ko ab rivals se chips lene par Nvidia access kho dene ka darr nahi hai."
   ],
   "themes": [
-    "matrix",
     "cyber_city",
     "aurora",
     "synthwave",
@@ -363,7 +362,8 @@
     "hologram",
     "matrix",
     "sunset",
-    "manga"
+    "manga",
+    "synthwave"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18151724419582016",
-      "voice": "gemini-tts:Orus",
-      "label": "NEW INNOVATION",
-      "lang": "Hinglish",
-      "time": "2026-12-11T18:52"
-    },
     {
       "id": "17970229548236666",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "FUTURE TECH",
       "lang": "Hinglish",
       "time": "2026-12-30T12:25"
+    },
+    {
+      "id": "17922432447520566",
+      "voice": "gemini-tts:Orus",
+      "label": "ELECTRONICS",
+      "lang": "Hinglish",
+      "time": "2026-12-30T17:30"
     }
   ]
 }

@@ -302,7 +302,6 @@
     "https://analyticsindiamag.com/ai-news/spacex-targeted-1-million-claude-coding-examples-to-train-grok-before-halting-at-100000-report"
   ],
   "headlines": [
-    "Kya humanoids bina slip ke chalte hain? - Jaano Zero-Moment Point ka physics jo robot ko girne nahi deta.",
     "Watch kaise karta hai GPS track? - Jaano GPS receiver chips ke andar ke crystal oscillators ka kamaal.",
     "Bina hardware rocket testing kaise? - Imagine ek platform jahan young engineers reusable rocket landing code ko digital twin me test karein.",
     "Bina spring rover kaise chalta hai? - Chandrayaan-3 ke Pragyan rover ka Rocker-Bogie mechanism lunar surface par stability deta hai.",
@@ -341,10 +340,10 @@
     "NVIDIA H100 sirf \u20b9100 mein? - Andhra Pradesh mein students aur startups ko milega high-performance AI compute.",
     "Motor bina position jaane kaise ghoomti hai? - Encoder aur PID loop ka kamaal jo CNC machines ko exact millimeter par rokta hai",
     "Invisibility cloak real me kaise? - Metamaterials light ko object ke chaaron taraf bend karke use invisible bana dete hain.",
-    "Nakli AI code data kaise pakdein? - Imagine ek AI inspector tool jo model training se pehle synthetic data aur copied code ko flag kar de."
+    "Nakli AI code data kaise pakdein? - Imagine ek AI inspector tool jo model training se pehle synthetic data aur copied code ko flag kar de.",
+    "Plastic bag jo paani me ghul jaye - IISc Bangalore ka naya material jo environment ko bachayega."
   ],
   "themes": [
-    "synthwave",
     "hologram",
     "circuit",
     "sunset",
@@ -363,7 +362,8 @@
     "cyber_city",
     "aurora",
     "manga",
-    "hologram"
+    "hologram",
+    "matrix"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18121459496088218",
-      "voice": "gemini-tts:Orus",
-      "label": "MECHATRONICS",
-      "lang": "Hinglish",
-      "time": "2026-12-12T22:33"
-    },
     {
       "id": "18391252546238752",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "SCI-FI TECH",
       "lang": "Hinglish",
       "time": "2026-12-31T18:57"
+    },
+    {
+      "id": "18134497267853329",
+      "voice": "gemini-tts:Orus",
+      "label": "NEW INNOVATION",
+      "lang": "Hinglish",
+      "time": "2026-12-31T20:42"
     }
   ]
 }

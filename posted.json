@@ -302,7 +302,6 @@
     "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour"
   ],
   "headlines": [
-    "2026 mein 5 facilities aur global chips? - Indian-designed chips ne working silicon status haasil karke customer pilots tak jagah banai.",
     "Home robot jo daraayega nahi - Tuesday Labs ek cute aur relatable home robot develop kar raha hai",
     "Kya humanoids bina slip ke chalte hain? - Jaano Zero-Moment Point ka physics jo robot ko girne nahi deta.",
     "Watch kaise karta hai GPS track? - Jaano GPS receiver chips ke andar ke crystal oscillators ka kamaal.",
@@ -341,10 +340,10 @@
     "IIT Madras ki desi processor chip? - RISC-V based Shakti processor bina kisi foreign royalty ke smart devices chala sakta hai.",
     "Moon ke liye 605 satellites! - SpaceX ne US FCC ko Lunarlink constellation ke liye file kiya.",
     "NVIDIA H100 sirf \u20b9100 mein? - Andhra Pradesh mein students aur startups ko milega high-performance AI compute.",
-    "Motor bina position jaane kaise ghoomti hai? - Encoder aur PID loop ka kamaal jo CNC machines ko exact millimeter par rokta hai"
+    "Motor bina position jaane kaise ghoomti hai? - Encoder aur PID loop ka kamaal jo CNC machines ko exact millimeter par rokta hai",
+    "Invisibility cloak real me kaise? - Metamaterials light ko object ke chaaron taraf bend karke use invisible bana dete hain."
   ],
   "themes": [
-    "matrix",
     "aurora",
     "synthwave",
     "hologram",
@@ -363,7 +362,8 @@
     "sunset",
     "matrix",
     "cyber_city",
-    "aurora"
+    "aurora",
+    "manga"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18153983650553339",
-      "voice": "gemini-tts:Orus",
-      "label": "NEW INNOVATION",
-      "lang": "Hinglish",
-      "time": "2026-12-12T20:14"
-    },
     {
       "id": "18121459496088218",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "MECHATRONICS",
       "lang": "Hinglish",
       "time": "2026-12-31T17:35"
+    },
+    {
+      "id": "18095396945269527",
+      "voice": "gemini-tts:Orus",
+      "label": "SCI-FI TECH",
+      "lang": "Hinglish",
+      "time": "2026-12-31T18:57"
     }
   ]
 }

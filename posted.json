@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://techcrunch.com/2026/11/04/techcrunch-founder-summit-2026-todays-the-day/",
     "https://www.theverge.com/ai-artificial-intelligence/1026867/qualcomm-earnings-data-centers",
     "https://techcrunch.com/2026/11/04/almost-no-one-uses-ai-agents-to-book-their-uber-company-says/",
     "https://hackaday.com/2026/11/04/making-a-wax-motor-for-micrometer-level-control/",
@@ -299,10 +298,10 @@
     "https://www.thehindu.com/sci-tech/technology/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/article71871183.ece",
     "https://www.thehindu.com/sci-tech/technology/chinas-push-to-bring-robots-into-everyday-life/article71873825.ece",
     "https://yourstory.com/2026/12/agents-build-guardrails-lessons-hexalog-xane-ai",
-    "https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application/"
+    "https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application/",
+    "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour"
   ],
   "headlines": [
-    "Invisible hone ka asli science kya hai? - Metamaterials light ko object ke chaaro taraf mod dete hain bina reflect kiye.",
     "1 lakh crore se 23 projects? - India ke RDI Fund ne AI aur robotics ke 23 deep-tech projects ke liye Rs 1,214 crore allocate kiye.",
     "2026 mein 5 facilities aur global chips? - Indian-designed chips ne working silicon status haasil karke customer pilots tak jagah banai.",
     "Home robot jo daraayega nahi - Tuesday Labs ek cute aur relatable home robot develop kar raha hai",
@@ -341,10 +340,10 @@
     "Mall mein robots bik rahe hain? - Beijing mein khula Robot Mall aur sadakon par utri driverless vehicles.",
     "Kya har hospital robot-ready hoga? - Modular robotic arms jo existing operating theatres ke saath kaam karke surgery sasti bana sakein.",
     "IIT Madras ki desi processor chip? - RISC-V based Shakti processor bina kisi foreign royalty ke smart devices chala sakta hai.",
-    "Moon ke liye 605 satellites! - SpaceX ne US FCC ko Lunarlink constellation ke liye file kiya."
+    "Moon ke liye 605 satellites! - SpaceX ne US FCC ko Lunarlink constellation ke liye file kiya.",
+    "NVIDIA H100 sirf \u20b9100 mein? - Andhra Pradesh mein students aur startups ko milega high-performance AI compute."
   ],
   "themes": [
-    "circuit",
     "hologram",
     "matrix",
     "aurora",
@@ -363,7 +362,8 @@
     "aurora",
     "circuit",
     "sunset",
-    "matrix"
+    "matrix",
+    "cyber_city"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

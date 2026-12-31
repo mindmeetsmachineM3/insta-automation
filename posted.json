@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://www.theverge.com/ai-artificial-intelligence/1026867/qualcomm-earnings-data-centers",
     "https://techcrunch.com/2026/11/04/almost-no-one-uses-ai-agents-to-book-their-uber-company-says/",
     "https://hackaday.com/2026/11/04/making-a-wax-motor-for-micrometer-level-control/",
     "https://techcrunch.com/2026/11/05/a-yc-startup-is-putting-1m-behind-five-unsolved-materials-science-problems-for-ai/",
@@ -299,10 +298,10 @@
     "https://www.thehindu.com/sci-tech/technology/chinas-push-to-bring-robots-into-everyday-life/article71873825.ece",
     "https://yourstory.com/2026/12/agents-build-guardrails-lessons-hexalog-xane-ai",
     "https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application/",
-    "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour"
+    "https://analyticsindiamag.com/ai-news/andhra-pradesh-opens-up-nvidia-h100-gpu-access-to-students-startups-at-100-an-hour",
+    "https://analyticsindiamag.com/ai-news/spacex-targeted-1-million-claude-coding-examples-to-train-grok-before-halting-at-100000-report"
   ],
   "headlines": [
-    "Home robot jo daraayega nahi - Tuesday Labs ek cute aur relatable home robot develop kar raha hai",
     "Kya humanoids bina slip ke chalte hain? - Jaano Zero-Moment Point ka physics jo robot ko girne nahi deta.",
     "Watch kaise karta hai GPS track? - Jaano GPS receiver chips ke andar ke crystal oscillators ka kamaal.",
     "Bina hardware rocket testing kaise? - Imagine ek platform jahan young engineers reusable rocket landing code ko digital twin me test karein.",
@@ -341,10 +340,10 @@
     "Moon ke liye 605 satellites! - SpaceX ne US FCC ko Lunarlink constellation ke liye file kiya.",
     "NVIDIA H100 sirf \u20b9100 mein? - Andhra Pradesh mein students aur startups ko milega high-performance AI compute.",
     "Motor bina position jaane kaise ghoomti hai? - Encoder aur PID loop ka kamaal jo CNC machines ko exact millimeter par rokta hai",
-    "Invisibility cloak real me kaise? - Metamaterials light ko object ke chaaron taraf bend karke use invisible bana dete hain."
+    "Invisibility cloak real me kaise? - Metamaterials light ko object ke chaaron taraf bend karke use invisible bana dete hain.",
+    "Nakli AI code data kaise pakdein? - Imagine ek AI inspector tool jo model training se pehle synthetic data aur copied code ko flag kar de."
   ],
   "themes": [
-    "aurora",
     "synthwave",
     "hologram",
     "circuit",
@@ -363,7 +362,8 @@
     "matrix",
     "cyber_city",
     "aurora",
-    "manga"
+    "manga",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

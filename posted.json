@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://techcrunch.com/2026/11/05/airbnb-says-its-launching-an-ai-travel-agent-in-the-first-half-of-2027/",
     "https://interestingengineering.com/innovation/blue-origin-northstar-rocket-engine",
     "https://techcrunch.com/2026/11/06/underdog-shows-off-a-32mb-speech-model-in-new-demo/",
     "https://interestingengineering.com/energy/tungsten-plasma-blasts-in-us-fusion-reactor",
@@ -299,10 +298,10 @@
     "https://interestingengineering.com/science/google-reverse-quantum-scrambling-49-qubits",
     "https://spectrum.ieee.org/engineering-milestones-in-2027",
     "https://newatlas.com/space-systems/wood-based-satellites-iss/",
-    "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/"
+    "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/",
+    "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/"
   ],
   "headlines": [
-    "31 rules se data secure kaise? - Nagpur tech firm ne cloud aur AI workplaces ke liye NEXIVAULT tool banaya hai.",
     "Starlink speed kam kyun? - SpaceX ne Ukraine mein apni satellite services ki restrict.",
     "Runway ke bina udega drone? - Shield AI ne X-BAT fighter drone ke tethered vertical tests poore kiye.",
     "80 TOPS NPU kya badlega? - Snapdragon X2 chips aur high NPU performance par ek nazariya.",
@@ -341,10 +340,10 @@
     "8% jump aur $11.1B funding? - 2026 me total funding $11.1 billion pahunchi, jo 2025 se 8% zyada hai.",
     "Kya 2027 me milegi net energy? - Sparc aur EAST tokamak reactors fusion energy me net output aur ignition target kar rahe hain.",
     "Wooden satellites se saaf hoga space? - ETH Zurich aur Empa ne atmospheric re-entry pollution kam karne ke liye wood-based satellites banaye.",
-    "Car ki aawaaz se engine check? - Imagine ek aisi audio analysis tech jo phone ke mic se used car ka mechanical wear pakad sake."
+    "Car ki aawaaz se engine check? - Imagine ek aisi audio analysis tech jo phone ke mic se used car ka mechanical wear pakad sake.",
+    "Nanoscale resolution 3D print! - Researchers ne banaya ek 3D printable XYZ nanopositioner."
   ],
   "themes": [
-    "manga",
     "cyber_city",
     "hologram",
     "matrix",
@@ -363,7 +362,8 @@
     "synthwave",
     "manga",
     "hologram",
-    "aurora"
+    "aurora",
+    "cyber_city"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "17976642501207164",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-12-14T18:06"
-    },
     {
       "id": "18113101073460939",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "MECHATRONICS",
       "lang": "Hinglish",
       "time": "2027-01-01T18:43"
+    },
+    {
+      "id": "18102623438694862",
+      "voice": "gemini-tts:Orus",
+      "label": "MECHATRONICS",
+      "lang": "Hinglish",
+      "time": "2027-01-01T21:02"
     }
   ]
 }

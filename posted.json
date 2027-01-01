@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://hackaday.com/2026/11/05/finger-joint-cutter-uses-a-jigsaw-blade-but-not-as-we-know-it/",
     "https://www.theverge.com/ai-artificial-intelligence/1028454/openai-data-center-nda",
     "https://techcrunch.com/2026/11/05/airbnb-says-its-launching-an-ai-travel-agent-in-the-first-half-of-2027/",
     "https://interestingengineering.com/innovation/blue-origin-northstar-rocket-engine",
@@ -299,10 +298,10 @@
     "https://yourstory.com/2027/01/adani-bets-rs-25-lakh-cr-on--nuclear-power-commits-100b-to-ai-data-centres",
     "https://inc42.com/buzz/from-3one4-to-antler-who-backed-the-most-startups-in-2026/",
     "https://interestingengineering.com/science/google-reverse-quantum-scrambling-49-qubits",
-    "https://spectrum.ieee.org/engineering-milestones-in-2027"
+    "https://spectrum.ieee.org/engineering-milestones-in-2027",
+    "https://newatlas.com/space-systems/wood-based-satellites-iss/"
   ],
   "headlines": [
-    "Bina spring rover kaise chalta hai? - Chandrayaan-3 ke Pragyan rover ka Rocker-Bogie mechanism lunar surface par stability deta hai.",
     "Tirupati me 400 crore ka campus? - Skyroot is setting up its 294.67-acre Xpanse facility to support reusable launch vehicle development.",
     "31 rules se data secure kaise? - Nagpur tech firm ne cloud aur AI workplaces ke liye NEXIVAULT tool banaya hai.",
     "Starlink speed kam kyun? - SpaceX ne Ukraine mein apni satellite services ki restrict.",
@@ -341,10 +340,10 @@
     "Nakli AI code data kaise pakdein? - Imagine ek AI inspector tool jo model training se pehle synthetic data aur copied code ko flag kar de.",
     "Plastic bag jo paani me ghul jaye - IISc Bangalore ka naya material jo environment ko bachayega.",
     "8% jump aur $11.1B funding? - 2026 me total funding $11.1 billion pahunchi, jo 2025 se 8% zyada hai.",
-    "Kya 2027 me milegi net energy? - Sparc aur EAST tokamak reactors fusion energy me net output aur ignition target kar rahe hain."
+    "Kya 2027 me milegi net energy? - Sparc aur EAST tokamak reactors fusion energy me net output aur ignition target kar rahe hain.",
+    "Wooden satellites se saaf hoga space? - ETH Zurich aur Empa ne atmospheric re-entry pollution kam karne ke liye wood-based satellites banaye."
   ],
   "themes": [
-    "sunset",
     "aurora",
     "manga",
     "cyber_city",
@@ -363,7 +362,8 @@
     "hologram",
     "matrix",
     "synthwave",
-    "manga"
+    "manga",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18137083996800417",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-12-13T22:52"
-    },
     {
       "id": "17976642501207164",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "FUTURE TECH",
       "lang": "Hinglish",
       "time": "2027-01-01T13:24"
+    },
+    {
+      "id": "17926235220240812",
+      "voice": "gemini-tts:Orus",
+      "label": "MECHATRONICS",
+      "lang": "Hinglish",
+      "time": "2027-01-01T18:43"
     }
   ]
 }

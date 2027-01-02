@@ -302,7 +302,6 @@
     "https://analyticsindiamag.com/ai-features/bengaluru-residents-want-potholes-fixed-their-ai-agents-are-calling-bbmp"
   ],
   "headlines": [
-    "Runway ke bina udega drone? - Shield AI ne X-BAT fighter drone ke tethered vertical tests poore kiye.",
     "80 TOPS NPU kya badlega? - Snapdragon X2 chips aur high NPU performance par ek nazariya.",
     "Cooling pe 40% energy? - Data center cooling energy aur thermal throttling se bachne ke liye naya tarika.",
     "Robot ne bachaayi 4 jaanein - Ukrainian military ne front-line village se 4 civilians ko ground vehicle se evacuate kiya.",
@@ -341,10 +340,10 @@
     "Wooden satellites se saaf hoga space? - ETH Zurich aur Empa ne atmospheric re-entry pollution kam karne ke liye wood-based satellites banaye.",
     "Car ki aawaaz se engine check? - Imagine ek aisi audio analysis tech jo phone ke mic se used car ka mechanical wear pakad sake.",
     "Nanoscale resolution 3D print! - Researchers ne banaya ek 3D printable XYZ nanopositioner.",
-    "Potholes ke liye AI call? - Bengaluru ke log ab AI agents se civic problems report kar rahe hain"
+    "Potholes ke liye AI call? - Bengaluru ke log ab AI agents se civic problems report kar rahe hain",
+    "Moon par zero springs kyun? - How ISRO's Pragyan rover uses the Rocker-Bogie mechanism to traverse rough lunar terrain safely."
   ],
   "themes": [
-    "hologram",
     "matrix",
     "sunset",
     "manga",
@@ -363,7 +362,8 @@
     "hologram",
     "aurora",
     "cyber_city",
-    "sunset"
+    "sunset",
+    "hologram"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18113101073460939",
-      "voice": "gemini-tts:Orus",
-      "label": "ROBOTICS",
-      "lang": "Hinglish",
-      "time": "2026-12-14T21:49"
-    },
     {
       "id": "18155032657479953",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "MECHATRONICS",
       "lang": "Hinglish",
       "time": "2027-01-01T21:02"
+    },
+    {
+      "id": "18152176507599787",
+      "voice": "gemini-tts:Orus",
+      "label": "ROBOTICS",
+      "lang": "Hinglish",
+      "time": "2027-01-02T11:53"
     }
   ]
 }

@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://interestingengineering.com/innovation/blue-origin-northstar-rocket-engine",
     "https://techcrunch.com/2026/11/06/underdog-shows-off-a-32mb-speech-model-in-new-demo/",
     "https://interestingengineering.com/energy/tungsten-plasma-blasts-in-us-fusion-reactor",
     "https://newatlas.com/bicycles/onyx-rcr-80v-review/",
@@ -299,10 +298,10 @@
     "https://spectrum.ieee.org/engineering-milestones-in-2027",
     "https://newatlas.com/space-systems/wood-based-satellites-iss/",
     "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/",
-    "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/"
+    "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/",
+    "https://analyticsindiamag.com/ai-features/bengaluru-residents-want-potholes-fixed-their-ai-agents-are-calling-bbmp"
   ],
   "headlines": [
-    "Starlink speed kam kyun? - SpaceX ne Ukraine mein apni satellite services ki restrict.",
     "Runway ke bina udega drone? - Shield AI ne X-BAT fighter drone ke tethered vertical tests poore kiye.",
     "80 TOPS NPU kya badlega? - Snapdragon X2 chips aur high NPU performance par ek nazariya.",
     "Cooling pe 40% energy? - Data center cooling energy aur thermal throttling se bachne ke liye naya tarika.",
@@ -341,10 +340,10 @@
     "Kya 2027 me milegi net energy? - Sparc aur EAST tokamak reactors fusion energy me net output aur ignition target kar rahe hain.",
     "Wooden satellites se saaf hoga space? - ETH Zurich aur Empa ne atmospheric re-entry pollution kam karne ke liye wood-based satellites banaye.",
     "Car ki aawaaz se engine check? - Imagine ek aisi audio analysis tech jo phone ke mic se used car ka mechanical wear pakad sake.",
-    "Nanoscale resolution 3D print! - Researchers ne banaya ek 3D printable XYZ nanopositioner."
+    "Nanoscale resolution 3D print! - Researchers ne banaya ek 3D printable XYZ nanopositioner.",
+    "Potholes ke liye AI call? - Bengaluru ke log ab AI agents se civic problems report kar rahe hain"
   ],
   "themes": [
-    "cyber_city",
     "hologram",
     "matrix",
     "sunset",
@@ -363,7 +362,8 @@
     "manga",
     "hologram",
     "aurora",
-    "cyber_city"
+    "cyber_city",
+    "sunset"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",

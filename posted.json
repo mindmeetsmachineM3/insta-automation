@@ -1,6 +1,5 @@
 {
   "links": [
-    "https://techcrunch.com/2026/11/06/underdog-shows-off-a-32mb-speech-model-in-new-demo/",
     "https://interestingengineering.com/energy/tungsten-plasma-blasts-in-us-fusion-reactor",
     "https://newatlas.com/bicycles/onyx-rcr-80v-review/",
     "https://www.theverge.com/tech/1029338/nvidia-ceo-jensen-huang-china-spy",
@@ -299,10 +298,10 @@
     "https://newatlas.com/space-systems/wood-based-satellites-iss/",
     "https://inc42.com/buzz/saas-funding-slumps-60-yoy-to-520-mn-in-2026/",
     "https://hackaday.com/2027/01/01/nanopositioner-precisely-slides-to-the-right-slides-to-the-left/",
-    "https://analyticsindiamag.com/ai-features/bengaluru-residents-want-potholes-fixed-their-ai-agents-are-calling-bbmp"
+    "https://analyticsindiamag.com/ai-features/bengaluru-residents-want-potholes-fixed-their-ai-agents-are-calling-bbmp",
+    "https://www.sciencedaily.com/releases/2026/12/261215010435.htm"
   ],
   "headlines": [
-    "Cooling pe 40% energy? - Data center cooling energy aur thermal throttling se bachne ke liye naya tarika.",
     "Robot ne bachaayi 4 jaanein - Ukrainian military ne front-line village se 4 civilians ko ground vehicle se evacuate kiya.",
     "Bina lithium ke banegi battery? - KPIT ne develop ki India ki pehli sodium-ion battery tech jo imports par dependency kam karegi.",
     "Star Trek ka communicator aaj haath mein - Jaano kaise wireless microwave technology ne sci-fi phone ko sach banaya",
@@ -341,10 +340,10 @@
     "Nanoscale resolution 3D print! - Researchers ne banaya ek 3D printable XYZ nanopositioner.",
     "Potholes ke liye AI call? - Bengaluru ke log ab AI agents se civic problems report kar rahe hain",
     "Moon par zero springs kyun? - How ISRO's Pragyan rover uses the Rocker-Bogie mechanism to traverse rough lunar terrain safely.",
-    "Poora rocket engine ek piece mein? - Kaise Agnikul Cosmos ne duniya ka pehla single-piece 3D printed engine launch kiya."
+    "Poora rocket engine ek piece mein? - Kaise Agnikul Cosmos ne duniya ka pehla single-piece 3D printed engine launch kiya.",
+    "Khali space sach mein empty hai? - CERN ke Large Hadron Collider ne proton collisions mein unexpected patterns detect kiye hain."
   ],
   "themes": [
-    "sunset",
     "manga",
     "synthwave",
     "aurora",
@@ -363,7 +362,8 @@
     "cyber_city",
     "sunset",
     "hologram",
-    "circuit"
+    "circuit",
+    "synthwave"
   ],
   "arts": [
     "A colossal digital scale balances delicately on the event horizon of a glowing neon black hole, surrounded by orbiting data streams and intr",
@@ -385,13 +385,6 @@
     "pb47220"
   ],
   "reels": [
-    {
-      "id": "18055379984822264",
-      "voice": "gemini-tts:Orus",
-      "label": "ELECTRONICS",
-      "lang": "Hinglish",
-      "time": "2026-12-15T12:20"
-    },
     {
       "id": "18125077603986927",
       "voice": "gemini-tts:Orus",
@@ -944,6 +937,13 @@
       "label": "NEW INNOVATION",
       "lang": "Hinglish",
       "time": "2027-01-02T13:58"
+    },
+    {
+      "id": "18127970051005197",
+      "voice": "gemini-tts:Orus",
+      "label": "SCI-FI TECH",
+      "lang": "Hinglish",
+      "time": "2027-01-02T16:42"
     }
   ]
 }
